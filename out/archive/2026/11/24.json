@@ -1,0 +1,175 @@
+{
+  "schema_version": "v2",
+  "exec_summary_ko": [
+    "K뷰티, LA 거점 구축과 풋케어 카테고리 확장으로 미국 시장 공략 본격화",
+    "외식업 10곳 중 4곳 매출 20~40% 감소 시 폐업 결정, 구조적 위기 심화",
+    "AI, 패션 스타트업 투자 유입 가속 — 미국 식품업계는 인공 색소 퇴출 전환점"
+  ],
+  "sections": {
+    "MacroTrends": [
+      {
+        "cluster_id": "5ba65d85-f8b5-42a2-807a-9b5c4731c33b",
+        "title_ko": "AI·패션 융합 스타트업, 투자 유입 가속",
+        "summary_ko": "스페인 AI 패션 스타트업들이 1200만 달러 규모의 투자를 유치하며 디자인 생성·패턴 제안 등 창작 공정의 AI 전환에 속도를 내고 있다. 브랜드들의 AI 플랫폼 도입이 비용 절감을 넘어 경쟁 차별화 수단으로 무게중심을 옮기는 신호로 읽힌다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "1b20390b-d8a5-477d-b487-7086ba8557da",
+        "title_ko": "미국 식품, 인공 색소 퇴출 전환점 맞아",
+        "summary_ko": "2026년이 미국 식품업계의 인공 색소 제거 전환점으로 기록될 전망이다. 정책 압력과 소비자 수요가 동시에 작용하면서 주요 브랜드와 유통사가 잇따라 인공 색소 없는 제품 라인으로 전환하고 있다. 클린 라벨 요구가 성분 단위 규제로 구체화되는 흐름이다.",
+        "is_paywalled": false
+      }
+    ],
+    "식음료": [
+      {
+        "cluster_id": "e61cc4c5-f54a-4c51-a4cd-dfe7b1b48a2a",
+        "title_ko": "외식업 폐업, 구조 위기로 굳어지다",
+        "summary_ko": "폐업 음식점의 40.4%가 매출 20~40% 감소 시점에 사업 철수를 결정했으며, 폐업 당시 평균 부채는 8039만원에 달했다. 인건비·원재료비 부담이 수익성 악화의 최대 원인으로 꼽혔고, 폐업 지연 사업장의 절반은 인수자조차 찾지 못한 것으로 나타났다. 재창업 평균 비용이 1억4730만원에 이르는 만큼, 외식 소비 공급 기반 자체가 축소될 가능성이 크다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "6a372e32-3dcb-46f9-bf7a-f77778b6caab",
+        "title_ko": "GS25, 캄보디아로 해외 3개국 체제",
+        "summary_ko": "GS25가 베트남·몽골에 이어 캄보디아 현지 기업 메타 리테일과 마스터 프랜차이즈 계약을 체결하며 해외 진출국을 세 곳으로 늘렸다. 캄보디아 전체 인구의 60% 이상이 35세 미만인 젊은 인구 구조를 주요 성장 근거로 삼았으며, 한국형 편의점 모델의 동남아 확산이 속도를 내고 있다.",
+        "is_paywalled": false
+      }
+    ],
+    "뷰티": [
+      {
+        "cluster_id": "1ad0f17d-9688-4e5c-bcb0-f06f1c29cba0",
+        "title_ko": "K뷰티 하우스, LA에 공동 거점 출범",
+        "summary_ko": "한국보건산업진흥원 주관으로 LA 캘리포니아 마켓 센터 내에 K뷰티 하우스가 정식 개관했다. 개별 진출이 어려운 중소 뷰티 기업을 위한 공동 쇼룸·비즈니스 허브 성격으로, 미국 바이어와의 접점을 체계적으로 넓히겠다는 의도다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "d3a7ad1c-605b-4cf1-8398-0c22aeca7d46",
+        "title_ko": "풋케어, K뷰티 차세대 수출 품목 부상",
+        "summary_ko": "LG생활건강 '발을씻자' 누적 판매 3000만 개 돌파를 계기로, 풋케어가 내수 틈새시장을 넘어 글로벌 수출 카테고리로 가시화되고 있다. 신체 부위별 맞춤 관리 소비 트렌드와 사용 편의성 제품 혁신이 맞물리며 스킨케어 중심의 K뷰티 카테고리 지형을 넓히고 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "d93e3ea1-ba90-48a1-b2dc-b7adccc78155",
+        "title_ko": "마리엔메이, 역수입 전략으로 국내 공략",
+        "summary_ko": "전체 매출의 85% 이상을 해외에서 올리는 K뷰티 브랜드 마리엔메이가 컬리뷰티페스타 2026 참가를 계기로 국내 소비자 접점 확대에 본격 나섰다. 북미·유럽에서 먼저 검증된 브랜드 신뢰도를 국내 마케팅 자산으로 역활용하는 구조가 주목된다.",
+        "is_paywalled": false
+      }
+    ],
+    "라이프스타일": [
+      {
+        "cluster_id": "41f47d52-08f0-4f3c-91e7-50a3e0c53e7d",
+        "title_ko": "서울신라호텔, 파리서 한식 위상 재확인",
+        "summary_ko": "서울신라호텔 소속 레스토랑 4곳이 세계 최우수 레스토랑 목록 '라 리스트'에 5년 연속 이름을 올렸다. 파리 현지에서 한식을 직접 선보이는 행사도 병행해, 고급 한식의 글로벌 브랜드 가치를 지속적으로 쌓고 있다.",
+        "is_paywalled": false
+      }
+    ],
+    "소비트렌드": [
+      {
+        "cluster_id": "759d5eb4-d8e1-4fe2-8dea-891d3b0ea284",
+        "title_ko": "중국 Z세대, 한복 문화 소비로 국조 자신감",
+        "summary_ko": "중국 Z세대 사이에서 한복(漢服) 착용과 전통 문화 소비가 국조(國潮) 트렌드의 핵심 표현 방식으로 자리잡고 있다. 단순 복식 유행을 넘어 천년 문화에 대한 세대적 자부심이 소비로 이어지는 흐름으로, 중국 내 전통 문화 IP 시장의 성장 동력이 되고 있다.",
+        "is_paywalled": false
+      }
+    ]
+  },
+  "insight_box_ko": "오늘 브리핑을 관통하는 키워드는 '확장과 재편'이다. K뷰티는 LA 거점 개설과 풋케어 카테고리 개척으로 외연을 넓히고, GS25는 동남아 편의점 판로를 늘리는 반면, 국내 외식업은 구조적 폐업 압력 속에서 공급 기반이 줄어드는 역방향 흐름을 보인다. 거시 측면에서는 AI가 패션 창작 공정에 자본을 끌어들이고, 미국 식품 시장에서는 인공 색소 퇴출이 정책·소비 양방향에서 가속화되며 성분 기준 자체가 재설정되고 있다. 국내 소비재 기업이 주목할 지점은 '해외 성공 후 역수입' 전략이 뷰티(마리엔메이)뿐 아니라 여러 카테고리로 확산될 수 있다는 점이다.",
+  "cards_meta": {
+    "5ba65d85-f8b5-42a2-807a-9b5c4731c33b": {
+      "category": "MacroTrends",
+      "source_name": "Modaes.es",
+      "source_url": "https://www.modaes.com/equipamiento/ia-y-moda-atraen-capital-12-millones-de-dolares-en-rondas-para-start-ups-espanolas",
+      "original_headline": "IA y moda atraen capital: 12 millones de dólares en rondas para ‘start ups’ españolas",
+      "languages": [
+        "es",
+        "es"
+      ],
+      "sceep_dimensions": []
+    },
+    "1b20390b-d8a5-477d-b487-7086ba8557da": {
+      "category": "MacroTrends",
+      "source_name": "Modern Retail",
+      "source_url": "https://www.modernretail.co/podcasts/2026-artificial-dye-removal-from-food/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+      "original_headline": "2026 marked a turning point for artificial dye removal from food",
+      "languages": [
+        "en"
+      ],
+      "sceep_dimensions": []
+    },
+    "e61cc4c5-f54a-4c51-a4cd-dfe7b1b48a2a": {
+      "category": "식음료",
+      "source_name": "식품외식경제",
+      "source_url": "http://www.foodbank.co.kr/news/articleView.html?idxno=68816",
+      "original_headline": "외식업 40.4%, 매출 20~40% 줄면 ‘폐업’…폐업시 평균 부채 8039만원",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "6a372e32-3dcb-46f9-bf7a-f77778b6caab": {
+      "category": "식음료",
+      "source_name": "식품외식경제",
+      "source_url": "http://www.foodbank.co.kr/news/articleView.html?idxno=68836",
+      "original_headline": "GS25, 캄보디아 진출… 글로벌 3개국으로 확대",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "1ad0f17d-9688-4e5c-bcb0-f06f1c29cba0": {
+      "category": "뷰티",
+      "source_name": "장업신문",
+      "source_url": "https://www.jangup.com/news/articleView.html?idxno=100552",
+      "original_headline": "‘K뷰티 하우스’ 美 LA 정식 오픈…글로벌 비즈니스 허브 공식 출범",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "d3a7ad1c-605b-4cf1-8398-0c22aeca7d46": {
+      "category": "뷰티",
+      "source_name": "뷰티경제",
+      "source_url": "https://www.thebk.co.kr/news/articleView.html?idxno=312981",
+      "original_headline": "스킨케어 넘어 풋케어로…K뷰티, 새 수출 카테고리 확장",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "d93e3ea1-ba90-48a1-b2dc-b7adccc78155": {
+      "category": "뷰티",
+      "source_name": "Google News KR Beauty",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1makZKUFN0MEp6R1pxcUVqQ3h6OUdJS0RqS0pUeFNUbXJXNmdXZUU5WkQ5SkFWT1hySGxPWVJhdGVEdXNEZ1Vub0phM21USHh4SWl3cjdoYWVLbk8zX182R3l6OFAzanV0WDg2VA?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "[뷰티 트렌드] 마리엔메이, ‘컬리뷰티페스타 2026’ 성료… 국내 소비자 접점 확대 外 - 베이비뉴스",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "41f47d52-08f0-4f3c-91e7-50a3e0c53e7d": {
+      "category": "라이프스타일",
+      "source_name": "GN-KO [라이프스타일] 호캉스 OR 호텔",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wckhVYmkzeWZnU2dYZUp6ZDZSVDczRS1VdFF6R2hBZDV5YUZhVFBmVWVDNEZMQS1GT3FEZ0ZwUVpWZXViQUVFTHBWcnlBaXNWdXNQMDR5SXpFc0Nxei1zeEVmald4T3ZGQ2c?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "서울신라호텔, 파리서 한식 선보여…레스토랑 4곳 '라 리스트' 5년 연속 선정 - 한국면세뉴스",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "759d5eb4-d8e1-4fe2-8dea-891d3b0ea284": {
+      "category": "소비트렌드",
+      "source_name": "GN-ZH [소비트렌드] 国潮",
+      "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1jMGNuTXlkZ0NTWlBVS2s0NFo5Wld4QnQ4NDNQemRFcXdBM3V2MmhLSVNGbXlVTE9seW9IOElFWkNMTW5MVnF0d2ZnR1JITGxVUVZCS1owMXR3T09vRWFCemRlZHlKcXdfM1k0bFFoQm9XbFNjR1FTYnB3?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "文化中国行·国潮里的“Z世代”自信｜汉服新风尚：文化消费的千年回响 - 新华网",
+      "languages": [
+        "zh",
+        "zh"
+      ],
+      "sceep_dimensions": []
+    }
+  }
+}
