@@ -1,0 +1,159 @@
+{
+  "schema_version": "v2",
+  "exec_summary_ko": [
+    "K뷰티 수출 사상 최고치, 글로벌 대형 유통사가 한국을 핵심 소싱 허브로 전환",
+    "미국 식품업계, 인공 색소 퇴출 가속—소비자 요구와 정책 변화가 맞물린 전환점",
+    "초겨울 해외여행 수요, 일본 항공권 비중 47%로 근거리 편중 심화"
+  ],
+  "sections": {
+    "식음료": [
+      {
+        "cluster_id": "aefdf24f-f1d1-4dea-a123-f3e7708d1ffc",
+        "title_ko": "인공 색소 퇴출, 임계점 넘었다",
+        "summary_ko": "미국 주요 식품 브랜드와 유통사가 인공 색소를 제품에서 단계적으로 제거하는 흐름이 2026년 들어 본격화됐다. 정책 규제 강화와 소비자 성분 의식이 동시에 맞물리며, 식품 업계의 원료 구성 전반이 재편되는 신호로 읽힌다.",
+        "is_paywalled": false
+      }
+    ],
+    "뷰티": [
+      {
+        "cluster_id": "b7a32e6c-7425-49fb-992f-e6e6296ccd96",
+        "title_ko": "K뷰티 수출 최고치, 글로벌 소싱 판 바뀐다",
+        "summary_ko": "글로벌 대형 유통사들이 한국을 뷰티 제품 핵심 소싱 허브로 삼기 시작했다. 한국무역협회가 주관한 2026 행사에서 이 흐름이 공식화됐으며, K뷰티의 수출 영향력이 단순 트렌드를 넘어 공급망 재편 단계로 진입하고 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "6945123b-a9ce-447c-9ecb-a470e0e61f1a",
+        "title_ko": "코스맥스, 타임 지속가능 기업 2년 연속",
+        "summary_ko": "화장품 ODM 기업 코스맥스가 타임(TIME) 선정 '세계 최고 지속가능 성장기업 톱 500'에 2년 연속 이름을 올렸다. 한국 기업 12곳 중 화장품 분야 유일 선정으로, K뷰티 공급망의 ESG 경쟁력이 글로벌 무대에서 가시화되고 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "a2977983-0962-44f4-9f8b-dfb47d9e9f46",
+        "title_ko": "올리브영, K뷰티 인재 육성 본격화",
+        "summary_ko": "올리브영이 청년 뷰티 전문가를 양성하는 사회공헌 프로그램 '마이 퍼스트 미라클' 2기를 출범시켰다. 수료생 커뮤니티 운영까지 연계해, 단발성 지원을 넘어 K뷰티 인재 생태계를 직접 구축하려는 의도가 뚜렷하다.",
+        "is_paywalled": false
+      }
+    ],
+    "패션": [
+      {
+        "cluster_id": "d633ebac-79b2-4315-b332-0bed24a18f94",
+        "title_ko": "패션 AI 스타트업, 투자 유치 가속",
+        "summary_ko": "디자인 생성·패턴 제안 등 AI 기반 패션 플랫폼이 스페인을 중심으로 총 1,200만 달러 규모의 투자를 유치했다. 브랜드 창작 과정에 AI가 깊숙이 개입하는 구도가 유럽 패션 시장에서도 굳어지고 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "f0bd9531-ee11-4416-a7a5-7edd38b64f9d",
+        "title_ko": "중고나라, 명품시계 위치 검색 도입",
+        "summary_ko": "중고나라가 명품 시계 거래에 지도 기반 위치 검색 기능을 추가했다. 근거리 직거래 수요를 겨냥한 이 기능은 중고 명품 플랫폼 경쟁이 편의성 고도화 쪽으로 이동하고 있음을 보여준다.",
+        "is_paywalled": false
+      }
+    ],
+    "라이프스타일": [
+      {
+        "cluster_id": "53176627-99e9-4d96-adc0-622cf629e2a9",
+        "title_ko": "초겨울 해외여행, 일본 편중 심화",
+        "summary_ko": "호텔스컴바인 데이터에 따르면 초겨울 해외 항공권 검색 중 일본 비중이 47%에 달해 근거리 여행 쏠림이 뚜렷하다. 엔화 약세 지속과 짧은 연휴 일정이 맞물려 당분간 이 구도가 유지될 가능성이 높다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "83de2136-fc9c-4bb0-a6e4-689c54513b94",
+        "title_ko": "호텔 연말 다이닝 경쟁 개막",
+        "summary_ko": "뉴월드호텔&리조트가 연말연시 다이닝 캠페인을 공개하며 호텔 외식 시즌 경쟁의 포문을 열었다. 연말 호텔 다이닝은 경험 소비 수요와 맞물려 프리미엄 객단가를 끌어올리는 주요 채널로 자리잡고 있다.",
+        "is_paywalled": false
+      }
+    ]
+  },
+  "insight_box_ko": "오늘 브리핑을 관통하는 키워드는 '공급망 신뢰'와 '경험의 프리미엄화'다. K뷰티 수출 최고치·코스맥스의 지속가능 인증·올리브영의 인재 육성은 각각 다른 레이어에서 진행되지만, 모두 K뷰티를 단순 제품 카테고리가 아닌 신뢰 가능한 산업 생태계로 격상시키려는 흐름으로 읽힌다. 식품의 인공 색소 퇴출과 패션 AI 투자 유치는 업종은 다르지만 '성분·과정의 투명성'을 기대하는 소비자 요구가 산업 구조 자체를 바꾸고 있다는 공통 신호다. 여행 시장에서 일본 편중과 호텔 다이닝 경쟁이 동시에 부각되는 것은 소비자가 비용 효율과 경험 밀도를 함께 추구하는 양면 전략을 취하고 있음을 시사한다.",
+  "cards_meta": {
+    "aefdf24f-f1d1-4dea-a123-f3e7708d1ffc": {
+      "category": "식음료",
+      "source_name": "Modern Retail",
+      "source_url": "https://www.modernretail.co/podcasts/2026-artificial-dye-removal-from-food/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+      "original_headline": "2026 marked a turning point for artificial dye removal from food",
+      "languages": [
+        "en"
+      ],
+      "sceep_dimensions": []
+    },
+    "b7a32e6c-7425-49fb-992f-e6e6296ccd96": {
+      "category": "뷰티",
+      "source_name": "뷰티경제",
+      "source_url": "https://www.thebk.co.kr/news/articleView.html?idxno=313007",
+      "original_headline": "Global Retail Giants Turn to Korea as K-Beauty Exports Hit Record Highs",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "6945123b-a9ce-447c-9ecb-a470e0e61f1a": {
+      "category": "뷰티",
+      "source_name": "장업신문",
+      "source_url": "https://www.jangup.com/news/articleView.html?idxno=100590",
+      "original_headline": "코스맥스, 美 타임 ‘세계 최고 지속가능 성장기업’ 2년 연속 선정",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "a2977983-0962-44f4-9f8b-dfb47d9e9f46": {
+      "category": "뷰티",
+      "source_name": "장업신문",
+      "source_url": "https://www.jangup.com/news/articleView.html?idxno=100585",
+      "original_headline": "CJ올리브영, 사회공헌 프로그램 ‘마이 퍼스트 미라클’ 2기 출범",
+      "languages": [
+        "ko",
+        "ko",
+        "ko",
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "d633ebac-79b2-4315-b332-0bed24a18f94": {
+      "category": "패션",
+      "source_name": "Modaes.es",
+      "source_url": "https://www.modaes.com/equipamiento/ia-y-moda-atraen-capital-12-millones-de-dolares-en-rondas-para-start-ups-espanolas",
+      "original_headline": "IA y moda atraen capital: 12 millones de dólares en rondas para ‘start ups’ españolas",
+      "languages": [
+        "es",
+        "es"
+      ],
+      "sceep_dimensions": []
+    },
+    "f0bd9531-ee11-4416-a7a5-7edd38b64f9d": {
+      "category": "패션",
+      "source_name": "GN-KO [패션] 럭셔리 OR 명품",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XWk1Ja24yM3lUSVk4QmdXb2Etelh6RVJJUWFPZjdCaUtUdzhwQkExMUZvdWhEeU9SMVBXWG9NRDFYTk1iQWxZRmxvVnhiRnZUcUR6Snhhb3lwNy1NSG1mU3NXV0ZEeGVPbzJDZw?oc=5",
+      "original_headline": "“중고 명품시계, 내 주변에서 찾는다”…중고나라, 지도 검색 기능 도입 - 뉴스탭",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "53176627-99e9-4d96-adc0-622cf629e2a9": {
+      "category": "라이프스타일",
+      "source_name": "Google News KR Hospitality",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXX2N2OXlkb3o4SmZnTGZzdWllME1zVGM1elZwRHRIMFRqRUF5bTJLSjAyOEFaSEY5aGdxTDRyX1VFRTJtR2w3YzZtZ2hSQlQxTzF6Zjg5dFBQSF9jYldzekhXZVY0ZXhnaTBVdEtnaXdPQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "호텔스컴바인, 초겨울 해외여행 근거리 쏠림…일본 항공권 비중 47% - 스페셜타임스",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "83de2136-fc9c-4bb0-a6e4-689c54513b94": {
+      "category": "라이프스타일",
+      "source_name": "Google News KR Hospitality",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnT0NicS1GTHRqdWZmU1kxTVBlMmlFS2k0MFBQcHlVWjJWM1NwMEJSdTVVYm5yYkc1c3NlVDF5c3h4ZWxBYlFaNHFBU1p4ZlZNYkx5b2lmMzlMOFHSAWBBVV95cUxPLXpoakx6MlBkdkRNeVJTeHIyRkwtZm85SURHZmE5RWxkVnFMcExUUG5JTmhrX1J5TG9jM182bHctWngtaUxZeFVHbExuRW1aeHRYRGtGT3NtaTRGdVVnTHo?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "[여행소식] 뉴월드호텔&리조트, 연말연시 다이닝 캠페인 - 연합뉴스",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    }
+  }
+}
