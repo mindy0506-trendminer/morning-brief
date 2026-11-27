@@ -1,0 +1,206 @@
+{
+  "schema_version": "v2",
+  "exec_summary_ko": [
+    "뷰티: CJ올리브영·코스맥스, K뷰티 공급망 확장으로 일본 시장 공략 본격화",
+    "소비트렌드: Z세대, 전통 문화 소비와 절제 라이프스타일로 소비 구도 재편",
+    "식음료: 인공색소 퇴출 가속화, 클린라벨이 미국 식품 시장 표준으로 굳어지는 중"
+  ],
+  "sections": {
+    "식음료": [
+      {
+        "cluster_id": "7e0d1511-8f0e-4751-bfc3-8d90265a3c5e",
+        "title_ko": "비건 셰프가 고기 맛을 택한 이유",
+        "summary_ko": "비건을 지향하던 셰프들 사이에서도 대체육의 '고기다움'에 대한 수요가 커지고 있다. 맛의 완성도가 비건 선택의 핵심 변수로 부상하고 있음을 보여주는 사례다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "ef3f5ffb-91ec-42d1-9a9a-c7fe133db549",
+        "title_ko": "대체육 시장, 선택지 다양화",
+        "summary_ko": "대체육 시장이 빠르게 성장하며 비건 소비자의 선택 폭이 넓어지고 있다. 제품 다양화가 시장 확대의 선결 조건임을 시사한다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "1b5ca6a5-d484-4b20-9059-d73f25fc2dca",
+        "title_ko": "식물성 대체육, 블라인드 테스트 통과할까",
+        "summary_ko": "중앙일보가 실시한 블라인드 테스트에서 식물성 대체육과 진짜 고기의 구별 가능성이 시험대에 올랐다. 품질 완성도 경쟁이 대체육 시장의 다음 단계 과제임을 확인시켜 준다.",
+        "is_paywalled": false
+      }
+    ],
+    "뷰티": [
+      {
+        "cluster_id": "508d92ea-e651-47a7-9155-c7a6e6ebc4aa",
+        "title_ko": "CJ올리브영, 웨이크메이크로 일본 공략",
+        "summary_ko": "일본 법인 출범 3년 차인 CJ올리브영이 자체 브랜드 웨이크메이크를 전면에 내세워 현지 K뷰티 영토를 넓히고 있다. 유통 채널 확장과 브랜드 직판을 동시에 꾀하는 투트랙 전략이 주목된다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "f512b93f-d67a-4874-a888-176f1bd451d0",
+        "title_ko": "코스맥스, 월 1억 개 생산 돌파",
+        "summary_ko": "코스맥스가 화장품 월 생산량 1억 개를 넘어서며 K뷰티 공급망 확대에 속도를 내고 있다. 협력사와의 생산 연계 강화는 중소 K뷰티 브랜드의 글로벌 대응력 향상으로 이어질 전망이다.",
+        "is_paywalled": false
+      }
+    ],
+    "패션": [
+      {
+        "cluster_id": "6eabad5b-8c38-4ea0-8d5b-30cfd2341d0d",
+        "title_ko": "패션 업계, R&D 투자 사상 최고",
+        "summary_ko": "2025년 패션 기업들의 연구개발 투자가 7,700만 유로로 2018년 이후 최고치를 기록했다. 가죽·신발 부문이 성장을 견인하며, 소재 혁신과 기술 융합이 패션 경쟁력의 새 축으로 자리잡는 추세다.",
+        "is_paywalled": false
+      }
+    ],
+    "라이프스타일": [
+      {
+        "cluster_id": "c5aedced-7d85-40d0-8d40-73cc47b77b84",
+        "title_ko": "한솔홈데코, 통합 디자인 인테리어 공개",
+        "summary_ko": "한솔홈데코가 벽·바닥·가구의 디자인을 하나의 테마로 통일한 신제품 라인을 선보였다. 소비자가 개별 제품 대신 공간 전체를 패키지로 구성하려는 수요가 늘면서 토털 인테리어 시장이 커지고 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "a1c1904f-345e-4792-b767-1a64f92fa5f9",
+        "title_ko": "무타공·살림자동화, 인테리어 핵심 검색어",
+        "summary_ko": "오늘의집 검색 데이터에서 무타공, 살림자동화, 육아템이 상위 키워드로 부상했다. 집을 훼손하지 않으면서도 편의성과 기능성을 동시에 추구하는 소비 성향이 인테리어 트렌드를 이끌고 있다.",
+        "is_paywalled": false
+      }
+    ],
+    "소비트렌드": [
+      {
+        "cluster_id": "7edef58f-cdaa-4b43-b1f8-745dcc275644",
+        "title_ko": "중국 Z세대, 한복 열풍으로 전통 재발견",
+        "summary_ko": "중국 Z세대가 한복 등 전통 의상을 문화 소비의 중심으로 끌어올리며 '국조(国潮)' 열풍을 주도하고 있다. 천 년 역사의 복식 문화가 현대 정체성 소비로 재해석되는 흐름이다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "0a0a3c74-e207-4621-a00e-791170050ae1",
+        "title_ko": "인공색소 퇴출, 미국 식품 업계 전환점",
+        "summary_ko": "2026년 미국 식품 브랜드와 유통사가 인공색소 제거에 본격적으로 나섰다. 정책 변화와 소비자 클린라벨 수요가 맞물리며 성분 단순화가 업계 표준으로 굳어지고 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "48b28a76-1a79-46dc-8cd6-6a254b830555",
+        "title_ko": "Z세대, 술·탄수화물도 줄인다",
+        "summary_ko": "Z세대가 탄수화물, 담배, 알코올 소비를 전반적으로 줄이며 절제형 라이프스타일을 선택하고 있다. 쾌락 중심의 소비 문화보다 건강과 자기 통제를 우선시하는 가치관 전환이 뚜렷하다.",
+        "is_paywalled": false
+      }
+    ]
+  },
+  "insight_box_ko": "오늘 브리핑을 관통하는 흐름은 '진정성과 순도에 대한 소비자 요구'다. 인공색소를 걷어내는 식품 업계, 무타공·자동화로 생활을 간소화하려는 인테리어 소비자, 절제를 택하는 Z세대 모두 같은 방향을 가리킨다. K뷰티의 공급망 확장과 패션 업계의 R&D 투자 급증은 이런 수요에 부응하는 산업 측의 대응으로 읽힌다. 브랜드가 경쟁해야 할 축이 '더 많이'에서 '더 정확하게'로 이동하고 있다는 신호다.",
+  "cards_meta": {
+    "7e0d1511-8f0e-4751-bfc3-8d90265a3c5e": {
+      "category": "식음료",
+      "source_name": "GN-KO [식음료] 대체육 OR 비건",
+      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43QWZ2QU9qTGM0WWRBLVA3U25GWUlVcDh4Yzl6V3pZYW1uUDdXS1pPeGQ3NnowM1FvMnlYUlRScEdYTVhLOWdCejVjQUNtOUJ4NVdyeXFJb1pya3R2V1Jib0dXTmhZSmJkS1pycWdzb0hfVVE?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "속세의 비건 셰프, ‘고기 맛’에 빠지다 - 한겨레",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "ef3f5ffb-91ec-42d1-9a9a-c7fe133db549": {
+      "category": "식음료",
+      "source_name": "GN-KO [식음료] 대체육 OR 비건",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HSnA2RFJ1RFdqNVRxSEJQRlo1NzZBVE52YktyazBvWTFtNDF6RWMtR1B2bDFucmR4RHBhZHIxQ2Uwa3M1dWU0TmxHVkFINjJGb0hhLWFDSmdYQdIBX0FVX3lxTE83QnN1UWhQYTR1ajU4UGIzNGhzSHdsYUNwNU1QT3QtLWNGbFhweW8xT3NZUl9hUXp3RFpNdjk2dEZ2NGJMNUNFN19pRGlFMlNQWkRNZ2gxVzJwOUk5bGc4?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "‘대체육’ 시장 급성장세…‘비건’ 소비자 선택 폭 넓어진다 - 경향신문",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "1b5ca6a5-d484-4b20-9059-d73f25fc2dca": {
+      "category": "식음료",
+      "source_name": "GN-KO [식음료] 대체육 OR 비건",
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tY2U3c1B5MUZ5OTFxRjJ3UzRoYTFVa3c5M2V2M0hURDNJbGlzeUpSbzU1ajZxcURValhTcGRDRmtGR3JsYlN0ZkM1VEdBRF9sY2I5NEN3?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "요새 '식물성 대체육', 진짜 고기와 구별 가능할까...블라인드 테스트를 해봤다 - 중앙일보",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "508d92ea-e651-47a7-9155-c7a6e6ebc4aa": {
+      "category": "뷰티",
+      "source_name": "GN-KO [뷰티] 올리브영",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPcFM0T2J5MDN0T1pvaFVmeklLMURuelFVQkJqMnllelo5MlUydU1WU0t1Y3hFWDRma0RiMHk0aWhxS3NtV2NxTnNtem53eERBRE14WGpCWnJRQ19FWmVRZWxNYVd1S0tYTGZwU1RvRmU?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "日법인 3년차 CJ올리브영, ’웨이크메이크’ 내세워 K뷰티 영토 확장 By The Guru - Investing.com 한국어",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "f512b93f-d67a-4874-a888-176f1bd451d0": {
+      "category": "뷰티",
+      "source_name": "Google News KR Beauty",
+      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA5WjJMYlA1YUVvbVFQTWxCbWVOd0pxLWotS1JQSktLdVB1dS03RTVveG9xTHBOYTJIVUw0Y0I0SGY1Rm9sc3p1QjhjNGxNcFAzTFNPaERINEpaZDg4MmJSS2FqYWcyWXFCY1JFMGN4ejFvcXM?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "코스맥스, 화장품 월 생산 1억개 돌파…K-뷰티 공급망 강화 - 오늘경제",
+      "languages": [
+        "ko",
+        "ko",
+        "ko",
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "6eabad5b-8c38-4ea0-8d5b-30cfd2341d0d": {
+      "category": "패션",
+      "source_name": "Modaes.es",
+      "source_url": "https://www.modaes.com/entorno/la-industria-espanola-de-la-moda-dispara-un-37-su-inversion-en-id-en-un-2025-record",
+      "original_headline": "La moda dispara un 37% su inversión en I+D en 2025",
+      "languages": [
+        "es"
+      ],
+      "sceep_dimensions": []
+    },
+    "c5aedced-7d85-40d0-8d40-73cc47b77b84": {
+      "category": "라이프스타일",
+      "source_name": "Google News KR Living",
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92bG9ZbGtWb3hlM2MxTmlObUM1bE5IUGFXOFVhWmIzQmxHVXc0NUR6dUNkUnNYTjFBZkU3RXI3OHRneHkxNXdBWE1WLW1MeHBDOFZrQ0V3?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "한솔홈데코, 벽·바닥·가구 디자인 통일한 인테리어 신제품 공개 - 헤럴드경제",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "a1c1904f-345e-4792-b767-1a64f92fa5f9": {
+      "category": "라이프스타일",
+      "source_name": "GN-KO [라이프스타일] 인테리어 트렌드",
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUdWdTX2JNcHBuZ2NwZmVsZUdXajZjaUprSGoxWTVxenN2RDZ5REZoMTdqU3hRV3RQV3pBcThJdUVYR05PMFNtOGNMX3FrcjZrYUFsM2xR?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "오늘의집 검색어로 본 인테리어 키워드...무타공·살림자동화·육아템 - 지디넷코리아",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "7edef58f-cdaa-4b43-b1f8-745dcc275644": {
+      "category": "소비트렌드",
+      "source_name": "GN-ZH [소비트렌드] 国潮",
+      "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1jMGNuTXlkZ0NTWlBVS2s0NFo5Wld4QnQ4NDNQemRFcXdBM3V2MmhLSVNGbXlVTE9seW9IOElFWkNMTW5MVnF0d2ZnR1JITGxVUVZCS1owMXR3T09vRWFCemRlZHlKcXdfM1k0bFFoQm9XbFNjR1FTYnB3?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "文化中国行·国潮里的“Z世代”自信｜汉服新风尚：文化消费的千年回响 - 新华网",
+      "languages": [
+        "zh",
+        "zh"
+      ],
+      "sceep_dimensions": []
+    },
+    "0a0a3c74-e207-4621-a00e-791170050ae1": {
+      "category": "소비트렌드",
+      "source_name": "Modern Retail",
+      "source_url": "https://www.modernretail.co/podcasts/2026-artificial-dye-removal-from-food/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+      "original_headline": "2026 marked a turning point for artificial dye removal from food",
+      "languages": [
+        "en"
+      ],
+      "sceep_dimensions": []
+    },
+    "48b28a76-1a79-46dc-8cd6-6a254b830555": {
+      "category": "소비트렌드",
+      "source_name": "GN-ES [소비트렌드] consumo generacion Z",
+      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTzNDVHdiWksxZ1B0N0RsRjNJT3JpYWViaFdIamI3ZGpVOTg1UF9DZFZrWnRWeDhVLTZZdDFicHVOV0pkNWpadDhGYTZLMTNZNWpFRzVZSHYyeFd0Q0pZVlpSdENQMG1NekJaZml5MGFobTNHbi1rWUYweE5XSm90M1RhY1d2cmMyZjJobERYOFE4R1JIZUZJSkxJRkNSV2otM1lmT1lzb0hFZWdxekNzTFRfNkJvYTRaX2d6Y2N1LTNXdlY1Q1FhU2NSONIB3wFBVV95cUxOMTN2clZNOGIyaWI0VUswaFJLaWVBeEdzRGh0cUpubnA2Wk02Tkw5M2VZcFE2OWRUVUtSLVNDRTJMdGJPRjdLUDlFR1VrZHJhZThfOTl5bGRqWE1yOUVWbTFfVEVxaTd0WkhFNDlZSHhyTGJKeGRXX19kRV82U2FXSTB1LWx6eWZGbTB2YUZud3pWTEtwWTlJcnh6cTFsSmM0dzIwbEVaN05BSVhOeEI1RnQyeXg1YXVaVFg1NG5Ldkp5aTFXcXhnNWhsYzk5QWwxXzgwODVoZkpiZWlvTEc0?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "Ni carbohidratos, ni tabaco ni (casi) alcohol: con la generación Z se acabó la fiesta - EL PAÍS",
+      "languages": [
+        "es"
+      ],
+      "sceep_dimensions": []
+    }
+  }
+}
