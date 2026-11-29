@@ -1,0 +1,205 @@
+{
+  "schema_version": "v2",
+  "exec_summary_ko": [
+    "K-뷰티, 공급망 강화·수출 호황 맞물리며 청년 고용까지 견인하는 산업 축으로 부상",
+    "미국 식품업계, 인공 색소 퇴출 가속—Z세대 건강 소비가 정책 변화와 맞물려 전환점 형성",
+    "방한객 3천만 명 목표 앞두고 숙박 인프라 개편 논의 본격화"
+  ],
+  "sections": {
+    "식음료": [
+      {
+        "cluster_id": "047a0a8c-9446-45a3-a820-a11eaa3f8899",
+        "title_ko": "비건 셰프도 '고기 맛' 탐색",
+        "summary_ko": "채식 요리를 고집하던 셰프들 사이에서도 대체육의 고기다운 풍미 재현이 화두로 떠올랐다. 비건 소비자층이 맛의 타협 없이 선택지를 넓히길 원한다는 신호로 읽힌다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "98200e48-9b82-48fd-89c3-4e299df75065",
+        "title_ko": "대체육 시장, 선택지 확장 중",
+        "summary_ko": "대체육 시장이 가파른 성장세를 보이며 비건 소비자의 제품 선택 폭이 넓어지고 있다. 공급 다양화가 진입 장벽을 낮추고 주류 소비자 유입을 가속화하는 흐름이다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "c3ee7fc6-ce95-477b-ad60-56be5e0ccf15",
+        "title_ko": "식물성 대체육, 맹목 테스트 통과 가능?",
+        "summary_ko": "블라인드 테스트 결과 식물성 대체육이 진짜 고기와의 구별을 어렵게 만드는 수준에 근접했다. 맛의 유사성이 높아질수록 가격과 유통이 채택의 핵심 변수로 부상한다.",
+        "is_paywalled": false
+      }
+    ],
+    "뷰티": [
+      {
+        "cluster_id": "50a32dec-0211-45eb-bd4e-137df6df4c0f",
+        "title_ko": "K-뷰티 원료 경쟁력 세미나 개최",
+        "summary_ko": "아이스타일이 일본 시장 공략을 위한 K-뷰티 세미나를 열었고, 국내에서도 원료 산업 경쟁력 강화 세미나가 잇따라 개최됐다. 완제품 수출을 넘어 원료 단계부터 경쟁 우위를 굳히려는 움직임이 가시화되고 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "046905f6-9480-4c55-88b4-a20831730ffc",
+        "title_ko": "코스맥스, 공급망 협력사와 연대 강화",
+        "summary_ko": "월 1억 개 생산 규모의 코스맥스가 협력사와 함께 K-뷰티 공급망 체계를 한층 다지고 있다. 글로벌 수요 급증에 대비한 생산 안정성 확보가 핵심 과제로 부각된다.",
+        "is_paywalled": false
+      }
+    ],
+    "패션": [
+      {
+        "cluster_id": "dc1bdd8e-7ca5-4215-926a-45688d27f8eb",
+        "title_ko": "오프라인 매장, 체험 거점으로 재정의",
+        "summary_ko": "온라인 채널의 성장에도 불구하고 오프라인 소매점이 새로운 전성기를 맞고 있다. 대형 체인은 매장 망을 재정비하고, 디지털 태생 브랜드마저 성장 동력으로 오프라인 공간을 택하는 흐름이 뚜렷하다.",
+        "is_paywalled": false
+      }
+    ],
+    "라이프스타일": [
+      {
+        "cluster_id": "ba79b1e1-55f7-4f68-b098-470ec3ea6356",
+        "title_ko": "조선호텔, 3개 도시 김장 나눔",
+        "summary_ko": "조선호텔앤리조트가 서울·부산·제주에서 동시에 김장 나눔 행사를 진행했다. 호텔 브랜드가 지역 사회 접점을 늘리는 방식으로 감성적 충성도를 쌓는 전략의 일환으로 읽힌다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "db7b27db-ae16-4a60-8e66-30ce2669ae20",
+        "title_ko": "방한객 3천만 대비, 모텔 개보수 우선론",
+        "summary_ko": "방한객 3천만 명 목표를 앞두고 호텔 신축보다 기존 모텔 개보수가 더 현실적 대안이라는 주장이 나왔다. 공급 속도와 비용 효율 측면에서 중저가 숙박 인프라 정비가 먼저라는 논리다.",
+        "is_paywalled": false
+      }
+    ],
+    "소비트렌드": [
+      {
+        "cluster_id": "cdfcff22-ae5a-4104-bb63-d6ffd1bb7bef",
+        "title_ko": "K-뷰티 수출 호황, 청년 채용 불씨 지피다",
+        "summary_ko": "K-뷰티 수출 급증이 해외 영업·글로벌 마케팅·이커머스 분야 인력 수요를 끌어올리며 청년 고용 창출의 주요 동력이 되고 있다. 무역협회의 채용박람회에서도 뷰티 기업의 존재감이 두드러졌다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "fdb7e81e-9ce7-49a6-82e4-cf9cc01e670c",
+        "title_ko": "인공 색소 퇴출, 미국 식품 업계 전환점",
+        "summary_ko": "2026년은 미국 식품 브랜드와 유통업체가 인공 색소를 대거 제거한 전환의 해로 기록되고 있다. 소비자 수요와 정책 변화가 동시에 맞물리며 천연 색소 대체 움직임이 산업 전반으로 확산 중이다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "12fdd588-6cbb-4a7e-a4b5-84fb127c6c31",
+        "title_ko": "Z세대, 탄수화물·술·담배 모두 거부",
+        "summary_ko": "Z세대는 탄수화물 절제, 금연, 절주를 동시에 실천하며 이전 세대의 소비 쾌락 공식을 거부하고 있다. 건강 최우선 소비 패턴이 식음료·주류·담배 산업 전반의 수요 구조를 흔드는 신호다.",
+        "is_paywalled": false
+      }
+    ]
+  },
+  "insight_box_ko": "오늘 브리핑을 관통하는 흐름은 '소비자가 성분과 경험 모두에서 타협을 거부하고 있다'는 점이다. Z세대는 인공 색소·알코올·탄수화물을 동시에 걷어내고, 대체육은 맹목 테스트를 통과할 만큼 품질 기준을 올렸으며, 오프라인 매장은 단순 판매 공간을 넘어 체험 거점으로 재설계되고 있다. K-뷰티가 원료 단계 경쟁력 강화와 공급망 연대로 수출 호황을 구조화하는 것 역시 같은 맥락이다. '더 좋은 것'을 요구하는 소비자 압력이 제품·공간·공급망을 동시에 재편하는 국면으로 접어들고 있다.",
+  "cards_meta": {
+    "047a0a8c-9446-45a3-a820-a11eaa3f8899": {
+      "category": "식음료",
+      "source_name": "GN-KO [식음료] 대체육 OR 비건",
+      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43QWZ2QU9qTGM0WWRBLVA3U25GWUlVcDh4Yzl6V3pZYW1uUDdXS1pPeGQ3NnowM1FvMnlYUlRScEdYTVhLOWdCejVjQUNtOUJ4NVdyeXFJb1pya3R2V1Jib0dXTmhZSmJkS1pycWdzb0hfVVE?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "속세의 비건 셰프, ‘고기 맛’에 빠지다 - 한겨레",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "98200e48-9b82-48fd-89c3-4e299df75065": {
+      "category": "식음료",
+      "source_name": "GN-KO [식음료] 대체육 OR 비건",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HSnA2RFJ1RFdqNVRxSEJQRlo1NzZBVE52YktyazBvWTFtNDF6RWMtR1B2bDFucmR4RHBhZHIxQ2Uwa3M1dWU0TmxHVkFINjJGb0hhLWFDSmdYQdIBX0FVX3lxTE83QnN1UWhQYTR1ajU4UGIzNGhzSHdsYUNwNU1QT3QtLWNGbFhweW8xT3NZUl9hUXp3RFpNdjk2dEZ2NGJMNUNFN19pRGlFMlNQWkRNZ2gxVzJwOUk5bGc4?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "‘대체육’ 시장 급성장세…‘비건’ 소비자 선택 폭 넓어진다 - 경향신문",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "c3ee7fc6-ce95-477b-ad60-56be5e0ccf15": {
+      "category": "식음료",
+      "source_name": "GN-KO [식음료] 대체육 OR 비건",
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tY2U3c1B5MUZ5OTFxRjJ3UzRoYTFVa3c5M2V2M0hURDNJbGlzeUpSbzU1ajZxcURValhTcGRDRmtGR3JsYlN0ZkM1VEdBRF9sY2I5NEN3?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "요새 '식물성 대체육', 진짜 고기와 구별 가능할까...블라인드 테스트를 해봤다 - 중앙일보",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "50a32dec-0211-45eb-bd4e-137df6df4c0f": {
+      "category": "뷰티",
+      "source_name": "Google News KR Beauty",
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5EY0g3WXYzYTVTZXpfZ3RNQ2lHVFNKTWhDbFZEVF9LM2dBWkJvME1XUk9WWDEtaXFTWVNwaVZvdTlDaVdCSFU0SFR5dl9JY2tEV2J4VmVMVFpnZDF4TnFpaXVjTV9iSW9JWnNZ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "아이스타일, K뷰티 일본 시장 세미나 개최 - 주간신문씨엠엔",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "046905f6-9480-4c55-88b4-a20831730ffc": {
+      "category": "뷰티",
+      "source_name": "Google News KR Beauty",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZWVFmWnNEQnllbGFKTWdnV1VKZjFwcU1GS3hPODk2RERXMGNPQ3BrQ2k5YWJrQkJJcUpSOXlNdUNhS3NVN3o5Ujc1bU9zcDdMbVRJUEZoSUw2dmpCc2NWZ9IBYEFVX3lxTE5ZWVFmWnNEQnllbGFKTWdnV1VKZjFwcU1GS3hPODk2RERXMGNPQ3BrQ2k5YWJrQkJJcUpSOXlNdUNhS3NVN3o5Ujc1bU9zcDdMbVRJUEZoSUw2dmpCc2NWZw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "'월 1억개 생산' 코스맥스, 협력사와 K뷰티 공급망 강화 - 연합뉴스",
+      "languages": [
+        "ko",
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "dc1bdd8e-7ca5-4215-926a-45688d27f8eb": {
+      "category": "패션",
+      "source_name": "Modaes.es",
+      "source_url": "https://www.modaes.com/back-stage/la-tienda-saca-codos-en-un-mundo-de-experiencias",
+      "original_headline": "La tienda física saca codos en un mundo de experiencias",
+      "languages": [
+        "es"
+      ],
+      "sceep_dimensions": []
+    },
+    "ba79b1e1-55f7-4f68-b098-470ec3ea6356": {
+      "category": "라이프스타일",
+      "source_name": "Google News KR Hospitality",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLVUhoeXZTRUNWSk92Z3Fxc0I3ckEzei1ZXzRTY3FjdDh2MUJpalZHWmNOcDZpOFlsTHRfeG5Ua2FqU21XTks3bC1nZ0tKNk1ocDJFdE9tZ0lIUFnSAWBBVV95cUxNbnZ6cEticUFPWnlzVjJscHg3ajNyUTR1RHNsTWlORGI5ZXBMeldZZ3k5M1lpLTAtRmtsa1BTVi1kRi0taUV0ZnhGVjA4RUtCTzlodnhXdzgteFNDQVBzaEk?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "[게시판] 조선호텔앤리조트, 서울·부산·제주서 김장 나눔 - 연합뉴스",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "db7b27db-ae16-4a60-8e66-30ce2669ae20": {
+      "category": "라이프스타일",
+      "source_name": "Google News KR Hospitality",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sZ2lWTVFtd3dhQm9LM2tGZEpiUlY1R3N1el8tdkZ0eVhrdG1CWmZNZVRlYkxvbjZmZDhJZ2w2Wmd5S3ZwTjBtaGtfQmc3Y0pJV2lEY09tSUVicnFmM2NHN9IBYEFVX3lxTE5sZ2lWTVFtd3dhQm9LM2tGZEpiUlY1R3N1el8tdkZ0eVhrdG1CWmZNZVRlYkxvbjZmZDhJZ2w2Wmd5S3ZwTjBtaGtfQmc3Y0pJV2lEY09tSUVicnFmM2NHNw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "\"방한객 3천만명 대비 호텔 신축보다 모텔 개보수 우선해야\" - 연합뉴스",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "cdfcff22-ae5a-4104-bb63-d6ffd1bb7bef": {
+      "category": "소비트렌드",
+      "source_name": "뷰티경제",
+      "source_url": "https://www.thebk.co.kr/news/articleView.html?idxno=313071",
+      "original_headline": "K-뷰티 수출 호황에 채용시장도 들썩…청년 일자리 확대 견인",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "fdb7e81e-9ce7-49a6-82e4-cf9cc01e670c": {
+      "category": "소비트렌드",
+      "source_name": "Modern Retail",
+      "source_url": "https://www.modernretail.co/podcasts/2026-artificial-dye-removal-from-food/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+      "original_headline": "2026 marked a turning point for artificial dye removal from food",
+      "languages": [
+        "en"
+      ],
+      "sceep_dimensions": []
+    },
+    "12fdd588-6cbb-4a7e-a4b5-84fb127c6c31": {
+      "category": "소비트렌드",
+      "source_name": "GN-ES [소비트렌드] consumo generacion Z",
+      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTzNDVHdiWksxZ1B0N0RsRjNJT3JpYWViaFdIamI3ZGpVOTg1UF9DZFZrWnRWeDhVLTZZdDFicHVOV0pkNWpadDhGYTZLMTNZNWpFRzVZSHYyeFd0Q0pZVlpSdENQMG1NekJaZml5MGFobTNHbi1rWUYweE5XSm90M1RhY1d2cmMyZjJobERYOFE4R1JIZUZJSkxJRkNSV2otM1lmT1lzb0hFZWdxekNzTFRfNkJvYTRaX2d6Y2N1LTNXdlY1Q1FhU2NSONIB3wFBVV95cUxOMTN2clZNOGIyaWI0VUswaFJLaWVBeEdzRGh0cUpubnA2Wk02Tkw5M2VZcFE2OWRUVUtSLVNDRTJMdGJPRjdLUDlFR1VrZHJhZThfOTl5bGRqWE1yOUVWbTFfVEVxaTd0WkhFNDlZSHhyTGJKeGRXX19kRV82U2FXSTB1LWx6eWZGbTB2YUZud3pWTEtwWTlJcnh6cTFsSmM0dzIwbEVaN05BSVhOeEI1RnQyeXg1YXVaVFg1NG5Ldkp5aTFXcXhnNWhsYzk5QWwxXzgwODVoZkpiZWlvTEc0?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "Ni carbohidratos, ni tabaco ni (casi) alcohol: con la generación Z se acabó la fiesta - EL PAÍS",
+      "languages": [
+        "es"
+      ],
+      "sceep_dimensions": []
+    }
+  }
+}
