@@ -1,0 +1,162 @@
+{
+  "schema_version": "v2",
+  "exec_summary_ko": [
+    "K-뷰티 사상 최대 수출 이후, 국가별 맞춤 유통 전략 없이는 지속 성장 불가 판정",
+    "GS25, 편의점에 육회·육사시미 도입하며 '초신선' 채널 경쟁 본격화",
+    "미국 식품업계, 2026년을 기점으로 인공색소 퇴출 전환점 선언"
+  ],
+  "sections": {
+    "MacroTrends": [
+      {
+        "cluster_id": "c87dfbc0-8f3a-4eb2-bf5f-638f7356cc39",
+        "title_ko": "2026년, 인공색소 퇴출 원년",
+        "summary_ko": "미국 식품 브랜드와 유통사들이 정책 변화와 소비자 압력에 대응해 인공색소 제거를 본격화하며 2026년이 전환점이 됐다. 성분 투명성 요구가 색소 등 첨가물 전반으로 확산되면 국내 식품·음료 업계도 원료 재검토 압력에 직면할 수 있다.",
+        "is_paywalled": false
+      }
+    ],
+    "식음료": [
+      {
+        "cluster_id": "ed769ceb-31e6-46e1-80a4-c89b6184adbe",
+        "title_ko": "편의점에 육회·육사시미 등장",
+        "summary_ko": "GS25가 육회·육사시미를 포함한 초신선식품 상품군을 편의점에 전면 도입했다. 냉장 물류 고도화를 발판으로, 편의점이 신선식품 최전선 채널로 영역을 넓히는 흐름이 가속화되고 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "a13a057c-8ef8-481c-b7c8-e8638b0d2a85",
+        "title_ko": "건기식 소재 71종·특허 한 권에",
+        "summary_ko": "농진청과 농진원이 건강기능식품 소재 71종과 특허 106건을 집성한 디렉토리북을 발간했다. 소재 발굴·제품화 단계에서 중소 식품기업의 진입 장벽을 낮추는 효과가 기대된다.",
+        "is_paywalled": false
+      }
+    ],
+    "뷰티": [
+      {
+        "cluster_id": "cbb44153-cb5d-418c-bc45-2fb46b2c539b",
+        "title_ko": "프롬랩스, 올리브영서 매출 36배",
+        "summary_ko": "더마 헤어케어 브랜드 프롬랩스가 올리브영 입점 후 8개월 만에 월 매출 36배 성장을 기록했다. 고기능성 단백질 트리트먼트가 올영픽 행사에서 주목받으며 급성장한 사례로, 올리브영 채널이 신규 더마 브랜드의 성장 발판으로 굳어지고 있음을 보여준다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "a498e36e-cd02-4460-afa4-fcf34cef66c3",
+        "title_ko": "코스맥스, 압타좀 전달체 개발 착수",
+        "summary_ko": "코스맥스가 압타머와 리포좀을 결합한 신규 성분 전달체 '압타좀' 개발에 나섰다. 피부 고민별 선택적 전달이 가능해지면 ODM 제형 차별화 경쟁이 성분 전달 기술 쪽으로 무게 중심을 이동할 수 있다.",
+        "is_paywalled": false
+      }
+    ],
+    "패션": [
+      {
+        "cluster_id": "9501b10e-e404-4093-9f6d-a6ff277f7919",
+        "title_ko": "오프라인 매장, 체험 거점으로 재부상",
+        "summary_ko": "온라인 채널의 성장세에도 불구하고 글로벌 대형 체인과 디지털 네이티브 브랜드 모두 오프라인 매장을 성장 필수 경로로 재평가하고 있다. 판매 공간에서 체험 거점으로의 전환이 오프라인 소매 르네상스의 핵심 논리로 자리 잡고 있다.",
+        "is_paywalled": false
+      }
+    ],
+    "라이프스타일": [
+      {
+        "cluster_id": "76daac9f-a9de-4ae8-993d-b7b93107a682",
+        "title_ko": "파르나스호텔, 24년째 나눔 캠페인",
+        "summary_ko": "파르나스호텔이 24년 연속으로 '희망의 크리스마스 트리' 나눔 캠페인을 이어가고 있다. 연말 호텔 마케팅이 단순 판촉을 넘어 브랜드 자산으로 누적되는 사례다.",
+        "is_paywalled": false
+      }
+    ],
+    "소비트렌드": [
+      {
+        "cluster_id": "9a06084c-9422-4229-b11a-59c2ee631bfa",
+        "title_ko": "K-뷰티 2차 도약, 현지화가 관건",
+        "summary_ko": "한국무역협회는 K-뷰티가 사상 최대 수출을 달성한 뒤 지속 성장을 위해 단순 수출에서 현지 유통 구조에 맞는 맞춤 전략으로 전환해야 한다고 진단했다. 수출 주체·시장 다변화가 진행되는 만큼, 권역별 채널과 경쟁 구도를 각각 달리 공략하는 정교함이 요구된다.",
+        "is_paywalled": false
+      }
+    ]
+  },
+  "insight_box_ko": "오늘 브리핑을 관통하는 흐름은 '채널과 성분, 두 축의 동시 고도화'다. GS25의 초신선 도입과 오프라인 소매 재부상은 채널이 단순 판매 통로를 넘어 경험·신선도의 증명 공간으로 진화하고 있음을 보여준다. 뷰티 쪽에서는 코스맥스의 압타좀과 K-뷰티 현지화 전략이 맞물리며 기술 차별화와 유통 정교화가 동시에 요구되는 국면으로 접어들었다. 미국의 인공색소 퇴출과 국내 건기식 소재 집성은 성분 투명성 압력이 식품·뷰티 경계를 가리지 않고 강해지고 있다는 공통 신호다.",
+  "cards_meta": {
+    "c87dfbc0-8f3a-4eb2-bf5f-638f7356cc39": {
+      "category": "MacroTrends",
+      "source_name": "Modern Retail",
+      "source_url": "https://www.modernretail.co/podcasts/2026-artificial-dye-removal-from-food/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+      "original_headline": "2026 marked a turning point for artificial dye removal from food",
+      "languages": [
+        "en"
+      ],
+      "sceep_dimensions": []
+    },
+    "ed769ceb-31e6-46e1-80a4-c89b6184adbe": {
+      "category": "식음료",
+      "source_name": "GN-KO [식음료] 편의점 OR 대형마트",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rUVZ4WkNMNm5ZSWtxMWhXQjI1UmlWYmFPWUxEaDVTMkNsaC1pYzNEdDh6SUFJdjl0NTU5SHVEdWM1dEF3T3JSYW1obW90UktWRGo2dS0xT3dWbERUVjBQZVhPME9kQl9hMnlpMw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "육회·육사시미도 편의점서 산다...GS25, 신선식품 상품군 강화 - 생생비즈플러스",
+      "languages": [
+        "ko",
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "a13a057c-8ef8-481c-b7c8-e8638b0d2a85": {
+      "category": "식음료",
+      "source_name": "Google News KR Food",
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBXb0hIbzNPeHVEU3c4Wi1xMWVPXzAxQ29qVUxDakpyZXI1ZUhGSjFTU0piMTR6emZDTHhKaHNTVXRUejQ0OEdmQVM4a19tTEpnRlVsZUYyWklHOEpGTEtiTmpNZW5GdERiVDNLMkVydw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "농진청, ‘건강기능식품 소재 디렉토리북’ 발간 - 식품음료신문",
+      "languages": [
+        "ko",
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "cbb44153-cb5d-418c-bc45-2fb46b2c539b": {
+      "category": "뷰티",
+      "source_name": "장업신문",
+      "source_url": "https://www.jangup.com/news/articleView.html?idxno=100620",
+      "original_headline": "프롬랩스, 올영 매출 36배↑… 12월 올영세일·라이브 출격",
+      "languages": [
+        "ko",
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "a498e36e-cd02-4460-afa4-fcf34cef66c3": {
+      "category": "뷰티",
+      "source_name": "장업신문",
+      "source_url": "https://www.jangup.com/news/articleView.html?idxno=100636",
+      "original_headline": "코스맥스, 압타머·리포좀 결합 신규 전달체 '압타좀' 기술 개발 나서",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "9501b10e-e404-4093-9f6d-a6ff277f7919": {
+      "category": "패션",
+      "source_name": "Modaes.es",
+      "source_url": "https://www.modaes.com/back-stage/la-tienda-saca-codos-en-un-mundo-de-experiencias",
+      "original_headline": "La tienda física saca codos en un mundo de experiencias",
+      "languages": [
+        "es"
+      ],
+      "sceep_dimensions": []
+    },
+    "76daac9f-a9de-4ae8-993d-b7b93107a682": {
+      "category": "라이프스타일",
+      "source_name": "Google News KR Hospitality",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MWGF6OEVwZVpxSUdTUWpkZWtnYkF5QkFoeTktRGdYX1owSjZsRkl2SXNKaGRIWWc4OTNGVGRRcUJLZGI4eW1TVmlubXhOdWpXeHBXR1liVThZdnNVYUZz?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "파르나스호텔, 24년째 '희망의 크리스마스 트리' 캠페인 진행 - 뉴스1",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "9a06084c-9422-4229-b11a-59c2ee631bfa": {
+      "category": "소비트렌드",
+      "source_name": "뷰티경제",
+      "source_url": "https://www.thebk.co.kr/news/articleView.html?idxno=313112",
+      "original_headline": "K-뷰티, ‘제2의 도약’ 위해 \"국가별 맞춤 유통 전략 필수”",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    }
+  }
+}
