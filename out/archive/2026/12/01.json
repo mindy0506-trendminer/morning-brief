@@ -1,0 +1,219 @@
+{
+  "schema_version": "v2",
+  "exec_summary_ko": [
+    "K-뷰티, 수출 14위 산업 등극…식약처 안전 규제 강화로 글로벌 경쟁력 제고 본격화",
+    "식물성 대체육, 블라인드 테스트 통과 수준까지 진화…비건 소비층 확대 흐름 가속",
+    "중국 국조(国潮) 열풍과 Z세대 소비 감성이 결합하며 자국 브랜드 선호 구도 재편"
+  ],
+  "sections": {
+    "식음료": [
+      {
+        "cluster_id": "041b3d5f-d330-400f-b795-15eff8d6011b",
+        "title_ko": "비건 셰프도 인정한 대체육",
+        "summary_ko": "채식 조리를 고집하던 셰프들이 식물성 대체육의 풍미에 주목하기 시작했다. 대체육이 단순한 환경 소비를 넘어 미식의 영역으로 진입하고 있다는 신호로 읽힌다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "b8c5e1ca-8b82-4b76-b23f-7bf6af2c6862",
+        "title_ko": "대체육 시장, 선택지 급확장",
+        "summary_ko": "대체육 시장이 가파르게 성장하면서 비건 소비자의 선택 폭이 넓어지고 있다. 제품 다양화가 가격 접근성과 맞물려 대중화 속도를 높이는 양상이다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "8c0b9b1b-febd-49fd-8dec-825d964adaea",
+        "title_ko": "식물성 대체육 블라인드 테스트",
+        "summary_ko": "식물성 대체육과 진짜 고기를 구별하기 어려운 수준까지 품질이 올라왔다는 블라인드 테스트 결과가 나왔다. 맛과 식감의 완성도가 소비자 저항을 낮추는 결정적 변수로 부상하고 있다.",
+        "is_paywalled": false
+      }
+    ],
+    "뷰티": [
+      {
+        "cluster_id": "b4c40fe1-a6e7-4f75-8fe2-e8fe920224eb",
+        "title_ko": "K-뷰티, 수출 14위 산업으로",
+        "summary_ko": "화장품이 대한민국 수출 순위 14위에 오르며 반도체·자동차에 이은 핵심 수출 자산으로 자리매김했다. 식약처도 안전 규제 기반 강화 계획을 발표하며 글로벌 신뢰도 제고에 나섰다. 산업 성숙기 진입과 함께 품질 거버넌스가 경쟁력의 새 축이 되고 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "d629eca4-52fe-473f-989f-94d576335d06",
+        "title_ko": "방한 외국인 홈케어 수요 공략",
+        "summary_ko": "앳홈 톰이 'K-뷰티 메디컬 서밋 2027'을 개최하며 방한 외국인을 겨냥한 홈케어 시장을 정조준했다. 의료 관광과 뷰티 케어를 연계한 복합 소비 모델이 새 성장 동력으로 부각되고 있다.",
+        "is_paywalled": false
+      }
+    ],
+    "패션": [
+      {
+        "cluster_id": "93e4f2f6-55a3-40bc-8ea8-fedcc46593be",
+        "title_ko": "중고 명품, 현금·위탁 구조의 이면",
+        "summary_ko": "중고 명품 거래에서 구매는 현금, 판매는 위탁이 관행으로 굳어진 구조적 이유가 주목받고 있다. 리세일 시장의 가격 형성 메커니즘과 소비자 협상력의 불균형이 거래 방식에 그대로 반영된 사례다.",
+        "is_paywalled": false
+      }
+    ],
+    "라이프스타일": [
+      {
+        "cluster_id": "f678a390-b701-40d7-a023-a844b99d73f3",
+        "title_ko": "2026년 인테리어 트렌드 총정리",
+        "summary_ko": "2026년 실내 디자인 트렌드의 핵심 방향이 정리됐다. 기능성과 감성의 균형, 지속 가능 소재 활용이 주요 키워드로 꼽힌다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "701d89cd-6b67-4528-8fba-4216dbe7f690",
+        "title_ko": "AI가 읽어낸 자연친화 인테리어",
+        "summary_ko": "AI 기반 프롭테크 플랫폼 아키스케치가 자연친화적 인테리어가 유행을 주도할 것이라는 분석을 내놨다. 데이터 기반 트렌드 예측이 인테리어 소비 결정에 영향력을 키우고 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "a78115f4-08b6-4cd6-941c-d80830cf369e",
+        "title_ko": "아키스케치가 꼽은 2025 인테리어",
+        "summary_ko": "아키스케치가 2025년 주목할 인테리어 트렌드를 발표했다. 바이오필릭 디자인과 미니멀 감성이 교차하는 흐름이 소비자 공간 취향을 재정의하고 있다.",
+        "is_paywalled": false
+      }
+    ],
+    "소비트렌드": [
+      {
+        "cluster_id": "c9e25c21-b68a-4a77-a23c-b35a5f1ee48f",
+        "title_ko": "Z세대, 무엇에 지갑 여나",
+        "summary_ko": "중국 Z세대의 소비 데이터를 분석한 결과, 경험·자기표현·커뮤니티 소속감이 구매 동인의 상위를 차지하는 것으로 나타났다. 가성비 중심의 전통적 소비 논리와 뚜렷이 다른 감성 소비 패턴이 확인된다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "7aab5b23-2e48-47d1-9377-4ff877e0097b",
+        "title_ko": "화복(华服)으로 세계에 국조 알리기",
+        "summary_ko": "중국 전통 의상 화복이 국조(国潮) 열풍의 상징으로 세계 시장에 적극 소개되고 있다. 문화 자긍심과 패션 소비가 결합된 국조 트렌드가 중국 내 자국 브랜드 선호를 강화하는 동력이 되고 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "e2565894-0394-482a-99b1-c9558281d8f1",
+        "title_ko": "국조 열풍과 문화 자신감",
+        "summary_ko": "국조(国潮) 현상이 단순한 유행을 넘어 문화적 자신감의 표출로 자리잡아야 한다는 논의가 확산되고 있다. 소비 트렌드와 국가 정체성이 교차하는 지점이 브랜드 전략의 핵심 변수로 부상하는 양상이다.",
+        "is_paywalled": false
+      }
+    ]
+  },
+  "insight_box_ko": "오늘 브리핑을 관통하는 흐름은 '문화 정체성이 소비 경쟁력으로 전환되고 있다'는 점이다. K-뷰티가 수출 산업으로 도약한 경로와 중국 국조 열풍이 Z세대 지갑을 여는 방식은 본질적으로 같은 구조다. 한쪽에서는 대체육이 맛의 완성도로 대중 시장 진입을 타진하고, 다른 쪽에서는 자연친화 공간 감성이 AI 분석으로 검증되고 있다. 감성·정체성·기술 세 축이 동시에 소비 의사결정을 재편하는 국면으로, 단일 카테고리 대응보다 교차 전략이 필요한 시점이다.",
+  "cards_meta": {
+    "041b3d5f-d330-400f-b795-15eff8d6011b": {
+      "category": "식음료",
+      "source_name": "GN-KO [식음료] 대체육 OR 비건",
+      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43QWZ2QU9qTGM0WWRBLVA3U25GWUlVcDh4Yzl6V3pZYW1uUDdXS1pPeGQ3NnowM1FvMnlYUlRScEdYTVhLOWdCejVjQUNtOUJ4NVdyeXFJb1pya3R2V1Jib0dXTmhZSmJkS1pycWdzb0hfVVE?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "속세의 비건 셰프, ‘고기 맛’에 빠지다 - 한겨레",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "b8c5e1ca-8b82-4b76-b23f-7bf6af2c6862": {
+      "category": "식음료",
+      "source_name": "GN-KO [식음료] 대체육 OR 비건",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HSnA2RFJ1RFdqNVRxSEJQRlo1NzZBVE52YktyazBvWTFtNDF6RWMtR1B2bDFucmR4RHBhZHIxQ2Uwa3M1dWU0TmxHVkFINjJGb0hhLWFDSmdYQdIBX0FVX3lxTE83QnN1UWhQYTR1ajU4UGIzNGhzSHdsYUNwNU1QT3QtLWNGbFhweW8xT3NZUl9hUXp3RFpNdjk2dEZ2NGJMNUNFN19pRGlFMlNQWkRNZ2gxVzJwOUk5bGc4?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "‘대체육’ 시장 급성장세…‘비건’ 소비자 선택 폭 넓어진다 - 경향신문",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "8c0b9b1b-febd-49fd-8dec-825d964adaea": {
+      "category": "식음료",
+      "source_name": "GN-KO [식음료] 대체육 OR 비건",
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tY2U3c1B5MUZ5OTFxRjJ3UzRoYTFVa3c5M2V2M0hURDNJbGlzeUpSbzU1ajZxcURValhTcGRDRmtGR3JsYlN0ZkM1VEdBRF9sY2I5NEN3?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "요새 '식물성 대체육', 진짜 고기와 구별 가능할까...블라인드 테스트를 해봤다 - 중앙일보",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "b4c40fe1-a6e7-4f75-8fe2-e8fe920224eb": {
+      "category": "뷰티",
+      "source_name": "뷰티경제",
+      "source_url": "https://www.thebk.co.kr/news/articleView.html?idxno=313180",
+      "original_headline": "'동동구리무'에서 K-뷰티까지…대한민국 14위 수출산업으로 우뚝",
+      "languages": [
+        "ko",
+        "ko",
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "d629eca4-52fe-473f-989f-94d576335d06": {
+      "category": "뷰티",
+      "source_name": "Google News KR Beauty",
+      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1uTWJtZzRHWXVyUGUtUDNVcGpNRFdKaFlONHYyUVp5Z1d4ZTAtTGRibzVYbWRweTFtLU9VRC1YejBEaWlZVUpmenY4cDB1OVNEbVl6amVnU1k4MHVr?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "앳홈 톰, 'K-뷰티 메디컬 서밋 2027' 성료 - 뉴스핌",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "93e4f2f6-55a3-40bc-8ea8-fedcc46593be": {
+      "category": "패션",
+      "source_name": "GN-KO [패션] 리세일 OR 중고명품",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QbDFLWWtzRlhEbm1DWTFNaGZXbGV0QUJ1N3hUcDlESVZGTExINjdiYnFxN25CUFR5b2FfLW0zRGw5a0hOdzFQelZ1VmdQVUhpWmVuS25OamUyYzIwbFo2Mg?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "중고명품 살 때는 현금, 팔 때는 위탁? 어째서... - 뉴시스",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "f678a390-b701-40d7-a023-a844b99d73f3": {
+      "category": "라이프스타일",
+      "source_name": "GN-KO [라이프스타일] 인테리어 트렌드",
+      "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9XeVhZN3BTanJkblBWcnJFVXo5LUMyQ1ZFWlRVcHNvb05SMWhvZTFzZDhlb2dlVm9tc1BNWDBOS3FJb0x0WVlGWmRqWDh6ZGs?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "실내 인테리어 디자인: 2026년 최신 트렌드 - 브런치",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "701d89cd-6b67-4528-8fba-4216dbe7f690": {
+      "category": "라이프스타일",
+      "source_name": "GN-KO [라이프스타일] 인테리어 트렌드",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9nSzNLYlY3Z2xJZlNkdVEwdjZlV0pLb19RcFhfa3lMRy04VXVQNDVRSTk4SnY4REV3ZTZzdlZmVGMzRkg0a1lkd3N1RXMzXzJSUHRYLUFqbU4zaVBvcnB5bGZNbXBreXRMa0E?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "AI 프롭테크 아키스케치, 자연친화 인테리어 유행 공개 - AI타임스",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "a78115f4-08b6-4cd6-941c-d80830cf369e": {
+      "category": "라이프스타일",
+      "source_name": "GN-KO [라이프스타일] 인테리어 트렌드",
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1aEtpaWVwQ19vX0Z0Yk1OLURsVy1IV1JtVklWMHJpYnBXQV9sU2J0UmFuQjZxQVljTGp6bVljZzd2MUp5VUtRSVhnSlY2bUk1WEkzeGVhWUxDZk1ZVlU0VUJ1cldtLUNfNWJz?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "아키스케치, 2025년 주목받을 인테리어 트렌드 - 한국건설신문",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "c9e25c21-b68a-4a77-a23c-b35a5f1ee48f": {
+      "category": "소비트렌드",
+      "source_name": "GN-ZH [소비트렌드] Z世代 消费",
+      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbnJJTHlJY05JZjQ0dVJJdnFqRjhuVE9FanhpRG5kUERnZGNNdGVnVTQxNWdLTUh1aFowaVgwUkk5VWVYeUNWay1QXzFCVlFkdHFJRVFBSldVZ0E5U1RzT25sbm1OY1pYZ2g0YUhiZF8yUGl1OV9ycTdCS1NtYzNiRTZNeXoyUzdvdnl3RlZhWQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "“Z世代”消费数据洞察：这届“后浪”会为什么买单? - 21财经",
+      "languages": [
+        "zh"
+      ],
+      "sceep_dimensions": []
+    },
+    "7aab5b23-2e48-47d1-9377-4ff877e0097b": {
+      "category": "소비트렌드",
+      "source_name": "GN-ZH [소비트렌드] 国潮",
+      "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9HUGx3bWZSZzcyS2NzWU1LdnM5Ykh3WVlkQVZ4SlIzNkE0SnBxR20tOW5uZG0yelppUG9NUG5SUXZDeHlaRjNhaXBNak5zUC12VUs0ajFoaEI1NTB0Qmo5ZG1OZTQ5UVg5c0RYeHNVNGVIWl9uYTRTa21R?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "向世界展示中国华服之美（新国潮） - 人民日报",
+      "languages": [
+        "zh"
+      ],
+      "sceep_dimensions": []
+    },
+    "e2565894-0394-482a-99b1-c9558281d8f1": {
+      "category": "소비트렌드",
+      "source_name": "GN-ZH [소비트렌드] 国潮",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiWXZsU05qV2VrYTJzc09ISVNoSGxwOE9PWC1UM1ZwNS1LVHBQRkFsS3hyUG1FclBuRWdmVkFpTGp0dDZCRU40ZnR2T1VVcUF5X0N6LXhEUW1JdlVKX1ctLQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "“国潮”澎湃 如何更好彰显文化自信 - 光明网",
+      "languages": [
+        "zh"
+      ],
+      "sceep_dimensions": []
+    }
+  }
+}
