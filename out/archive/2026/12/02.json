@@ -1,0 +1,155 @@
+{
+  "schema_version": "v2",
+  "exec_summary_ko": [
+    "뷰티: 중국 티몰 K-뷰티 마스크팩 판매량 전년 대비 62.9% 급감, 양극화 심화",
+    "라이프스타일: AI가 언어별로 호텔 추천 순위를 다르게 제시, 국내 숙박업계 주목",
+    "식음료: 겨울 비타민 간편 섭취 수요 부상, 식품업계 건기식 채널 경쟁 본격화"
+  ],
+  "sections": {
+    "식음료": [
+      {
+        "cluster_id": "7c4c72ec-668d-420b-b917-6a2033d1c5a7",
+        "title_ko": "겨울 비타민, 간편 섭취 경쟁 가속",
+        "summary_ko": "겨울철 면역 관리 수요가 높아지면서 식품업계가 간편하게 섭취할 수 있는 비타민 제형 개발에 집중하고 있다. 건강기능식품 시장에서 편의성이 성분 차별화만큼 중요한 구매 기준으로 자리 잡는 흐름이다.",
+        "is_paywalled": false
+      }
+    ],
+    "뷰티": [
+      {
+        "cluster_id": "c3552dae-81de-4dcf-be15-708caa6351b6",
+        "title_ko": "티몰 K-뷰티 마스크팩 급락",
+        "summary_ko": "2026년 11월 중국 티몰 한국관 마스크팩 TOP10 판매량이 6만2000개로, 전년 동월 대비 62.9% 감소했다. 카테고리 전체가 쪼그라드는 가운데 상위 소수 브랜드로의 쏠림 현상이 심화되고 있어, 중소 K-뷰티 브랜드의 중국 채널 전략 재검토가 시급하다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "8a72c019-f095-49af-a599-586aefb35ace",
+        "title_ko": "코스맥스 \"경쟁력이 먼저\"",
+        "summary_ko": "한중 정상회담 이후 한한령 완화 기대감이 커졌지만, 코스맥스는 중국 현장에서 체감 변화가 없다고 밝혔다. 중국 로컬 브랜드의 약진 속에 규제 완화보다 제품 경쟁력 확보가 더 근본적인 과제라는 진단이다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "1c5c1fa4-f4d6-4530-b61a-852bd996c60c",
+        "title_ko": "올리브영 어워즈, 연말 트렌드 지표로",
+        "summary_ko": "올리브영이 고객 구매 데이터 기반의 '2026 올리브영 어워즈'를 발표하고 12월 올영세일을 시작했다. 12회를 맞은 이 어워즈는 단순 판촉을 넘어 K-뷰티 연간 소비 흐름을 집약하는 업계 기준 지표로 굳어지고 있다.",
+        "is_paywalled": false
+      }
+    ],
+    "라이프스타일": [
+      {
+        "cluster_id": "d5103e72-19da-4ebb-bf8b-af99455fe286",
+        "title_ko": "AI 호텔 추천, 언어별 순위 달라진다",
+        "summary_ko": "모티브인텔리전스가 공개한 'CiteOn Index'에 따르면 같은 명동 호텔도 한국어 질문에선 10위, 일본어 질문에선 1위로 AI 추천 순위가 엇갈렸다. 숙박업계가 검색 최적화를 넘어 AI 추천 최적화를 별도 전략으로 다뤄야 할 시점이 왔음을 시사한다.",
+        "is_paywalled": false
+      }
+    ],
+    "소비트렌드": [
+      {
+        "cluster_id": "4a4a4c05-3a4a-4acb-b55d-8f4c29edea64",
+        "title_ko": "중국 Z세대 소비 데이터 해부",
+        "summary_ko": "21재경이 중국 Z세대 소비 데이터를 분석한 결과, 이들의 구매 결정 요인이 가격보다 가치관 부합 여부에 쏠려 있음이 드러났다. K-뷰티·식품 브랜드가 중국 Z세대를 공략할 때 단순 할인보다 브랜드 정체성 소구가 더 유효하다는 함의다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "6e50bd81-7305-443e-813c-6c626a279a06",
+        "title_ko": "Z세대 지갑을 움직이는 힘",
+        "summary_ko": "중국 Z세대 소비 선호 트렌드 분석에서 체험·자기표현·커뮤니티 소속감이 주요 구매 동인으로 확인됐다. 제품 기능 경쟁만으로는 이 세대의 충성도를 확보하기 어렵다는 점이 거듭 확인된다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "13f98812-9f76-42bd-bca4-dc5f83952145",
+        "title_ko": "신1선 도시 Z세대, 쿠폰 소비 부상",
+        "summary_ko": "청두·항저우·충칭이 중국 'Z세대 친화 도시' 상위 3위에 올랐으며, 할인 쿠폰을 전략적으로 활용하는 '신영권 청년' 군이 새 소비 세력으로 주목받고 있다. 1선 도시 외 신1선 도시 공략이 K-소비재 중국 확장의 현실적 경로임을 보여 준다.",
+        "is_paywalled": false
+      }
+    ]
+  },
+  "insight_box_ko": "오늘 브리핑을 관통하는 핵심 맥락은 '중국 시장의 구조 재편'과 'AI가 바꾸는 소비 접점'이다. 티몰 마스크팩 급락과 코스맥스의 현장 진단은 한한령 완화 기대가 실제 매출 회복으로 이어지지 않음을 동시에 가리키며, K-뷰티의 중국 전략이 채널 최적화를 넘어 제품 경쟁력 재정의 단계로 넘어갔음을 보여 준다. 한편 AI가 언어별로 호텔 추천 순위를 달리 제시한다는 사실은 소비재 전반에서 'AI 추천 최적화'가 새로운 마케팅 과제로 부상하고 있음을 예고한다. 중국 Z세대 소비 데이터가 거듭 가리키는 체험·가치관 소구 트렌드까지 더하면, 브랜드가 대응해야 할 전선이 가격·채널에서 정체성·알고리즘으로 이동하고 있다는 결론에 닿는다.",
+  "cards_meta": {
+    "7c4c72ec-668d-420b-b917-6a2033d1c5a7": {
+      "category": "식음료",
+      "source_name": "Google News KR Food",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1hRXRSa1VMRmhNdThRbkMzZVhNRUxGeE5SMXl5bG5aLXJ2VFVXd2ttOENob2NZaTgwODlBZzhoUmU4a08yajhTVW1jeWIxM0I2a21udVhoVkhQMHh3MzRZeHRNakk1dUtUYXhNZA?oc=5",
+      "original_headline": "겨울 건강관리 돕는 비타민…식품업계, 간편한 영양 섭취 주목 - 매경헬스",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "c3552dae-81de-4dcf-be15-708caa6351b6": {
+      "category": "뷰티",
+      "source_name": "뷰티경제",
+      "source_url": "https://www.thebk.co.kr/news/articleView.html?idxno=313086",
+      "original_headline": "11월 티몰 K-뷰티 마스크팩 분석① 판매량 62.9% 감소...양극화 심화",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "8a72c019-f095-49af-a599-586aefb35ace": {
+      "category": "뷰티",
+      "source_name": "뷰티경제",
+      "source_url": "https://www.thebk.co.kr/news/articleView.html?idxno=313149",
+      "original_headline": "[중국을 보는 K-뷰티④] 코스맥스 \"한한령보다 중요한 건 제품 경쟁력\"",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "1c5c1fa4-f4d6-4530-b61a-852bd996c60c": {
+      "category": "뷰티",
+      "source_name": "장업신문",
+      "source_url": "https://www.jangup.com/news/articleView.html?idxno=100641",
+      "original_headline": "CJ올리브영, ‘2026 올리브영 어워즈’ 공개∙∙∙12월 올영세일 실시",
+      "languages": [
+        "ko",
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "d5103e72-19da-4ebb-bf8b-af99455fe286": {
+      "category": "라이프스타일",
+      "source_name": "GN-KO [라이프스타일] 호캉스 OR 호텔",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sUVd1QWc4Sy01Y1FUUV9rNWk4TjRTWENTazlMaUJVVS0wQmlZU2QzamtNZG50WXNWQTVmdVpyUnV2ZURBckg5UkFIaEZUNDNFS3R6M0tnV3FRZ0dOVDRzOGJaTm02MlBTdGxJX0RkRmI?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "모티브인텔리전스, AI 호텔 추천 순위 분석 - 숙박매거진",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "4a4a4c05-3a4a-4acb-b55d-8f4c29edea64": {
+      "category": "소비트렌드",
+      "source_name": "GN-ZH [소비트렌드] Z世代 消费",
+      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbnJJTHlJY05JZjQ0dVJJdnFqRjhuVE9FanhpRG5kUERnZGNNdGVnVTQxNWdLTUh1aFowaVgwUkk5VWVYeUNWay1QXzFCVlFkdHFJRVFBSldVZ0E5U1RzT25sbm1OY1pYZ2g0YUhiZF8yUGl1OV9ycTdCS1NtYzNiRTZNeXoyUzdvdnl3RlZhWQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "“Z世代”消费数据洞察：这届“后浪”会为什么买单? - 21财经",
+      "languages": [
+        "zh"
+      ],
+      "sceep_dimensions": []
+    },
+    "6e50bd81-7305-443e-813c-6c626a279a06": {
+      "category": "소비트렌드",
+      "source_name": "GN-ZH [소비트렌드] Z世代 消费",
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOTRyS0VQMDlMdkcxd0VoaGE0YVQ4Tlk4Q2pqYUxndnNWTzhSTTRMc2M1ckozU0JJc2RNLU5Fa1NiNnN6bldOd1dKQjVQaDlZalRqS3hxeEw3YnFmUXUzVHlqbjlKSExGQ1IzTGRnN29uQnJ0TTByNGQ2aHFoZXk0Q1ZpRzVoN1VKdTdPcQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "谁动了Z世代的钱包？浅析Z世代青年消费偏好趋势 - 21财经",
+      "languages": [
+        "zh"
+      ],
+      "sceep_dimensions": []
+    },
+    "13f98812-9f76-42bd-bca4-dc5f83952145": {
+      "category": "소비트렌드",
+      "source_name": "GN-ZH [소비트렌드] Z世代 消费",
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObFBkSWZYSkVYdjZSS1BJX0VhRy1fNE1ZYlJiMl9xeDIzUUV0TUhzaVljUWs1N2NYRncyNDAzczNSV1luLU9vZDE2MUU5YXFyMm1PY2ttLUVieGlsY2gtMjU4TFN0d3NBNEF1YlI3U0tSOElOWElrNnA4WkJITms2Q1FnV3hoYlczSlR5UA?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "新一线城市Z世代消费趋势报告：成都、杭州、重庆获得“Z世代友好城市榜”前三名，“新领券青年”群体兴起 - 21财经",
+      "languages": [
+        "zh"
+      ],
+      "sceep_dimensions": []
+    }
+  }
+}
