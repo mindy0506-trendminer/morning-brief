@@ -1,0 +1,177 @@
+{
+  "schema_version": "v2",
+  "exec_summary_ko": [
+    "K-뷰티 역직구 수출, 5년 새 3.6배 급성장하며 중소 브랜드 해외 진출 핵심 경로로 부상",
+    "올리브영 어워즈, 국내 소비자 구매 데이터 기반 브랜드 장기 충성도 지표로 자리매김",
+    "AI 쇼핑 에이전트 대중화는 2027년 이후로 지연, 그러나 유통사 대비는 이미 시작"
+  ],
+  "sections": {
+    "식음료": [
+      {
+        "cluster_id": "201b82f4-437d-4003-965c-8139d0e7907a",
+        "title_ko": "강원 비건 푸드 페스타 개막",
+        "summary_ko": "강원도 농·특산물과 비건 문화를 결합한 미식 관광 행사 '2026 강원 비건 푸드 페스타'가 6월 개막했다. 지역 농업과 비건 소비 트렌드를 연계해 미식 관광 수요를 흡수하려는 시도로 읽힌다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "a4fb8b36-5cf4-4be4-8e05-d774ae4ade1e",
+        "title_ko": "불황에 식은 대체육 열풍",
+        "summary_ko": "경기 침체가 이어지면서 대체육 소비 열기가 급격히 꺾이고 있다. '환경보다 생계'라는 소비자 인식 전환이 가속화되며, 가치 소비보다 가격 합리성이 식품 구매의 우선 기준으로 복귀하는 흐름이다.",
+        "is_paywalled": false
+      }
+    ],
+    "뷰티": [
+      {
+        "cluster_id": "bf6bcc19-2b18-4ec7-ada4-05e2c031147c",
+        "title_ko": "정샘물 쿠션, 6년 연속 1위 수성",
+        "summary_ko": "정샘물 '에센셜 스킨 누더 쿠션'이 2026 올리브영 어워즈 쿠션 부문에서 6년 연속 정상을 지켰다. 실구매 데이터 기반 선정 방식인 만큼, 단순 인지도를 넘어선 반복 구매 충성도를 입증한 셈이다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "91a1d027-1f52-4303-bc6e-ae137eaaa4ba",
+        "title_ko": "닥터포헤어, 샴푸 부문 8년 왕좌",
+        "summary_ko": "닥터포헤어가 올리브영 어워즈 샴푸 부문에서 8년 연속 수상하며 두피 케어 카테고리 절대 강자의 위치를 굳혔다. 기능성 샴푸 시장 경쟁이 치열해지는 환경에서 장기 점유율 방어에 성공한 보기 드문 사례다.",
+        "is_paywalled": false
+      }
+    ],
+    "패션": [
+      {
+        "cluster_id": "2edec639-c596-4f2b-9598-470b25742dd8",
+        "title_ko": "2026 대한민국 패션대상 성료",
+        "summary_ko": "'2026 대한민국 패션대상'이 K-패션의 현재와 미래를 조망하는 자리로 마무리됐다. 국내 패션 산업의 성과를 공식화하는 연례 행사로서, K-패션 브랜딩의 집결지 역할을 이어가고 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "4024cd10-ba18-4393-af5b-6b5b37076e26",
+        "title_ko": "NC웨이브 전주점, K-뷰티·패션 거점으로 재편",
+        "summary_ko": "이랜드리테일이 NC웨이브 전주점을 K-뷰티·K-패션 중심 구조로 전면 리뉴얼했다. 지방 오프라인 유통 공간을 한류 소비재 허브로 재정의하는 전략으로, K-콘텐츠 소비 열기를 오프라인 집객으로 연결하려는 시도다.",
+        "is_paywalled": false
+      }
+    ],
+    "라이프스타일": [
+      {
+        "cluster_id": "1ff211bc-9fc3-4236-9f4a-577c68d75821",
+        "title_ko": "제주 세화리, 로컬 커뮤니티호텔 착공",
+        "summary_ko": "제주시 구좌읍 세화리에 지역 밀착형 커뮤니티호텔이 착공됐다. 대형 체인 호텔과 차별화된 로컬 거점 모델로, 2028년 개관을 목표로 한다. 제주 관광의 분산화·소규모 체류형 전환 흐름과 맞닿아 있다.",
+        "is_paywalled": false
+      }
+    ],
+    "소비트렌드": [
+      {
+        "cluster_id": "3be4d397-b87a-4e26-9550-e27be88fab7b",
+        "title_ko": "K-뷰티 역직구, 5년 새 3.6배 성장",
+        "summary_ko": "글로벌 이커머스 확산과 K-컬처 열풍이 맞물리며 K-뷰티 역직구 수출이 올해 1~10월 기준 전년 대비 62.8% 증가했다. 중소·중견 브랜드에게 역직구 채널이 해외 진출의 첫 관문이자 수출 다변화 수단으로 자리 잡고 있다는 점이 주목된다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "d55484da-b4d4-4079-aef1-e44706194c61",
+        "title_ko": "AI 쇼핑 에이전트, 대중화는 아직",
+        "summary_ko": "자율 구매 AI 에이전트를 신뢰하는 소비자는 2027년에도 소수에 그칠 전망이다. 그러나 유통사들은 이미 대비 체계를 갖추고 있어, 소비자 수용 속도보다 공급 측 준비가 앞서가는 구도가 형성되고 있다.",
+        "is_paywalled": false
+      }
+    ]
+  },
+  "insight_box_ko": "오늘 브리핑을 관통하는 핵심은 'K-소비재의 채널·공간 재편'이다. K-뷰티는 역직구 이커머스로 해외 접점을 넓히고, 오프라인 유통은 NC웨이브처럼 K-뷰티·패션 거점으로 재구성되며, 올리브영 어워즈는 장기 충성 브랜드를 가시화하는 공신력 있는 지표로 기능하고 있다. 동시에 대체육 소비 위축은 가치 소비 피로가 현실화됐음을 보여주며, AI 쇼핑 에이전트의 지연된 대중화는 유통 구조 변화의 속도가 기대보다 완만함을 시사한다. 채널은 빠르게 다변화되지만 소비자의 실제 행동 변화는 훨씬 천천히 따라온다는 역설이 여러 섹션에서 동시에 관찰된다.",
+  "cards_meta": {
+    "201b82f4-437d-4003-965c-8139d0e7907a": {
+      "category": "식음료",
+      "source_name": "GN-KO [식음료] 대체육 OR 비건",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OTEotMGJDY2l2UzlqZGdiaG9OclRrZ3k0b3RqMTdNaW1TTmlINnAwVXRQbWR6dGUtaWVMWlNpSVgxYnVJMEtxcWhOZGhEVHUyXzl6Q1gzZXhtUdIBX0FVX3lxTE1LWGRHYkFjdDQ2bjdPTjlDSC1KYThoMEZtMkNCT2hLbC1FS2JLalV2bENMa09rLVBuWHo4OGIzMXc0RmtCTGhXa3JKVGFOdjljdEcwSW1fYWk0dGJfNGt3?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "“농·특산물과 비건 문화 접목한 미식 관광 행사 열린다”···‘2026 강원 비건 푸드 페스타’ 6월 13일 개막 - 경향신문",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "a4fb8b36-5cf4-4be4-8e05-d774ae4ade1e": {
+      "category": "식음료",
+      "source_name": "GN-KO [식음료] 대체육 OR 비건",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5LRHlFYUVDdEpydFI5UXZEWlRUc1UtU2MzcXdORVA2dGtTZzh0Xy1UeFQwdVVvTlk5dHZyVno2WHNjSkVTS2NVOUpkMUxxUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "“먹고 살아야 환경도 생각”…불황에 식은 대체육 열풍 - 전자신문",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "bf6bcc19-2b18-4ec7-ada4-05e2c031147c": {
+      "category": "뷰티",
+      "source_name": "장업신문",
+      "source_url": "https://www.jangup.com/news/articleView.html?idxno=100681",
+      "original_headline": "정샘물 ‘에센셜 스킨 누더 쿠션’ 2026 올리브영 어워즈 쿠션 부문 1위",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "91a1d027-1f52-4303-bc6e-ae137eaaa4ba": {
+      "category": "뷰티",
+      "source_name": "GN-KO [뷰티] 올리브영",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uU0pHamxIMHUwaHNPaGxkSXpCNmFTNFF4alZZb0ZaU1dONGZfc1c0VS1UV0V4RENTY2JlQ0VUbF9xcmprOXNUaWtmRThzeFp6SmdaQkRYRE5ZVEdSMk5RdW9HTEpLTzNoRUHSAW9BVV95cUxNdlpIMER3aS1CZHRqTE5VNjYyZGw4ZVNhTmhmMjd3Wm02VmVnMkNPTFU3M1llVDJJZmFIUXU0TmVUbDB5TlBvTDJLamlEQkE0TGIyZDNFTEJZQ0xIN1R2ZWNwSWpBR2RTWVQ1XzhJWG8?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "닥터포헤어, 올리브영 어워즈 샴푸 부문 8년 연속 수상 - 머니투데이",
+      "languages": [
+        "ko",
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "2edec639-c596-4f2b-9598-470b25742dd8": {
+      "category": "패션",
+      "source_name": "GN-KO [패션] K패션",
+      "source_url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9YdzJsOUhkcERYNk9GUXhCdHZrczU3MEItVkh6eVB4d0ZKa1hkTFhOa3g3cHNIMDhzYXAwZlJld3MzSy1KYUE?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "K-패션의 오늘과 내일을 한자리에… ‘2026 대한민국 패션대상’ 성료 - 패션서울",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "4024cd10-ba18-4393-af5b-6b5b37076e26": {
+      "category": "패션",
+      "source_name": "Google News KR Fashion",
+      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2U2FhbEpORFRxWGpLbVlrWkdud3JyQWN1bkpfUXg3bDJhRVZNdVRmRmp2NVpNelU2bUFBbXdia19zTkdxUGNVZVladnNLbElHTHc0Z2t2bzJWbXVXZ0VNRjg5RWVMQVZYTV9rQXFfbUItTGM?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "이랜드리테일 NC웨이브 전주점, K-뷰티·패션 중심으로 새단장 - 오늘경제",
+      "languages": [
+        "ko",
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "1ff211bc-9fc3-4236-9f4a-577c68d75821": {
+      "category": "라이프스타일",
+      "source_name": "Google News KR Hospitality",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XTm5EZ3JReWFjd3EyTWdyNVZEaVBGcmExa3RMZ1V5YzdsdmlPZzBIT0FDZ05JNDN1MkJxMGNXTnpRejNTeHk4NjlWZDlLZXhFNjZORUVoZ1JTWWVTRFJhYUtxWk41MjVVZUhjTGNR?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "제주시 구좌읍 세화리 로컬커뮤니티호텔 착공 … 2028년 개관 - 제주투데이",
+      "languages": [
+        "ko",
+        "ko",
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "3be4d397-b87a-4e26-9550-e27be88fab7b": {
+      "category": "소비트렌드",
+      "source_name": "장업신문",
+      "source_url": "https://www.jangup.com/news/articleView.html?idxno=100694",
+      "original_headline": "K-뷰티 앞세워 날개 단 역직구 수출, 5년 새 3.6배 성장",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "d55484da-b4d4-4079-aef1-e44706194c61": {
+      "category": "소비트렌드",
+      "source_name": "Retail Dive",
+      "source_url": "https://www.retaildive.com/news/ai-power-shoppers-retail-strategy/876178/",
+      "original_headline": "AI power shoppers will remain scant in 2027, but that’s not stopping retailers",
+      "languages": [
+        "en"
+      ],
+      "sceep_dimensions": []
+    }
+  }
+}
