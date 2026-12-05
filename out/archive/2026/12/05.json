@@ -1,0 +1,207 @@
+{
+  "schema_version": "v2",
+  "exec_summary_ko": [
+    "K-뷰티 스타트업 해외 진출 지원 체계가 정부·기관 주도로 본격 가동되는 흐름",
+    "불황 속 대체육·비건 열풍 주춤, 가치 소비보다 가격 실용주의로 무게 이동",
+    "중고 명품 시장, 겨울 대형 할인 행사로 리세일 수요 흡수 경쟁 가열"
+  ],
+  "sections": {
+    "식음료": [
+      {
+        "cluster_id": "9a68d3af-78a2-499e-bfd2-05a5e2abf02c",
+        "title_ko": "불황에 꺾인 대체육 열풍",
+        "summary_ko": "경기 침체가 길어지면서 대체육·비건 소비가 눈에 띄게 위축됐다. '환경보다 생계'라는 현실 논리가 가치 소비를 앞서며, 프리미엄 가격대 비건 제품의 수요 기반이 흔들리고 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "31358bfa-80a5-44c9-99dc-276633c8a2f7",
+        "title_ko": "비건 페어가 보여준 산업의 현주소",
+        "summary_ko": "베지노믹스-비건페어 인 서울 현장에서는 성장 가능성과 함께 상업화의 한계도 드러났다. 대체육 수요 위축이라는 거시 흐름과 나란히 놓고 보면, 비건 시장은 볼륨보다 니치 심화 전략으로 방향을 틀 가능성이 크다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "f3d500d2-36d4-4b9b-9416-91640492756e",
+        "title_ko": "강원 비건 푸드 페스타, 지역 농산물과 연계",
+        "summary_ko": "강원도가 지역 농·특산물과 비건 문화를 결합한 미식 관광 행사를 기획했다. 순수 비건 수요보다 지역 관광·로컬푸드 맥락에서 비건을 재포지셔닝하려는 시도로 읽힌다.",
+        "is_paywalled": false
+      }
+    ],
+    "뷰티": [
+      {
+        "cluster_id": "3b31edf5-5c65-4c0b-a6f0-98495772ce24",
+        "title_ko": "K-뷰티 스타트업, 기관 지원 타고 해외로",
+        "summary_ko": "기술보증기금이 K-뷰티 스타트업 대상 글로벌 성장 전략 세미나를 개최했다. 복수 매체가 동시에 보도한 만큼 정책·금융 기관의 K-뷰티 해외 진출 지원이 체계화 단계에 접어들고 있음을 시사한다.",
+        "is_paywalled": false
+      }
+    ],
+    "패션": [
+      {
+        "cluster_id": "95a39b67-d9d5-4323-9550-d1b2fe5b079d",
+        "title_ko": "구구스, 중고 명품 최대 65% 할인 행사",
+        "summary_ko": "중고 명품 플랫폼 구구스가 윈터 페스타를 열고 최대 65% 할인을 내걸었다. 경기 위축기에 명품 소비 욕구를 리세일 채널로 흡수하려는 전략이 뚜렷하다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "30f555c3-71e6-4b18-8544-1c65d7f0dcf9",
+        "title_ko": "겨울 중고 명품, 주류 매체도 주목",
+        "summary_ko": "중앙일보 라이프 트렌드 섹션이 최상급 컨디션 중고 명품 대규모 할인을 집중 조명했다. 리세일이 틈새 채널을 넘어 일반 소비자의 명품 접근 경로로 자리잡았음을 보여주는 신호다.",
+        "is_paywalled": false
+      }
+    ],
+    "라이프스타일": [
+      {
+        "cluster_id": "a9389693-2245-40d5-998c-63bb4dccfaac",
+        "title_ko": "파르나스, 신세경으로 브랜드 재정비",
+        "summary_ko": "파르나스호텔앤리조트가 배우 신세경을 브랜드 앰배서더로 발탁하고 첫 브랜드 필름을 공개했다. 고급 호텔군이 셀러브리티 협업으로 이미지 고급화와 젊은 층 유입을 동시에 노리는 행보다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "3b9eb9eb-cfb0-4ea0-89b4-033834afa50e",
+        "title_ko": "2026년 실내 인테리어 트렌드 정리",
+        "summary_ko": "2026년 실내 인테리어 디자인의 주요 방향이 소개됐다. 소비자 주거 공간에 대한 관심이 지속되는 가운데, 트렌드 선점을 원하는 홈퍼니싱·건자재 업계의 참고 자료로 활용도가 높다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "749bf16e-3f2b-4c77-8136-5770fe3a5ed8",
+        "title_ko": "호텔외식조리 현장 교육 확대",
+        "summary_ko": "대구공업대학교 호텔외식조리계열이 산업체 현장 견학과 브런치 체험 프로그램을 운영했다. 호텔·외식업계 인력 수요가 회복되는 흐름 속에서 실무 중심 양성 과정이 강화되고 있다.",
+        "is_paywalled": false
+      }
+    ],
+    "소비트렌드": [
+      {
+        "cluster_id": "9f26930e-218a-4853-b8d9-2de37592f3fe",
+        "title_ko": "올리브영, 인재육성 체계로 3년 연속 대상",
+        "summary_ko": "CJ올리브영이 대한민국 인적자원개발대상 종합대상을 3년 연속 수상했다. 사업 전략과 구성원 성장을 연계한 체계적 인재 육성이 평가받은 것으로, 유통·뷰티 복합 채널 경쟁력의 내부 기반을 보여준다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "12d6f677-65a3-419f-8faa-4e407abe8841",
+        "title_ko": "Z세대 소비 패턴, 글로벌 관심 지속",
+        "summary_ko": "스페인어권 매체가 Z세대 소비 트렌드를 재조명했다. 한국뿐 아니라 중남미 시장에서도 Z세대의 구매 행동 분석이 활발해지고 있어, 글로벌 소비재 브랜드의 세대별 전략 수립에 시사점을 준다.",
+        "is_paywalled": false
+      }
+    ]
+  },
+  "insight_box_ko": "오늘 브리핑을 관통하는 키워드는 '가치 소비의 선택적 후퇴'다. 대체육·비건 열풍이 불황 앞에 주춤하는 한편, 중고 명품 리세일 시장은 오히려 확장되고 있다. 소비자는 환경·윤리 소비를 포기한 것이 아니라 비용 대비 체감 만족도가 낮은 영역부터 먼저 거르고 있다는 해석이 설득력을 얻는다. K-뷰티의 해외 진출 지원 체계화와 올리브영의 내부 역량 고도화는 같은 맥락으로 묶인다. 외형 성장보다 구조적 경쟁력을 다지는 쪽으로 소비재 산업 전반의 무게중심이 이동하고 있다.",
+  "cards_meta": {
+    "9a68d3af-78a2-499e-bfd2-05a5e2abf02c": {
+      "category": "식음료",
+      "source_name": "GN-KO [식음료] 대체육 OR 비건",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5LRHlFYUVDdEpydFI5UXZEWlRUc1UtU2MzcXdORVA2dGtTZzh0Xy1UeFQwdVVvTlk5dHZyVno2WHNjSkVTS2NVOUpkMUxxUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "“먹고 살아야 환경도 생각”…불황에 식은 대체육 열풍 - 전자신문",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "31358bfa-80a5-44c9-99dc-276633c8a2f7": {
+      "category": "식음료",
+      "source_name": "GN-KO [식음료] 대체육 OR 비건",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1GTVFWNmh4blAxOGhieXlkNU5KMkcxMHRPMFUwcS0xRHNLcEszN0Z2Y1Z1N2tjLTJybkt6WHJCWk1IYXZ3MnVrU2xkMVNGa01NbWNMV0pkdDlvMnQ1Zk10QTU4bU1iVkwtMFM4Q2paWTJ5d9IBdkFVX3lxTE1MaEU1Nmp5TU5EU0J6TVFCN2Itd2E3Ym13NkV5YndyQjdiVTRONllrZEotc1RMNmJYclhXQXBQSElHd01zcURlblhPQmY1el92c0lEM0N3cGE0MEd0OGExTkQzYy1nQXN3ajFLVXVwR19PSEh2Q2c?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "[현장리포트] 2026 베지노믹스-비건페어 인 서울, 비건 산업의 성장 가능성을 엿보다 - 인베스트 | invest",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "f3d500d2-36d4-4b9b-9416-91640492756e": {
+      "category": "식음료",
+      "source_name": "GN-KO [식음료] 대체육 OR 비건",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OTEotMGJDY2l2UzlqZGdiaG9OclRrZ3k0b3RqMTdNaW1TTmlINnAwVXRQbWR6dGUtaWVMWlNpSVgxYnVJMEtxcWhOZGhEVHUyXzl6Q1gzZXhtUdIBX0FVX3lxTE1LWGRHYkFjdDQ2bjdPTjlDSC1KYThoMEZtMkNCT2hLbC1FS2JLalV2bENMa09rLVBuWHo4OGIzMXc0RmtCTGhXa3JKVGFOdjljdEcwSW1fYWk0dGJfNGt3?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "“농·특산물과 비건 문화 접목한 미식 관광 행사 열린다”···‘2026 강원 비건 푸드 페스타’ 6월 13일 개막 - 경향신문",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "3b31edf5-5c65-4c0b-a6f0-98495772ce24": {
+      "category": "뷰티",
+      "source_name": "Google News KR Beauty",
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBnanNNSi1lNEhZZXhoMS1pdkhNVWRCckl5a2xWX2FNQUR2RXNKSEt2UzdWQzBXOHlHWXJiMEhjVnBDTU5sdWVTUHNBMHdJOUxQa0E3TnExMjVuMGlzNjRZd2dxT2lfdzFBS19rSFlqNEtEZm8t?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "기보, K-뷰티 스타트업 글로벌 성장 전략 세미나 개최 - 부산일보",
+      "languages": [
+        "ko",
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "95a39b67-d9d5-4323-9550-d1b2fe5b079d": {
+      "category": "패션",
+      "source_name": "GN-KO [패션] 리세일 OR 중고명품",
+      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE55OVNaMFg3bG14LXRxSDBfeVd3QVNoaVVPTXJ2c2o5bFVJekFxTUNnQ1ozX2lmTDFBZTBCSjdVTm9jbGNka1lwUTlBR2tQX2Nk?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "중고 명품 ‘주목’… 구구스, 윈터 페스타 열고 최대 65% 할인 - 패션비즈",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "30f555c3-71e6-4b18-8544-1c65d7f0dcf9": {
+      "category": "패션",
+      "source_name": "GN-KO [패션] 리세일 OR 중고명품",
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mMXQ3dE94YmFVc0syU2J4ODI3U0FZVjU1dGZPUzNrYmppYkVzNEVVLWNCZVE0STBYLXM1NjNNN3o5VlRmeXM4YVZWc3gzaEtMSXplejBR?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "[라이프 트렌드&] 겨울 시즌 최상급 컨디션의 중고 명품 최대 65% 할인 - 중앙일보",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "a9389693-2245-40d5-998c-63bb4dccfaac": {
+      "category": "라이프스타일",
+      "source_name": "Google News KR Hospitality",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uZFItQXUxNlFlSGF2VHRhWmlBR19OQzIxaEEyQUlCa0xnVEdtVUkwQmFWVnlxYWVUejhqVVlDUzBOOExZNUkzamtYYTlObEw4TkhJZzBoNGxMMlY2M2dMMVZYQWdid2ZBS1F1ZDExRUg?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "파르나스호텔앤리조트, 배우 신세경 브랜드 앰배서더 선정…첫 브랜드 필름 공개 - 비즈트리뷴",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "3b9eb9eb-cfb0-4ea0-89b4-033834afa50e": {
+      "category": "라이프스타일",
+      "source_name": "GN-KO [라이프스타일] 인테리어 트렌드",
+      "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9XeVhZN3BTanJkblBWcnJFVXo5LUMyQ1ZFWlRVcHNvb05SMWhvZTFzZDhlb2dlVm9tc1BNWDBOS3FJb0x0WVlGWmRqWDh6ZGs?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "실내 인테리어 디자인: 2026년 최신 트렌드 - 브런치",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "749bf16e-3f2b-4c77-8136-5770fe3a5ed8": {
+      "category": "라이프스타일",
+      "source_name": "Google News KR Hospitality",
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHcGRsRkZOWDhNdHVHYUk4WHJicGZZSDhmeW45aDVqY0pnSkctVE9xT0d0Vm10V1BqVklWVTRDZldHcnZNOEhkMndGNmlqQ2pYMWJMS1V0ajYzWUY0STF1RHpJd3l2UQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "대구공업대학교 호텔외식조리계열. 현장 탐방 프로그램 진행 - 데일리대구경북뉴스",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "9f26930e-218a-4853-b8d9-2de37592f3fe": {
+      "category": "소비트렌드",
+      "source_name": "GN-KO [뷰티] 올리브영",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNYlU1eU1LaHloSkRndHM1NGdNd3YwTGZldXFVVjJWNFBFbnh1eTNFeFFXNXFtU19qWGp1bGtTek5FNWljVGcwN1BpaGRzLTlFbmZLWWlFVEhTRUZrY1RJWUZnODBVdjI1a3Y3SUNJdFg?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "현대백화점그룹·CJ올리브영 등, 대한민국 인적자원개발대상 종합대상 수상 - 비즈트리뷴",
+      "languages": [
+        "ko",
+        "ko",
+        "ko",
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "12d6f677-65a3-419f-8faa-4e407abe8841": {
+      "category": "소비트렌드",
+      "source_name": "GN-ES [소비트렌드] consumo generacion Z",
+      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1OcWh4VE96ZFozTmJBYVVlcDF1SF9iNl9QSWFrWjhyQVY5MXpkUXpZbjFIeThBUGI4RDFYQnk4ajFuaTBSY2hKMy1TQjcxWlgzek9tZnNIQ2tMRGxBQW5DNEJuMkNVeVNyQjhpMmI2RGxQdVlfcVlwdXlfdw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "La generación Z y las tendencias de consumo - - | Página3 Huánuco|",
+      "languages": [
+        "es"
+      ],
+      "sceep_dimensions": []
+    }
+  }
+}
