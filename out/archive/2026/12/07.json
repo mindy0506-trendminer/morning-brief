@@ -1,0 +1,140 @@
+{
+  "schema_version": "v2",
+  "exec_summary_ko": [
+    "K뷰티 미국 공략, 대량 시딩 대신 선별 협업으로 전략 전환 가속",
+    "무신사 뷰티, 올리브영 인근에서도 외국인 집객 성과로 채널 구도 흔들어",
+    "급식 산업, AI·로봇 자동화로 만성 인력난 돌파구 모색 본격화"
+  ],
+  "sections": {
+    "식음료": [
+      {
+        "cluster_id": "d8172fc5-5fff-4c87-a517-05e386971c47",
+        "title_ko": "급식 로봇화, 현장 적용 단계 진입",
+        "summary_ko": "한국급식학회와 한국AI·로봇산업협회가 연세대에서 'AI-급식테크 컨퍼런스 2026'을 공동 개최했다. 270여 명의 전문가가 참석한 이 자리에서 반복 작업 자동화 현장 사례가 집중 공유됐으며, 농림축산식품부 등 정부 기관도 후원에 나서 정책 연계 움직임이 가시화됐다. 노동집약 산업인 급식 분야의 자동화가 실험 단계를 넘어 도입 단계로 넘어가는 신호로 읽힌다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "49580d32-b647-450b-8682-fffb6efa7d28",
+        "title_ko": "대체육 열풍, 불황에 급속 냉각",
+        "summary_ko": "경기 침체가 장기화하면서 소비자들이 가격 대비 익숙한 단백질 식품으로 회귀하고 있다. 한때 ESG 소비의 상징이었던 대체육 시장이 뚜렷한 수요 감소세를 보이며, '환경보다 생계'라는 현실 논리가 소비 선택을 지배하는 양상이다.",
+        "is_paywalled": false
+      }
+    ],
+    "뷰티": [
+      {
+        "cluster_id": "c7491c14-e491-4295-b296-f24821287541",
+        "title_ko": "K뷰티 미국 마케팅, 정밀 협업으로 재편",
+        "summary_ko": "K뷰티 브랜드들의 미국 인플루언서 마케팅이 조회수 중심 대량 시딩에서 구매 전환율과 브랜드 신뢰를 겨냥한 선별 협업으로 무게중심을 옮기고 있다. 아모레퍼시픽 에스쁘아를 비롯한 복수 브랜드가 현지화 콘텐츠와 데이터 기반 의사결정을 도입 중이며, 단기 도달보다 장기 충성 고객 확보를 목표로 삼는 흐름이 뚜렷해졌다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "bfa8efe4-919c-4a6c-b568-67886eaa56d2",
+        "title_ko": "무신사 뷰티, 외국인 고객 유인 성과",
+        "summary_ko": "올리브영 매장과 근접한 위치에서도 무신사 뷰티 오프라인 채널이 외국인 방문객을 꾸준히 흡수하고 있다. 인디 브랜드 중심 큐레이션과 패션·뷰티 복합 경험이 차별 요소로 작용하며, 헬스앤뷰티 채널 경쟁이 올리브영 단독 주도 구도에서 복수 채널 경쟁 구도로 넘어가고 있다는 평가다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "78e623c8-dcd4-4534-b4f0-0c0c5e466f12",
+        "title_ko": "올리브영, 인재개발 종합대상 3연속",
+        "summary_ko": "CJ올리브영이 '2026 대한민국 인적자원개발대상' 종합대상을 3년 연속 수상했다. 사업 전략과 구성원 성장을 연계한 인재 육성 체계 전반이 평가 근거가 됐으며, 고속 성장 플랫폼의 조직 역량 내재화 사례로 주목된다.",
+        "is_paywalled": false
+      }
+    ],
+    "라이프스타일": [
+      {
+        "cluster_id": "d2093981-2e81-4bfd-bdfe-e79426dd8a01",
+        "title_ko": "정사각 마루, 공간 트렌드 주류로",
+        "summary_ko": "동화자연마루가 대형 정사각형 마루 제품을 확대하며 공간 트렌드 변화를 선도하고 있다. 직사각 마루가 오랫동안 표준이었던 국내 인테리어 시장에서 정사각 포맷이 프리미엄 감성과 개방감을 앞세워 소비자 선택지로 부상하는 흐름이다.",
+        "is_paywalled": false
+      }
+    ],
+    "소비트렌드": [
+      {
+        "cluster_id": "3655617a-bdde-431f-9558-9e8d798de205",
+        "title_ko": "Z세대 소비 패턴, 글로벌 주목",
+        "summary_ko": "중남미 매체에서도 Z세대 소비 경향이 별도 분석 대상으로 다뤄지며, 이 세대의 구매 결정 방식이 지역을 초월한 보편 트렌드로 자리잡고 있음을 보여준다. 가치 중심 소비, 디지털 채널 의존, 경험 우선 지출이 공통 키워드로 반복된다.",
+        "is_paywalled": false
+      }
+    ]
+  },
+  "insight_box_ko": "오늘 브리핑을 관통하는 흐름은 '효율 재정의'다. K뷰티는 광범위한 노출 대신 정밀 전환을 택했고, 급식 산업은 인력 대신 AI·로봇으로 비용 구조를 재설계하고 있다. 대체육 수요 위축과 중고 명품 할인 확대는 소비자가 가치 판단 기준을 이상에서 실익으로 되돌리고 있음을 보여준다. 무신사 뷰티의 외국인 집객 성과는 채널 경쟁에서 '포지셔닝의 선명도'가 입지보다 강력한 무기가 될 수 있음을 입증하는 사례로, 플랫폼 간 경쟁 구도 재편과 맞물려 주목할 만하다.",
+  "cards_meta": {
+    "d8172fc5-5fff-4c87-a517-05e386971c47": {
+      "category": "식음료",
+      "source_name": "식품외식경제",
+      "source_url": "http://www.foodbank.co.kr/news/articleView.html?idxno=68897",
+      "original_headline": "“AI·로봇으로 급식 인력난 해법 찾는다”",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "49580d32-b647-450b-8682-fffb6efa7d28": {
+      "category": "식음료",
+      "source_name": "GN-KO [식음료] 대체육 OR 비건",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5LRHlFYUVDdEpydFI5UXZEWlRUc1UtU2MzcXdORVA2dGtTZzh0Xy1UeFQwdVVvTlk5dHZyVno2WHNjSkVTS2NVOUpkMUxxUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "“먹고 살아야 환경도 생각”…불황에 식은 대체육 열풍 - 전자신문",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "c7491c14-e491-4295-b296-f24821287541": {
+      "category": "뷰티",
+      "source_name": "뷰티경제",
+      "source_url": "https://www.thebk.co.kr/news/articleView.html?idxno=312872",
+      "original_headline": "K뷰티, 미국 인플루언서 마케팅 공식...대량 시딩에서 선별 협업으로 변화해야",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "bfa8efe4-919c-4a6c-b568-67886eaa56d2": {
+      "category": "뷰티",
+      "source_name": "GN-KO [뷰티] 올리브영",
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kcEtNbko5T2VXdU02X3h3QmxGS2tGTVBYQ3dORXZjNk8yd1E3UXVycEhRVWZoZjl6allfN1JrMUt5bFdlS21uTmYyMjBUSUdOYnZQN3BR?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "“올리브영 옆에 있어도 잘 나가네”…외국인들 몰린 무신사 뷰티 ‘반전’ - 매일경제",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "78e623c8-dcd4-4534-b4f0-0c0c5e466f12": {
+      "category": "뷰티",
+      "source_name": "GN-KO [뷰티] 올리브영",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNYlU1eU1LaHloSkRndHM1NGdNd3YwTGZldXFVVjJWNFBFbnh1eTNFeFFXNXFtU19qWGp1bGtTek5FNWljVGcwN1BpaGRzLTlFbmZLWWlFVEhTRUZrY1RJWUZnODBVdjI1a3Y3SUNJdFg?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "현대백화점그룹·CJ올리브영 등, 대한민국 인적자원개발대상 종합대상 수상 - 비즈트리뷴",
+      "languages": [
+        "ko",
+        "ko",
+        "ko",
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "d2093981-2e81-4bfd-bdfe-e79426dd8a01": {
+      "category": "라이프스타일",
+      "source_name": "GN-KO [라이프스타일] 인테리어 트렌드",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WNDk2LUhkV1FlZGJRNEFCX2pfQlc0cmk4YjdmZU5FS2IwWFZhdEZ2NGNUMENSQ29JczlnbGNGYXhkX3Q0TlBGXzFLcjZyZEM2eVhYbDFxaWI1UQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "동화자연마루, 더 커진 정사각 마루…트렌드 반영한 공간의 진화 - 한국경제",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "3655617a-bdde-431f-9558-9e8d798de205": {
+      "category": "소비트렌드",
+      "source_name": "GN-ES [소비트렌드] consumo generacion Z",
+      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1OcWh4VE96ZFozTmJBYVVlcDF1SF9iNl9QSWFrWjhyQVY5MXpkUXpZbjFIeThBUGI4RDFYQnk4ajFuaTBSY2hKMy1TQjcxWlgzek9tZnNIQ2tMRGxBQW5DNEJuMkNVeVNyQjhpMmI2RGxQdVlfcVlwdXlfdw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "La generación Z y las tendencias de consumo - - | Página3 Huánuco|",
+      "languages": [
+        "es"
+      ],
+      "sceep_dimensions": []
+    }
+  }
+}
