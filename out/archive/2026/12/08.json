@@ -1,0 +1,239 @@
+{
+  "schema_version": "v2",
+  "exec_summary_ko": [
+    "K-뷰티 클렌징, 중국 수요 둔화 속에서도 피부 장벽 케어 카테고리로 독자 성장세 유지",
+    "K패션, 도쿄 팝업에 2030 여성 1만6천 명 집결하며 일본 시장 본격 확산",
+    "대체육 열풍, 경기 불황 속 소비자 가치 우선순위 밀려 성장 동력 급속 약화"
+  ],
+  "sections": {
+    "식음료": [
+      {
+        "cluster_id": "be5dde80-70e3-4334-8569-8c38517c3ecb",
+        "title_ko": "불황에 꺾인 대체육 열풍",
+        "summary_ko": "경기 침체가 길어지면서 환경·윤리 소비 명분보다 가격 현실이 앞서는 흐름이 뚜렷해졌다. 대체육 시장의 성장세가 꺾이고 있으며, 소비자의 가치 소비 여력이 경제 사이클에 얼마나 민감하게 연동되는지를 보여주는 사례로 읽힌다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "50eefda7-d052-4041-a41c-f4664d9b55c3",
+        "title_ko": "비건 페어, 산업 가능성 타진",
+        "summary_ko": "베지노믹스-비건페어 인 서울 현장에서 비건 산업의 성장 잠재력을 점검하는 움직임이 이어졌다. 대체육 수요 위축과 별개로, B2B 유통·성분 기술 중심의 비건 인프라는 꾸준히 확장 중이라는 평가다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "9f8f211c-4776-4e39-9249-723bfe4471a7",
+        "title_ko": "강원 비건 푸드 페스타 개막",
+        "summary_ko": "강원 지역 농·특산물과 비건 문화를 결합한 미식 관광 행사가 6월 개막했다. 지역 특산물 소비와 비건 트렌드를 접목해 관광 수요까지 아우르려는 시도로, 로컬 푸드 연계 비건 행사의 새 모델로 주목된다.",
+        "is_paywalled": false
+      }
+    ],
+    "뷰티": [
+      {
+        "cluster_id": "c1eb8103-c6cd-449c-955a-8156eecf817e",
+        "title_ko": "K-뷰티 클렌징, 중국서 나홀로 선전",
+        "summary_ko": "K-뷰티 전반의 중국 수요가 둔화하는 가운데, 클렌징폼 카테고리는 Tmall 한국관에서 매출을 유지하며 예외적 성장을 이어가고 있다. 피부 장벽 보호와 순한 세정에 대한 중국 소비자의 관심이 높아진 덕분으로, 성분 단순화·저자극 포지셔닝이 카테고리 방어선으로 작동하고 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "58911f20-93e3-45e5-a661-7907696ea64b",
+        "title_ko": "암참·SBA, K-뷰티 포럼 공동 개최",
+        "summary_ko": "주한미국상공회의소(암참)와 서울경제진흥원이 2026 K-뷰티 포럼을 공동 주최했다. 민관 협력으로 K-뷰티의 글로벌 확장 전략을 논의하는 자리로, 미국 시장 접근 채널과 규제 환경에 초점이 맞춰진 것으로 전해진다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "61b77869-12ac-415b-b804-647635b2ce16",
+        "title_ko": "올리브영, 인재육성 체계 대상 수상",
+        "summary_ko": "CJ올리브영이 '2026 대한민국 인적자원개발대상' 종합대상을 받았다. 사업 전략과 구성원 성장을 연계한 인재육성 체계 전반을 인정받은 결과로, 뷰티 플랫폼 기업이 조직 역량을 경쟁력의 핵심 축으로 공식화하는 추세를 반영한다.",
+        "is_paywalled": false
+      }
+    ],
+    "패션": [
+      {
+        "cluster_id": "01e2f8c7-d380-4424-89c3-8136cb30cb7a",
+        "title_ko": "W컨셉 도쿄 팝업, 1만6천 명 운집",
+        "summary_ko": "W컨셉의 도쿄 팝업 스토어에 일본 2030 여성 1만6000여 명이 몰렸다. 단순 한류 호감을 넘어 K패션 고유의 스타일 언어가 현지 소비자의 실구매로 이어지고 있음을 보여주는 사례로, 일본 내 K패션 채널 확장의 가속 신호로 읽힌다.",
+        "is_paywalled": false
+      }
+    ],
+    "라이프스타일": [
+      {
+        "cluster_id": "0d5fcdf5-7178-4db9-8b29-b92b7324c42b",
+        "title_ko": "집닥, 인테리어 트렌드 데이터 공개",
+        "summary_ko": "집닥이 주거·상업 공간 인테리어 트렌드 자료를 공개했다. 플랫폼 거래 데이터를 기반으로 소비자 선호 스타일 변화를 분석한 것으로, 인테리어 시장의 수요 패턴을 파악하는 참고 자료로 활용될 수 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "3a5815a7-0001-4c08-b8aa-d7a0a5e9152d",
+        "title_ko": "2024 인테리어 리빙 트렌드 키워드",
+        "summary_ko": "동아일보가 정리한 2024년 인테리어·리빙 트렌드 키워드가 공개됐다. 실용성과 개성 표현을 동시에 추구하는 소비자 성향이 공간 선택 기준에서도 뚜렷하게 나타나고 있다는 분석이 담겼다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "c6d02922-89be-4592-b40f-2a178fcd203d",
+        "title_ko": "2024 코펀, 가구·인테리어 트렌드 집결",
+        "summary_ko": "국내 최대 규모 가구·인테리어 전시 '코펀 2024'가 개최됐다. 소재 혁신과 모듈형 공간 구성 솔루션이 주목받으며, 리빙 소비의 프리미엄화와 맞춤형 수요 확대 흐름이 행사장 전반에서 확인됐다.",
+        "is_paywalled": false
+      }
+    ],
+    "소비트렌드": [
+      {
+        "cluster_id": "e8b66b8c-a80c-4eba-b141-dba51c88294a",
+        "title_ko": "Z세대 소비 트렌드, 중남미 시각",
+        "summary_ko": "중남미 매체가 Z세대 소비 트렌드를 조명했다. 경험 중심 소비, 디지털 채널 의존, 가치 정렬 브랜드 선호라는 공통 키워드가 국경을 넘어 반복되고 있으며, Z세대 소비 문법의 보편성을 재확인하는 사례로 볼 수 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "5573ec9c-d92a-4b28-bdd5-5c308454bce8",
+        "title_ko": "중국 Z세대 소비 데이터 해부",
+        "summary_ko": "21재경이 중국 Z세대 소비 데이터를 분석해 이들이 무엇에 지갑을 여는지를 짚었다. 오락·자기계발·건강 카테고리에 지출이 집중되는 반면, 전통 명품보다 가성비 프리미엄을 선호하는 양분화 경향이 두드러졌다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "805b61fd-b633-43f3-8e0c-f0d5cb0ff596",
+        "title_ko": "중국 Z세대, 가격 민감도 역대 최저",
+        "summary_ko": "중국 Z세대의 가격 민감도가 역대 최저 수준을 기록했다는 분석이 나왔다. 소득 불안에도 불구하고 자기표현과 경험을 위한 지출을 우선시하는 경향이 뚜렷하며, 이는 프리미엄 소비재 브랜드에 중국 젊은 층 공략의 여지가 여전히 남아 있음을 시사한다.",
+        "is_paywalled": false
+      }
+    ]
+  },
+  "insight_box_ko": "오늘 클러스터를 관통하는 핵심 긴장은 '가치 소비의 선택성'이다. 대체육은 불황 앞에서 가치 소비의 취약성을 드러낸 반면, K-뷰티 클렌징과 K패션 팝업은 소비자가 명확한 품질 근거나 문화적 정체성을 체감할 수 있는 카테고리에서는 지갑을 열고 있음을 보여준다. 중국과 중남미 Z세대 데이터가 같은 방향을 가리킨다. 추상적 선의가 아니라 구체적 경험·기능·정체성에 연결된 브랜드만이 소비 동력을 유지하고 있으며, 이는 소비재 전 카테고리의 포지셔닝 전략을 재점검하게 만드는 신호다.",
+  "cards_meta": {
+    "be5dde80-70e3-4334-8569-8c38517c3ecb": {
+      "category": "식음료",
+      "source_name": "GN-KO [식음료] 대체육 OR 비건",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5LRHlFYUVDdEpydFI5UXZEWlRUc1UtU2MzcXdORVA2dGtTZzh0Xy1UeFQwdVVvTlk5dHZyVno2WHNjSkVTS2NVOUpkMUxxUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "“먹고 살아야 환경도 생각”…불황에 식은 대체육 열풍 - 전자신문",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "50eefda7-d052-4041-a41c-f4664d9b55c3": {
+      "category": "식음료",
+      "source_name": "GN-KO [식음료] 대체육 OR 비건",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1GTVFWNmh4blAxOGhieXlkNU5KMkcxMHRPMFUwcS0xRHNLcEszN0Z2Y1Z1N2tjLTJybkt6WHJCWk1IYXZ3MnVrU2xkMVNGa01NbWNMV0pkdDlvMnQ1Zk10QTU4bU1iVkwtMFM4Q2paWTJ5d9IBdkFVX3lxTE1MaEU1Nmp5TU5EU0J6TVFCN2Itd2E3Ym13NkV5YndyQjdiVTRONllrZEotc1RMNmJYclhXQXBQSElHd01zcURlblhPQmY1el92c0lEM0N3cGE0MEd0OGExTkQzYy1nQXN3ajFLVXVwR19PSEh2Q2c?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "[현장리포트] 2026 베지노믹스-비건페어 인 서울, 비건 산업의 성장 가능성을 엿보다 - 인베스트 | invest",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "9f8f211c-4776-4e39-9249-723bfe4471a7": {
+      "category": "식음료",
+      "source_name": "GN-KO [식음료] 대체육 OR 비건",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OTEotMGJDY2l2UzlqZGdiaG9OclRrZ3k0b3RqMTdNaW1TTmlINnAwVXRQbWR6dGUtaWVMWlNpSVgxYnVJMEtxcWhOZGhEVHUyXzl6Q1gzZXhtUdIBX0FVX3lxTE1LWGRHYkFjdDQ2bjdPTjlDSC1KYThoMEZtMkNCT2hLbC1FS2JLalV2bENMa09rLVBuWHo4OGIzMXc0RmtCTGhXa3JKVGFOdjljdEcwSW1fYWk0dGJfNGt3?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "“농·특산물과 비건 문화 접목한 미식 관광 행사 열린다”···‘2026 강원 비건 푸드 페스타’ 6월 13일 개막 - 경향신문",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "c1eb8103-c6cd-449c-955a-8156eecf817e": {
+      "category": "뷰티",
+      "source_name": "뷰티경제",
+      "source_url": "https://www.thebk.co.kr/news/articleView.html?idxno=313104",
+      "original_headline": "Gentle Cleansing Gains Momentum in China as K-Beauty Face Wash Sales Continue to Grow",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "58911f20-93e3-45e5-a661-7907696ea64b": {
+      "category": "뷰티",
+      "source_name": "Google News KR Beauty",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TNC1ISVV2SWxTbzl4cmxHWTBLNHc1UkVQeTlYbzdxMS0yT241VGh5blRjaUxxajlHRHJDMEFLZXYyRlFNaUdMdlUxaUhYOUN6elFQb2pENzRKNm1pNmN0ZdIBYEFVX3lxTE5TNC1ISVV2SWxTbzl4cmxHWTBLNHc1UkVQeTlYbzdxMS0yT241VGh5blRjaUxxajlHRHJDMEFLZXYyRlFNaUdMdlUxaUhYOUN6elFQb2pENzRKNm1pNmN0ZQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "[게시판] 암참·서울경제진흥원, 2026 K-뷰티 포럼 공동 개최 - 연합뉴스",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "61b77869-12ac-415b-b804-647635b2ce16": {
+      "category": "뷰티",
+      "source_name": "GN-KO [뷰티] 올리브영",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNYlU1eU1LaHloSkRndHM1NGdNd3YwTGZldXFVVjJWNFBFbnh1eTNFeFFXNXFtU19qWGp1bGtTek5FNWljVGcwN1BpaGRzLTlFbmZLWWlFVEhTRUZrY1RJWUZnODBVdjI1a3Y3SUNJdFg?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "현대백화점그룹·CJ올리브영 등, 대한민국 인적자원개발대상 종합대상 수상 - 비즈트리뷴",
+      "languages": [
+        "ko",
+        "ko",
+        "ko",
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "01e2f8c7-d380-4424-89c3-8136cb30cb7a": {
+      "category": "패션",
+      "source_name": "Google News KR Fashion",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GbVV1blJPSThyRTl3OVY4RmlQWWVPWTBabXRqcUtsTEFCbE5PT3lYLXQ4TGlQZ25NSVBOc095RG9MRkdtMkg2dUlDRlhFTV9RVlNxM1EzWEtRRDZwNDNFNtIBeEFVX3lxTE5tQ2pfQmRaMXRZWlVzbzBLaUJYak5yUmwyREtFSlJjeUNZSWVqdG42V3kxdEJiMWpXaUs2R25TWHBSU3FmdGxlczFGVVRvR0psQ0tXa0E4WExRbC1SQ0ZsSG9Eak43aGYxVFo2d3c3LUhRbW85NWdkcA?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "일본 2030 여성 홀린 K패션…W컨셉 도쿄 팝업 1만6000명 몰렸다 - 뉴시스",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "0d5fcdf5-7178-4db9-8b29-b92b7324c42b": {
+      "category": "라이프스타일",
+      "source_name": "GN-KO [라이프스타일] 인테리어 트렌드",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RYUVONzVrQ3hMSEJPSzduY1V6dXloSFo0TEN0NndGX1hjQzRWdEg3ckU0VTNiNWZnSVVUR2Y5T2xUcl9wYUMzOUdTbWdxM1lienFpXzhSUFFJTnE1SVpyRlBFOXo?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "집닥, 주거·상업 인테리어 트렌드 자료 공개 - 국토일보",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "3a5815a7-0001-4c08-b8aa-d7a0a5e9152d": {
+      "category": "라이프스타일",
+      "source_name": "GN-KO [라이프스타일] 인테리어 트렌드",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1rblRuTkxYX1Z1QzhfM1NYY1FiNUFGTmVoZS15aTJFbkZObE4tekYxZ1FUa2NyaHVNWUUtN2hYV1JoRVhSaTZibV9yNWpLRkh3a1VxcElZYm1Jank2REdNSVFWSVY2UTlhUTNSZkZhNi1ieWtwZnfSAWZBVV95cUxQWFU3eHNWbm1pdVVTSGpMX3pDSngySjhhS1RoTXliTFZQYk14eGMwMkxyYU42MG5kbkQ5ZEN0NDJzaGgzYVpnRGtOenpLNUtjUmNLMDBIM2ppQjhnMDlWamxRanBscEE?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "2024 인테리어 & 리빙 트렌드 키워드 - 동아일보",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "c6d02922-89be-4592-b40f-2a178fcd203d": {
+      "category": "라이프스타일",
+      "source_name": "GN-KO [라이프스타일] 인테리어 트렌드",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUOVJTY3l2bmVKenN6bklRamFSNlZUM0ZMZkN1Y3BMcnVmMkE4SHJFVXI0cHRyU3pueEZnUThfTDVNMDhIajVSck5TSVNzREMwU0Q3U0VsVERhdFZJQXNlc1g0VEg?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "가구·인테리어 트렌드 한눈에…'2024 코펀' 개최 - 서울경제TV",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "e8b66b8c-a80c-4eba-b141-dba51c88294a": {
+      "category": "소비트렌드",
+      "source_name": "GN-ES [소비트렌드] consumo generacion Z",
+      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1OcWh4VE96ZFozTmJBYVVlcDF1SF9iNl9QSWFrWjhyQVY5MXpkUXpZbjFIeThBUGI4RDFYQnk4ajFuaTBSY2hKMy1TQjcxWlgzek9tZnNIQ2tMRGxBQW5DNEJuMkNVeVNyQjhpMmI2RGxQdVlfcVlwdXlfdw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "La generación Z y las tendencias de consumo - - | Página3 Huánuco|",
+      "languages": [
+        "es"
+      ],
+      "sceep_dimensions": []
+    },
+    "5573ec9c-d92a-4b28-bdd5-5c308454bce8": {
+      "category": "소비트렌드",
+      "source_name": "GN-ZH [소비트렌드] Z世代 消费",
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeTRIdmROYWhKNzRhM205N2RlemtDZ01YczZHV3V3Tzk2NjJtcVByZ0QxWHhocUZ1b0xlY2dDQmxyTE5PUXRLX1VzYk1RNFJzdVQ5bGs5elVlLUQ4c1IwcjM3Mzg2ZEFJTTZHZVBwd2xxMWhUUVh3SFBCUWt4dmtzUkUyTVIycWNTSUt4RQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "“Z世代”消费数据洞察：这届“后浪”会为什么买单? - 21财经",
+      "languages": [
+        "zh",
+        "zh"
+      ],
+      "sceep_dimensions": []
+    },
+    "805b61fd-b633-43f3-8e0c-f0d5cb0ff596": {
+      "category": "소비트렌드",
+      "source_name": "GN-ZH [소비트렌드] Z世代 消费",
+      "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5uUXVfbllVWUNZSFdqR3hiZ1paemNrMHd6QVZuUXNCVUhRWllwbHJYQjFOYVBQamJQNmt3bVhxaWQwQWFVZUFON1h5YUxQM25LVWVN?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "敢花钱，价格敏感度“历史最低”——中国Z世代消费浪潮 - 华尔街见闻",
+      "languages": [
+        "zh"
+      ],
+      "sceep_dimensions": []
+    }
+  }
+}
