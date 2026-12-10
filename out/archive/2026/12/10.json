@@ -1,0 +1,208 @@
+{
+  "schema_version": "v2",
+  "exec_summary_ko": [
+    "K뷰티, 일본 큐텐재팬 뷰티 어워즈 3회 연속 석권으로 현지 지배력 확인",
+    "코오롱몰 리세일 포인트 조회 도입, 국내 패션 중고거래 플랫폼화 가속",
+    "중소형 호텔 키오스크 2년 새 6배 증가, 무인화가 숙박업 표준으로 정착"
+  ],
+  "sections": {
+    "식음료": [
+      {
+        "cluster_id": "2e96b717-7fa6-4c3f-bf56-6c0d312b22a5",
+        "title_ko": "레스토랑 공급망, 협력 중심으로 재편",
+        "summary_ko": "운임 비용 상승과 소비자 수요 변화가 맞물리면서, 레스토랑 공급망 담당자들이 단가 협상보다 공급업체와의 장기 협력 관계 구축을 우선순위로 올리고 있다. 조달 전략의 무게 중심이 비용 절감에서 안정성 확보로 이동하는 흐름이다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "789f77e5-9835-40b2-9f80-07db7baddb4b",
+        "title_ko": "건기식 시장, 저속노화 키워드 지속",
+        "summary_ko": "2026년 건강기능식품 시장에서 '저속노화' 트렌드가 올 한 해를 관통하는 핵심 키워드로 자리를 유지하고 있다. 항산화·세포 건강 관련 제품군의 수요가 꾸준히 늘며 시니어뿐 아니라 3040 소비층까지 타깃이 넓어지고 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "2e0e0bf2-8ab2-4d83-ac93-a290c56cd07c",
+        "title_ko": "수면 건기식, 부작용 적은 대안 수요 급증",
+        "summary_ko": "수면 장애를 겪는 소비자들이 처방약 대신 부작용이 적은 건강기능식품으로 눈을 돌리고 있다. 멜라토닌·마그네슘 계열 제품에 대한 약국 상담 수요가 늘며, 수면 특화 건기식이 별도 카테고리로 성장하는 양상이다.",
+        "is_paywalled": false
+      }
+    ],
+    "뷰티": [
+      {
+        "cluster_id": "237bd29f-065e-48ff-af95-568f63ac1f60",
+        "title_ko": "K뷰티, 일본 최대 뷰티 어워즈 3연패",
+        "summary_ko": "큐텐재팬이 주관하는 '메가 뷰티 어워즈 2026'에서 K뷰티가 전체 62개 부문 중 44개를 차지하며 3회 연속 최상위를 기록했다. 일본 현지 소비자와 크리에이터가 직접 선정하는 방식인 만큼, 인지도를 넘어 실질 구매력을 반영한 성과로 평가된다.",
+        "is_paywalled": false
+      }
+    ],
+    "패션": [
+      {
+        "cluster_id": "0ee4ad79-bdd6-411e-9353-7f62c941bb8f",
+        "title_ko": "코오롱몰, 리세일 포인트 사전 조회 도입",
+        "summary_ko": "코오롱몰이 마이페이지에서 중고 의류를 판매하기 전 예상 포인트를 미리 확인할 수 있는 서비스를 열었다. 판매 불확실성을 낮춰 리세일 참여 진입 장벽을 줄이는 방식으로, 브랜드 자사몰이 중고거래 생태계를 직접 흡수하려는 시도로 읽힌다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "c9834b2a-e98a-4310-8a99-32da86318d57",
+        "title_ko": "중고 명품, 겨울 시즌 최대 65% 할인",
+        "summary_ko": "겨울 시즌을 맞아 최상급 컨디션의 중고 명품이 정가 대비 최대 65% 수준에 유통되고 있다. 경기 불확실성 속에서 명품 소비 의지는 유지하되 가격 합리성을 추구하는 소비 패턴이 중고 명품 채널 수요를 떠받치고 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "3b5068d1-bc79-448c-b4c4-35a4684edbf9",
+        "title_ko": "구구스, 다량 접수 이벤트로 물량 확보",
+        "summary_ko": "중고 명품 플랫폼 구구스가 다량 접수 이벤트를 운영하며 위탁 물량 확대에 나섰다. 플랫폼 간 공급 경쟁이 심화되는 가운데, 판매자 유인책으로 접수 편의성과 혜택을 앞세우는 전략이 굳어지고 있다.",
+        "is_paywalled": false
+      }
+    ],
+    "라이프스타일": [
+      {
+        "cluster_id": "8dbb113f-a66d-4966-99cc-b36163aca00f",
+        "title_ko": "중소형 호텔 키오스크, 2년 새 6배 확산",
+        "summary_ko": "산하정보의 호텔용 키오스크가 출시 2년 만에 도입 건수 기준 6배 성장을 기록했다. 인건비 절감과 24시간 운영 필요성이 맞물리며 무인 체크인이 중소형 호텔의 표준 인프라로 빠르게 자리잡고 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "39fb8f98-6890-4241-a60a-2ef69cb17df4",
+        "title_ko": "JW메리어트 여수, 내년 3월 착공",
+        "summary_ko": "JW메리어트 여수가 2027년 3월 착공을 확정했다. 글로벌 럭셔리 호텔 브랜드가 수도권 외 지방 거점 도시로 확장하는 흐름은 국내 프리미엄 숙박 수요의 지역 분산을 보여주는 신호다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "8ed70678-0994-4dfd-bc9b-e45847ee4cee",
+        "title_ko": "지방 마을호텔, 인구감소 대응 모델로",
+        "summary_ko": "전남 강진군 '병영 마을호텔'이 행정안전부 인구감소 대응 우수사례로 선정돼 장관상을 받았다. 빈집·유휴 공간을 소규모 숙박시설로 전환해 지역 인구 유입을 유도하는 방식이 정책 모델로 공식화되고 있다.",
+        "is_paywalled": false
+      }
+    ],
+    "소비트렌드": [
+      {
+        "cluster_id": "8d76e45c-a39e-4acd-bb9d-df9af2e9c639",
+        "title_ko": "Z세대 소비, 경험·가치 중심 재확인",
+        "summary_ko": "라틴아메리카 소비 분석에서도 Z세대가 가격보다 브랜드 가치와 경험 소비를 우선시한다는 흐름이 재확인됐다. 세대 소비 특성이 지역을 초월해 수렴하고 있다는 점에서, 글로벌 마케팅 전략의 단일화 가능성이 높아지고 있다.",
+        "is_paywalled": false
+      }
+    ]
+  },
+  "insight_box_ko": "오늘 브리핑을 관통하는 흐름은 '소비자가 직접 가치를 환산하는 시대'다. 코오롱몰의 리세일 포인트 사전 조회, 중고 명품 플랫폼의 공급 경쟁, K뷰티의 소비자 직접 선정 어워즈 석권은 모두 소비자가 구매 전 가치를 스스로 계산하고 검증하려는 욕구가 강해졌음을 보여준다. 호텔 키오스크 확산과 마을호텔의 정책 모델화는 비용 압박 아래 공간 경험의 재설계가 숙박업 전반으로 번지고 있음을 뜻한다. 건기식의 저속노화·수면 카테고리 성장까지 더하면, 소비자는 지금 '더 오래, 더 현명하게, 더 적은 비용으로'라는 세 축을 동시에 추구하고 있다.",
+  "cards_meta": {
+    "2e96b717-7fa6-4c3f-bf56-6c0d312b22a5": {
+      "category": "식음료",
+      "source_name": "Restaurant Dive",
+      "source_url": "https://www.restaurantdive.com/news/5-trends-shaping-todays-restaurant-supply-chains/876672/",
+      "original_headline": "5 trends shaping today’s restaurant supply chains",
+      "languages": [
+        "en"
+      ],
+      "sceep_dimensions": []
+    },
+    "789f77e5-9835-40b2-9f80-07db7baddb4b": {
+      "category": "식음료",
+      "source_name": "GN-KO [식음료] 건강기능식품 OR 건기식",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RbjR6SWdFZXk4eWU1MHEtVVFoNlpBVUp4MklLNmdZUGVONm9jd1lESVBOX2RiaE5GVUlVSjEwa3kxcllMcTdBRUlYRWUtd2g2dEl5emRwMkFZdzNFeC1wTXFpYXliMDJmVXFWRg?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "2026년 건기식 트렌드…저속노화 계속 간다 - 약사공론",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "2e0e0bf2-8ab2-4d83-ac93-a290c56cd07c": {
+      "category": "식음료",
+      "source_name": "GN-KO [식음료] 건강기능식품 OR 건기식",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CXzE1aVh3aXpQU0lKSTYyS2dCN0g1LUVDQm1NcDk0eGRhc2xtSzg4TWprdFotdVRBbkVTc2NBZ0lKemVCOVdYRTV1alBzcGZmQXpiRG5QX3BNY3hOaHJZTkJUV01vb3RBR2xDZQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "[건강기능식품] 잠 못 드는 밤, 부작용 적은 대안 찾는 환자 - 약사공론",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "237bd29f-065e-48ff-af95-568f63ac1f60": {
+      "category": "뷰티",
+      "source_name": "Google News KR Beauty",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5eksyS3NfQm1ZNG1uREgyN2VnRTZZakRWMnQ1SzBraGZHWXYxek1jRk41YTVzNmtMZ0xWYUhvSExQMlVVeURGTWRfMGpPWGNKYlNXOFIxV3pmZkl4c3BuQkgwSVFJXy11LWNjdw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "[뷰티트렌드] K뷰티, 큐텐재팬 메가 뷰티 어워즈 3회 연속 정상…62개 부문 중 44개 석권 外 - 베이비뉴스",
+      "languages": [
+        "ko",
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "0ee4ad79-bdd6-411e-9353-7f62c941bb8f": {
+      "category": "패션",
+      "source_name": "Google News KR Fashion",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9fUHpQNFM2YWd5UjQyLVlUbExWeVhuRG42UmMyZk5kcHhxekIydThuWmtaMXNTNHFITmptVDM5TERaZVFWcDhjbGVuVTNXeHBrWXVOMWd5aUlTQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "코오롱몰, 중고 의류 판매 예상 포인트 조회 서비스 도입 - 파이낸셜뉴스",
+      "languages": [
+        "ko",
+        "ko",
+        "ko",
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "c9834b2a-e98a-4310-8a99-32da86318d57": {
+      "category": "패션",
+      "source_name": "GN-KO [패션] 리세일 OR 중고명품",
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mMXQ3dE94YmFVc0syU2J4ODI3U0FZVjU1dGZPUzNrYmppYkVzNEVVLWNCZVE0STBYLXM1NjNNN3o5VlRmeXM4YVZWc3gzaEtMSXplejBR?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "[라이프 트렌드&] 겨울 시즌 최상급 컨디션의 중고 명품 최대 65% 할인 - 중앙일보",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "3b5068d1-bc79-448c-b4c4-35a4684edbf9": {
+      "category": "패션",
+      "source_name": "GN-KO [패션] 리세일 OR 중고명품",
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16OG5HX0xGMnM4Z25sNThKa2ViMFRQYXM1VWwySnBoX2o2Rm9xSmtyYmlibFdrN3FaNnhTOF9QcnNJeF9VQTJPNE9uYk5ZOEpRZG16UUhR?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "중고 명품 플랫폼 ‘구구스’ 다량접수 이벤트 - 중앙일보",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "8dbb113f-a66d-4966-99cc-b36163aca00f": {
+      "category": "라이프스타일",
+      "source_name": "Google News KR Hospitality",
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BbEstNGtyZGYyQjRld2k0RTJYc1RGa1Z6Z0VGTXFhMTVRcVhmc1pIZ1IzSUItYkVqaDRmeGs4aGQtMFNlTlhubUhRTjZqYms0TUtPNW9R?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "중소형 호텔 키오스크 도입 붐…산하정보, 출시 2년 만에 6배 ‘껑충’ - 헤럴드경제",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "39fb8f98-6890-4241-a60a-2ef69cb17df4": {
+      "category": "라이프스타일",
+      "source_name": "Google News KR Hospitality",
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GM1hvbmx5RE0ySW85WGRCenpCZ3lVUmJmdHA5blBBU01QTGtadndhOXZQLXdENjA0NXZFc0JZTHZkXzVQOE1ZNGFpRkZwUVdNSmtaMHV3?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "세계적 호텔 브랜드 ‘JW메리어트 여수’ 내년 3월 착공 - 헤럴드경제",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "8ed70678-0994-4dfd-bc9b-e45847ee4cee": {
+      "category": "라이프스타일",
+      "source_name": "Google News KR Hospitality",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5QMzI2QWdHYnc4QkMzVWZrcE1jazE4TUNQLVhwR1F1VTdUT1JESXVCNUdiandNdG05ZnVMUHRGQXltTmRCOU1qNE5JV3BERHJ5RFJYd3hkNWpzS2NIUDVvN2hkTjc?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "강진 병영 마을호텔, 행안부 인구감소 대응 우수사례 선정 - 서울경제TV",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "8d76e45c-a39e-4acd-bb9d-df9af2e9c639": {
+      "category": "소비트렌드",
+      "source_name": "GN-ES [소비트렌드] consumo generacion Z",
+      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1OcWh4VE96ZFozTmJBYVVlcDF1SF9iNl9QSWFrWjhyQVY5MXpkUXpZbjFIeThBUGI4RDFYQnk4ajFuaTBSY2hKMy1TQjcxWlgzek9tZnNIQ2tMRGxBQW5DNEJuMkNVeVNyQjhpMmI2RGxQdVlfcVlwdXlfdw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "La generación Z y las tendencias de consumo - - | Página3 Huánuco|",
+      "languages": [
+        "es"
+      ],
+      "sceep_dimensions": []
+    }
+  }
+}
