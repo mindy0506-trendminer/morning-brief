@@ -1,0 +1,194 @@
+{
+  "schema_version": "v2",
+  "exec_summary_ko": [
+    "K뷰티, 일본 Qoo10 어워즈 3연속 석권·인도 진출 가속으로 아시아 패권 굳히기",
+    "코오롱몰, 리세일 예상 포인트 조회 도입…패션 순환경제 접점 확대",
+    "불안한 시대 심리 반영, 점집 콘셉트가 서점·호텔로 확산"
+  ],
+  "sections": {
+    "식음료": [
+      {
+        "cluster_id": "1efbab99-1669-436b-bd64-57db040781be",
+        "title_ko": "물류비 상승, 레스토랑 공급망 재편",
+        "summary_ko": "운임 비용 상승과 소비자 수요 변화가 맞물리며 레스토랑 업계의 공급망 리더들이 단기 조달 최적화보다 공급업체와의 장기 협력 관계 강화로 전략 축을 옮기고 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "5db8145d-55c3-4ee6-884f-06eae5b720d4",
+        "title_ko": "강원 비건 푸드 페스타, 미식 관광 접목",
+        "summary_ko": "강원도 농·특산물과 비건 문화를 결합한 '2026 강원 비건 푸드 페스타'가 6월 개막 예정이다. 채식 문화가 지역 미식 관광의 차별화 요소로 자리 잡기 시작했다는 점에서 의미 있는 시도다.",
+        "is_paywalled": false
+      }
+    ],
+    "뷰티": [
+      {
+        "cluster_id": "3d04c198-c37e-4421-acda-e5103e743f4c",
+        "title_ko": "K뷰티, 일본 어워즈 3연속 정상",
+        "summary_ko": "Qoo10재팬 메가 뷰티 어워즈에서 K뷰티 제품이 전체 62개 부문 중 44개를 석권하며 3회 연속 정상을 차지했다. 단순 인기투표가 아닌 이커머스 실구매 기반 평가라는 점에서, 일본 소비자의 실질 선택지에서 K뷰티가 고착화되고 있다는 신호로 읽힌다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "793ad224-dbf5-4f49-9f83-69d13d77a448",
+        "title_ko": "K뷰티, 인도 14억 시장 공략 본격화",
+        "summary_ko": "한·인도 비즈니스 포럼과 현지 전용 산업단지 조성 추진이 맞물리며 K뷰티의 인도 진출 여건이 빠르게 갖춰지고 있다. 현지 생산·유통 기반이 구축될 경우 단순 수출을 넘어 현지화 전략으로의 전환이 가능해진다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "9ba11300-0882-4214-bb8a-6178c77dd396",
+        "title_ko": "외국인, K뷰티 주식 전방위 매수",
+        "summary_ko": "'K뷰티의 미국 성장' 테마 아래 외국인 투자자들이 아모레퍼시픽·LG생활건강 등 전통 브랜드주를 중심으로 5거래일 연속 지분을 확대했다. 에이피알에 대한 관망세는 고성장주에 대한 밸류에이션 경계로 해석된다.",
+        "is_paywalled": false
+      }
+    ],
+    "패션": [
+      {
+        "cluster_id": "eaff65fe-6b61-4988-bcab-78d0b039fa77",
+        "title_ko": "코오롱몰, 리세일 가격 사전 조회 도입",
+        "summary_ko": "코오롱몰이 마이페이지 내에서 보유 의류의 리세일 예상 포인트를 미리 확인할 수 있는 서비스를 시작했다. 처분 전 가치를 투명하게 제시하는 방식으로, 중고 거래에 대한 소비자 진입 장벽을 낮추고 플랫폼 내 체류를 유도하는 순환경제 전략으로 주목된다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "2642468d-f6c1-4a41-a094-61be578f622f",
+        "title_ko": "K패션 IP 보호 활동 가시화",
+        "summary_ko": "한국패션협회가 지식재산권 보호·위조 상품 근절 캠페인의 최우수 활동자를 선정·발표했다. 업계 차원의 IP 의식 제고 활동이 가시적 포상 단계로 접어들었다는 점에서 브랜드 보호 생태계 형성의 초기 신호로 볼 수 있다.",
+        "is_paywalled": false
+      }
+    ],
+    "라이프스타일": [
+      {
+        "cluster_id": "56be3491-66a9-4e65-9826-6b930add35fa",
+        "title_ko": "점집 감성, 서점·호텔로 번지다",
+        "summary_ko": "서점과 호텔이 운세·타로 등 점집 콘셉트를 경험 콘텐츠로 흡수하고 있다. 경제 불확실성이 커질수록 '위안과 긍정 기운'을 소비하려는 심리가 오프라인 공간의 큐레이션 방향을 바꾸고 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "6107b373-9910-412b-91d6-3ea51849e5e3",
+        "title_ko": "호텔, 노인복지시설로 복합 전환",
+        "summary_ko": "화성 푸르미르호텔이 일부 공간을 요양원으로 용도변경하는 허가를 받아 호텔·노인복지 복합 운영을 추진한다. 고령화와 호텔 수익성 압박이 교차하는 지점에서 나타나는 공간 재편 사례로, 국내 호스피탤리티 업계의 비즈니스 모델 다각화 흐름을 보여준다.",
+        "is_paywalled": false
+      }
+    ],
+    "소비트렌드": [
+      {
+        "cluster_id": "47eb398c-c102-4ed1-8977-815d1facb6d1",
+        "title_ko": "Z세대 소비 패턴, 글로벌 주목",
+        "summary_ko": "중남미권 매체에서도 Z세대 소비 경향 분석이 이어지고 있다. 경험 중심·가치 기반 소비 성향이 지역을 불문하고 공통 화두로 부상하는 양상이다.",
+        "is_paywalled": false
+      }
+    ]
+  },
+  "insight_box_ko": "오늘 브리핑을 관통하는 흐름은 '불확실성 시대의 소비 재편'이다. K뷰티는 일본 석권에 이어 인도로 전선을 넓히고 외국인 자금까지 유입되며 성장 서사를 강화하고 있다. 패션에서는 코오롱몰의 리세일 가격 조회 서비스가 보여주듯, 소유보다 순환을 전제한 플랫폼 설계가 주류로 진입하고 있다. 라이프스타일 영역에서는 점집 콘셉트의 확산과 호텔의 노인복지 복합화라는 이질적 두 사례가 같은 맥락을 공유한다. 경제적 불안이 깊어질수록 공간 소비는 위안·케어·의미 부여 쪽으로 재정의되고 있다.",
+  "cards_meta": {
+    "1efbab99-1669-436b-bd64-57db040781be": {
+      "category": "식음료",
+      "source_name": "Restaurant Dive",
+      "source_url": "https://www.restaurantdive.com/news/5-trends-shaping-todays-restaurant-supply-chains/876672/",
+      "original_headline": "5 trends shaping today’s restaurant supply chains",
+      "languages": [
+        "en"
+      ],
+      "sceep_dimensions": []
+    },
+    "5db8145d-55c3-4ee6-884f-06eae5b720d4": {
+      "category": "식음료",
+      "source_name": "GN-KO [식음료] 대체육 OR 비건",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OTEotMGJDY2l2UzlqZGdiaG9OclRrZ3k0b3RqMTdNaW1TTmlINnAwVXRQbWR6dGUtaWVMWlNpSVgxYnVJMEtxcWhOZGhEVHUyXzl6Q1gzZXhtUdIBX0FVX3lxTE1LWGRHYkFjdDQ2bjdPTjlDSC1KYThoMEZtMkNCT2hLbC1FS2JLalV2bENMa09rLVBuWHo4OGIzMXc0RmtCTGhXa3JKVGFOdjljdEcwSW1fYWk0dGJfNGt3?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "“농·특산물과 비건 문화 접목한 미식 관광 행사 열린다”···‘2026 강원 비건 푸드 페스타’ 6월 13일 개막 - 경향신문",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "3d04c198-c37e-4421-acda-e5103e743f4c": {
+      "category": "뷰티",
+      "source_name": "장업신문",
+      "source_url": "https://www.jangup.com/news/articleView.html?idxno=100756",
+      "original_headline": "이베이재팬, ‘큐텐재팬 메가 뷰티 어워즈’ K뷰티 강세…3연속 정상",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "793ad224-dbf5-4f49-9f83-69d13d77a448": {
+      "category": "뷰티",
+      "source_name": "뷰티경제",
+      "source_url": "https://www.thebk.co.kr/news/articleView.html?idxno=313368",
+      "original_headline": "K-뷰티, 14억 인도 시장 공략 탄력… 전용 산단·경협 확대",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "9ba11300-0882-4214-bb8a-6178c77dd396": {
+      "category": "뷰티",
+      "source_name": "뷰티경제",
+      "source_url": "https://www.thebk.co.kr/news/articleView.html?idxno=313371",
+      "original_headline": "주가로 읽는 K-뷰티 대표주: 외국인, 전방위 매수...에이피알 '관망'",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "eaff65fe-6b61-4988-bcab-78d0b039fa77": {
+      "category": "패션",
+      "source_name": "Google News KR Fashion",
+      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE55bFVVQnB1dVdnY2NJc3lwcHJTYkVPZ2lMX3JQa2EyYTl6RXdSU2trRnJsTzFwa2ZQR1gwYU1GdHNnUE9Sb2RCdFN6SDY3QXpQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "‘내 옷 얼마에 팔릴까’ 코오롱몰, 리세일 예상 포인트 조회 서비스 도입 - 패션비즈",
+      "languages": [
+        "ko",
+        "ko",
+        "ko",
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "2642468d-f6c1-4a41-a094-61be578f622f": {
+      "category": "패션",
+      "source_name": "Google News KR Fashion",
+      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1wR05paUtweEF4Uk5nb0p6T2JQbjBzdV9XOUZVYmlUVjhpQWdSdVg2VmwtdzRqSGwzREtXMTA3X0kzR1U5bEUzZkJOWmVqQzJE?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "한국패션협회, 패션 IP 보호ㆍ위조 상품 근절 최우수 활동자 박수연 선정 - 패션비즈",
+      "languages": [
+        "ko",
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "56be3491-66a9-4e65-9826-6b930add35fa": {
+      "category": "라이프스타일",
+      "source_name": "Google News KR Hospitality",
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OUjNNMXotcFdmM3F3NTFoU3h2MENuWjQ2QUlkYm5tTFR5RG9PbnhpXzRPd0pKX0xuVnAza25OSUtYZUUxeTRsbm5LcEExZ3R1VGU0OVBB?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "“잘 될 거야” 기운 필요한 시대, 서점도 호텔도 점집 됐다 [비크닉] - 중앙일보",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "6107b373-9910-412b-91d6-3ea51849e5e3": {
+      "category": "라이프스타일",
+      "source_name": "Google News KR Hospitality",
+      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jVW9YanNTT1g3ZHdXVWJUaU9nNkRPd1lCMmhsTWUxUlEyVndDZWRTcG92c3IwbloweHJoLTVlVU9fMEd5YlhVblI4SkFXdzZ5cnR0akc5MlZWdEZha3k2SlMxRVh2Z0ZjTzFud0NrZ3cwV1U?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "화성 푸르미르호텔 요양원 용도변경 허가…호텔·노인복지시설 병행 운영 추진 - 동방일보",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "47eb398c-c102-4ed1-8977-815d1facb6d1": {
+      "category": "소비트렌드",
+      "source_name": "GN-ES [소비트렌드] consumo generacion Z",
+      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1OcWh4VE96ZFozTmJBYVVlcDF1SF9iNl9QSWFrWjhyQVY5MXpkUXpZbjFIeThBUGI4RDFYQnk4ajFuaTBSY2hKMy1TQjcxWlgzek9tZnNIQ2tMRGxBQW5DNEJuMkNVeVNyQjhpMmI2RGxQdVlfcVlwdXlfdw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "La generación Z y las tendencias de consumo - - | Página3 Huánuco|",
+      "languages": [
+        "es"
+      ],
+      "sceep_dimensions": []
+    }
+  }
+}
