@@ -1,0 +1,169 @@
+{
+  "schema_version": "v2",
+  "exec_summary_ko": [
+    "K뷰티, 일본 어워즈 3연속 석권·인도 진출 가속으로 아시아 지배력 확장",
+    "외국인 투자자, K뷰티 미국 성장 테마 전방위 매수…화장품주 재평가 본격화",
+    "소공연, 편의점·외식·미용 등 인건비 부담 업종 최저임금 차등 적용 촉구"
+  ],
+  "sections": {
+    "뷰티": [
+      {
+        "cluster_id": "1a2f45f7-88dd-4a9e-bf85-8d4015c79c1b",
+        "title_ko": "K뷰티, 일본 어워즈 3연속 정상",
+        "summary_ko": "큐텐재팬 메가 뷰티 어워즈 2026에서 K뷰티가 62개 부문 중 44개 부문 1위를 차지하며 3회 연속 정상에 올랐다. 일본 현지 이커머스에서 K뷰티의 선호가 일시적 유행이 아닌 구조적 우위로 굳어지고 있음을 보여준다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "44c9ed75-c94c-415e-81b8-3ece8fedeee5",
+        "title_ko": "K뷰티, 인도 14억 시장 본격 공략",
+        "summary_ko": "한·인도 비즈니스 포럼과 현지 한국기업 전용 산업단지 조성 추진이 맞물리며 K뷰티의 인도 시장 진입 기반이 빠르게 갖춰지고 있다. 현지 생산·유통 거점 확보가 현실화되면 가격 경쟁력과 납기 모두에서 판도가 달라질 수 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "799f39e3-b20f-4ba2-9fda-ec917e4cdf09",
+        "title_ko": "외국인, K뷰티주 전방위 매수",
+        "summary_ko": "최근 5거래일 동안 외국인 투자자들이 아모레퍼시픽·LG생활건강 등 전통 브랜드주를 회복주로 재평가하며 지분을 늘렸다. 'K뷰티의 미국 성장' 테마가 주식시장에서도 본격적인 가격 반영 국면에 진입했다는 신호로 읽힌다.",
+        "is_paywalled": false
+      }
+    ],
+    "패션": [
+      {
+        "cluster_id": "51fe121f-bb5e-4157-addc-d3872af1c115",
+        "title_ko": "구구스, 중고 명품 대량 접수 행사",
+        "summary_ko": "중고 명품 플랫폼 구구스가 다량 접수 이벤트를 진행하며 공급 확대에 나섰다. 리세일 시장에서 플랫폼 간 물량 경쟁이 심화되는 흐름의 일환으로 볼 수 있다.",
+        "is_paywalled": false
+      }
+    ],
+    "라이프스타일": [
+      {
+        "cluster_id": "a6151203-8665-4ae5-a10e-0287b71c8f3e",
+        "title_ko": "2026 인테리어 트렌드 총정리",
+        "summary_ko": "2026년 실내 인테리어 트렌드를 조망한 콘텐츠가 주목받고 있다. 소비자들이 공간 연출에 대한 관심을 높이는 가운데, 트렌드 정보 소비 자체가 구매 여정의 초입이 되고 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "164a8f5f-abe6-4d36-ad94-2a6265d599bf",
+        "title_ko": "무타공·살림자동화·육아템 급부상",
+        "summary_ko": "오늘의집 검색어 분석에서 무타공 시공법, 살림 자동화 가전, 육아 특화 제품이 상위권을 차지했다. 집을 훼손하지 않으면서도 편의성을 높이려는 실용 중심 소비 태도가 인테리어 수요를 재편하고 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "113ef35a-b54c-4c30-9bb1-5476542c56bb",
+        "title_ko": "LX하우시스, 올해 키워드 '숨' 제시",
+        "summary_ko": "LX하우시스가 트렌드십 세미나를 통해 2026년 인테리어 핵심 키워드로 '숨'을 공개했다. 과잉 장식보다 여백과 호흡을 중시하는 방향으로 소비자 취향이 이동하고 있음을 업계가 공식 인정한 셈이다.",
+        "is_paywalled": false
+      }
+    ],
+    "소비트렌드": [
+      {
+        "cluster_id": "299bb249-d20c-4c43-85b8-02d69a449468",
+        "title_ko": "최저임금 차등 적용 촉구 확산",
+        "summary_ko": "소상공인연합회가 편의점·외식업·미용·PC방 등 인건비 부담이 집중된 업종을 대상으로 최저임금 업종별 차등 적용을 공식 촉구했다. 프랜차이즈와 소규모 자영업자의 비용 구조 압박이 가시화되며 소비재 가격 전가 압력도 커질 수 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "821f9dd5-ab0b-41d0-a043-e3369f3ae99f",
+        "title_ko": "Z세대 소비 패턴 재조명",
+        "summary_ko": "Z세대의 소비 트렌드에 관한 해외 분석이 다시 주목받고 있다. 경험·가치 소비를 우선하는 이 세대의 구매 기준은 전통 소비재 마케팅 공식과 충돌하는 지점이 늘고 있다.",
+        "is_paywalled": false
+      }
+    ]
+  },
+  "insight_box_ko": "이번 브리핑을 관통하는 흐름은 'K뷰티의 외연 확장과 비용 압력의 동시 진행'이다. 일본 어워즈 석권, 인도 거점 구축, 외국인 매수 확대가 겹치며 K뷰티는 아시아 전역에서 구조적 우위를 굳히는 국면에 진입했다. 반면 국내 소비재 현장에서는 최저임금 차등 적용 논의가 본격화되며 편의점·외식·미용 업종의 가격 전가 압력이 커지고 있다. 인테리어 소비 키워드에서도 '무타공·여백·자동화'가 부상하는 것은 가처분소득 압박 속에서 소비자가 실용성과 심리적 여유를 동시에 추구하고 있음을 시사한다. 글로벌 성장 기회와 내수 비용 구조 압박이 교차하는 지점에서 브랜드 전략의 우선순위 조정이 필요한 시점이다.",
+  "cards_meta": {
+    "1a2f45f7-88dd-4a9e-bf85-8d4015c79c1b": {
+      "category": "뷰티",
+      "source_name": "장업신문",
+      "source_url": "https://www.jangup.com/news/articleView.html?idxno=100756",
+      "original_headline": "이베이재팬, ‘큐텐재팬 메가 뷰티 어워즈’ K뷰티 강세…3연속 정상",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "44c9ed75-c94c-415e-81b8-3ece8fedeee5": {
+      "category": "뷰티",
+      "source_name": "뷰티경제",
+      "source_url": "https://www.thebk.co.kr/news/articleView.html?idxno=313368",
+      "original_headline": "K-뷰티, 14억 인도 시장 공략 탄력… 전용 산단·경협 확대",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "799f39e3-b20f-4ba2-9fda-ec917e4cdf09": {
+      "category": "뷰티",
+      "source_name": "뷰티경제",
+      "source_url": "https://www.thebk.co.kr/news/articleView.html?idxno=313371",
+      "original_headline": "주가로 읽는 K-뷰티 대표주: 외국인, 전방위 매수...에이피알 '관망'",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "51fe121f-bb5e-4157-addc-d3872af1c115": {
+      "category": "패션",
+      "source_name": "GN-KO [패션] 리세일 OR 중고명품",
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16OG5HX0xGMnM4Z25sNThKa2ViMFRQYXM1VWwySnBoX2o2Rm9xSmtyYmlibFdrN3FaNnhTOF9QcnNJeF9VQTJPNE9uYk5ZOEpRZG16UUhR?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "중고 명품 플랫폼 ‘구구스’ 다량접수 이벤트 - 중앙일보",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "a6151203-8665-4ae5-a10e-0287b71c8f3e": {
+      "category": "라이프스타일",
+      "source_name": "GN-KO [라이프스타일] 인테리어 트렌드",
+      "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9XeVhZN3BTanJkblBWcnJFVXo5LUMyQ1ZFWlRVcHNvb05SMWhvZTFzZDhlb2dlVm9tc1BNWDBOS3FJb0x0WVlGWmRqWDh6ZGs?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "실내 인테리어 디자인: 2026년 최신 트렌드 - 브런치",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "164a8f5f-abe6-4d36-ad94-2a6265d599bf": {
+      "category": "라이프스타일",
+      "source_name": "GN-KO [라이프스타일] 인테리어 트렌드",
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUdWdTX2JNcHBuZ2NwZmVsZUdXajZjaUprSGoxWTVxenN2RDZ5REZoMTdqU3hRV3RQV3pBcThJdUVYR05PMFNtOGNMX3FrcjZrYUFsM2xR?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "오늘의집 검색어로 본 인테리어 키워드...무타공·살림자동화·육아템 - 지디넷코리아",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "113ef35a-b54c-4c30-9bb1-5476542c56bb": {
+      "category": "라이프스타일",
+      "source_name": "GN-KO [라이프스타일] 인테리어 트렌드",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1mQVYzczBDSE5fN0ZiNy1NZmJLQzJnSkFWZW96SnFFZnNQV1J6WGxXZWhHa1BZdnFzeGx4MnhMbWxlSGFwVUQ1ZlV6bzUwNHQ1MGlBbXE3X2pZcHA1aklzQTRnTXVPd2VwWWc?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "LX하우시스, 트렌드십 세미나 통해 올해 인테리어 키워드 '숨' 공개 - 뉴스포스트",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "299bb249-d20c-4c43-85b8-02d69a449468": {
+      "category": "소비트렌드",
+      "source_name": "GN-KO [식음료] 외식업 OR 프랜차이즈",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE16SjdEVGIxVDQzYWpPNERnRUktYVdQdXlBd0RLOTNpZy04UXNXU1p2OUt2V3RkWTFXLWpQMUl1ak1oT1FUaThwYjRSaDQ2UQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "소공연, 최저임금 업종별 차등 적용 촉구…편의점·외식업·미용·PC방 “인건비 부담” - 전자신문",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "821f9dd5-ab0b-41d0-a043-e3369f3ae99f": {
+      "category": "소비트렌드",
+      "source_name": "GN-ES [소비트렌드] consumo generacion Z",
+      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1OcWh4VE96ZFozTmJBYVVlcDF1SF9iNl9QSWFrWjhyQVY5MXpkUXpZbjFIeThBUGI4RDFYQnk4ajFuaTBSY2hKMy1TQjcxWlgzek9tZnNIQ2tMRGxBQW5DNEJuMkNVeVNyQjhpMmI2RGxQdVlfcVlwdXlfdw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "La generación Z y las tendencias de consumo - - | Página3 Huánuco|",
+      "languages": [
+        "es"
+      ],
+      "sceep_dimensions": []
+    }
+  }
+}
