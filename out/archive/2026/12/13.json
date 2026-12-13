@@ -1,0 +1,175 @@
+{
+  "schema_version": "v2",
+  "exec_summary_ko": [
+    "K뷰티, 일본 최대 뷰티 어워즈 3연속 석권·인도 전용 산단 추진으로 외연 확장 본격화",
+    "코오롱몰, 리세일 예상 포인트 조회 도입으로 순환 소비 플랫폼 전환 선언",
+    "건기식 시장, 저속노화·수면 개선 수요 중심으로 프리미엄 세분화 가속"
+  ],
+  "sections": {
+    "식음료": [
+      {
+        "cluster_id": "c4456763-8c46-4db4-9bc1-b15969e15abb",
+        "title_ko": "건기식 키워드, 저속노화 지속",
+        "summary_ko": "2026년 건강기능식품 시장의 핵심 키워드로 '저속노화'가 올해도 유효하다는 분석이 나왔다. 단순 피로 회복에서 세포 단위 노화 억제로 소비자 관심축이 이동하면서, 관련 제품군의 고단가화가 함께 진행 중이다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "bf71c4d8-b17e-4b30-b781-090de1eb11f0",
+        "title_ko": "수면 건기식, 처방 대체재로 부상",
+        "summary_ko": "부작용 우려가 적은 수면 보조 건강기능식품을 찾는 소비자가 늘고 있다. 약국 채널을 중심으로 수면 개선 건기식 상담이 증가하며, 의약품과 건기식의 경계에서 새로운 수요층이 형성되고 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "44fc15cf-0063-431c-993c-a82d6ee01154",
+        "title_ko": "강원 비건 푸드 페스타 개막",
+        "summary_ko": "강원 지역 농·특산물과 비건 문화를 결합한 미식 관광 행사가 6월 출범했다. 지역 먹거리 관광과 비건 소비 문화를 연결하려는 시도로, 대도시 중심이던 비건 행사가 지방으로 확산되는 흐름을 보여준다.",
+        "is_paywalled": false
+      }
+    ],
+    "뷰티": [
+      {
+        "cluster_id": "e6c7cbab-4e67-4092-bbea-0a976db9b5ef",
+        "title_ko": "K뷰티, 일본 어워즈 3회 연속 석권",
+        "summary_ko": "큐텐재팬 메가 뷰티 어워즈 2026에서 K뷰티가 전체 62개 부문 중 44개를 차지하며 3회 연속 정상을 유지했다. 일본 현지 크리에이터·유통사까지 참석한 시상식에서 이 결과가 나온 것은 K뷰티의 일본 내 채널 장악력이 단발성이 아님을 보여준다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "e1dc707e-b3b0-49f8-a702-4810fb8b70c1",
+        "title_ko": "K뷰티, 인도 전용 산단으로 현지화",
+        "summary_ko": "정부 주도의 한·인도 경제협력 확대와 현지 전용 산업단지 조성 추진이 맞물리며 K뷰티의 인도 진출 여건이 개선되고 있다. 14억 인구 시장에서 현지 생산·유통 기반을 갖추면 가격 경쟁력과 납기 모두에서 구조적 우위를 확보할 수 있다는 기대가 높아지고 있다.",
+        "is_paywalled": false
+      }
+    ],
+    "패션": [
+      {
+        "cluster_id": "4f3d66ae-128b-4ad8-a350-1ee036dc759d",
+        "title_ko": "코오롱몰, 중고 가치 사전 조회 도입",
+        "summary_ko": "코오롱몰이 마이페이지에서 보유 의류의 리세일 예상 포인트를 미리 확인할 수 있는 서비스를 열었다. 구매 전 되팔 가치를 감안해 의사결정을 내리는 순환 소비 행태를 플랫폼이 공식 흡수한 사례로, 국내 패션 이커머스의 리세일 생태계 편입이 빨라지는 신호다.",
+        "is_paywalled": false
+      }
+    ],
+    "라이프스타일": [
+      {
+        "cluster_id": "feb0dd0f-b2de-48c7-b0f1-b906e747cd2f",
+        "title_ko": "글래드 호텔 계열사 매각, 재무 최우선",
+        "summary_ko": "DL이앤씨가 여의도 글래드 호텔을 2,305억 원에 계열사에 넘겼다. 재무 개선이 목적인 만큼 소비자 접점에 직접적 변화는 단기적으로 없겠지만, 중견 건설사발 호텔 자산 재편이 이어지면 프리미엄 호텔 운영 지형에도 영향이 미칠 수 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "a2837b8f-8b26-4723-a0a5-bd4825bb808a",
+        "title_ko": "지방 호텔, 연말 체험형 패키지 경쟁",
+        "summary_ko": "교원그룹 스위트호텔 남원이 크리스마스 디너 코스와 객실 방문 이벤트를 동시에 운영한다. 수도권 집중이던 연말 호캉스 수요를 지방 호텔이 적극 공략하는 흐름으로, 체험 콘텐츠 차별화가 핵심 경쟁 수단으로 자리잡고 있다.",
+        "is_paywalled": false
+      }
+    ],
+    "소비트렌드": [
+      {
+        "cluster_id": "8594373b-5a4c-4fa0-bbc8-812dea9b1897",
+        "title_ko": "Z세대 소비 패턴, 글로벌 공통 과제",
+        "summary_ko": "중남미권 매체도 Z세대 소비 트렌드를 주요 의제로 다루고 있다. 가치 소비·경험 우선·디지털 채널 의존이라는 특성이 국가와 무관하게 반복되며, 소비재 기업의 Z세대 대응이 단순 마케팅을 넘어 제품·유통 구조 재설계로 이어지는 양상이다.",
+        "is_paywalled": false
+      }
+    ]
+  },
+  "insight_box_ko": "이번 브리핑을 관통하는 흐름은 '기존 소비 경로의 재설계'다. K뷰티는 일본 채널 장악을 넘어 인도 현지 생산 기반 구축으로 공급망 자체를 현지화하고, 코오롱몰은 구매 전 단계에 리세일 가치를 끌어들여 쇼핑의 의사결정 구조를 바꾸고 있다. 건기식 시장도 약국 채널을 통해 처방 의약품 수요를 흡수하는 방향으로 확장 중이다. 세 흐름 모두 소비자에게 '이 선택이 이후에도 유리하다'는 근거를 사전에 제공한다는 점에서 맥락이 같다. 소비재 기업이 단순 판매 채널이 아니라 소비자의 의사결정 과정 전체를 설계하는 주체로 역할을 확장하고 있다는 신호로 읽힌다.",
+  "cards_meta": {
+    "c4456763-8c46-4db4-9bc1-b15969e15abb": {
+      "category": "식음료",
+      "source_name": "GN-KO [식음료] 건강기능식품 OR 건기식",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RbjR6SWdFZXk4eWU1MHEtVVFoNlpBVUp4MklLNmdZUGVONm9jd1lESVBOX2RiaE5GVUlVSjEwa3kxcllMcTdBRUlYRWUtd2g2dEl5emRwMkFZdzNFeC1wTXFpYXliMDJmVXFWRg?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "2026년 건기식 트렌드…저속노화 계속 간다 - 약사공론",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "bf71c4d8-b17e-4b30-b781-090de1eb11f0": {
+      "category": "식음료",
+      "source_name": "GN-KO [식음료] 건강기능식품 OR 건기식",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CXzE1aVh3aXpQU0lKSTYyS2dCN0g1LUVDQm1NcDk0eGRhc2xtSzg4TWprdFotdVRBbkVTc2NBZ0lKemVCOVdYRTV1alBzcGZmQXpiRG5QX3BNY3hOaHJZTkJUV01vb3RBR2xDZQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "[건강기능식품] 잠 못 드는 밤, 부작용 적은 대안 찾는 환자 - 약사공론",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "44fc15cf-0063-431c-993c-a82d6ee01154": {
+      "category": "식음료",
+      "source_name": "GN-KO [식음료] 대체육 OR 비건",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OTEotMGJDY2l2UzlqZGdiaG9OclRrZ3k0b3RqMTdNaW1TTmlINnAwVXRQbWR6dGUtaWVMWlNpSVgxYnVJMEtxcWhOZGhEVHUyXzl6Q1gzZXhtUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "“농·특산물과 비건 문화 접목한 미식 관광 행사 열린다”···‘2026 강원 비건 푸드 페스타’ 6월 13일 개막 - 경향신문",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "e6c7cbab-4e67-4092-bbea-0a976db9b5ef": {
+      "category": "뷰티",
+      "source_name": "장업신문",
+      "source_url": "https://www.jangup.com/news/articleView.html?idxno=100756",
+      "original_headline": "이베이재팬, ‘큐텐재팬 메가 뷰티 어워즈’ K뷰티 강세…3연속 정상",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "e1dc707e-b3b0-49f8-a702-4810fb8b70c1": {
+      "category": "뷰티",
+      "source_name": "뷰티경제",
+      "source_url": "https://www.thebk.co.kr/news/articleView.html?idxno=313368",
+      "original_headline": "K-뷰티, 14억 인도 시장 공략 탄력… 전용 산단·경협 확대",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "4f3d66ae-128b-4ad8-a350-1ee036dc759d": {
+      "category": "패션",
+      "source_name": "Google News KR Fashion",
+      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE55bFVVQnB1dVdnY2NJc3lwcHJTYkVPZ2lMX3JQa2EyYTl6RXdSU2trRnJsTzFwa2ZQR1gwYU1GdHNnUE9Sb2RCdFN6SDY3QXpQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "‘내 옷 얼마에 팔릴까’ 코오롱몰, 리세일 예상 포인트 조회 서비스 도입 - 패션비즈",
+      "languages": [
+        "ko",
+        "ko",
+        "ko",
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "feb0dd0f-b2de-48c7-b0f1-b906e747cd2f": {
+      "category": "라이프스타일",
+      "source_name": "Google News KR Hospitality",
+      "source_url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1Fa2xGT1R3N2g4RXFwMXJCUm5OSS14OTBtR2ZQS2NSTnVXUDFnZ0stVFF2b3BNcm1NYXc3amgweDk5SUpYc1E?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "DL이앤씨, 여의도 글래드 호텔 2305억에 계열사 매각…재무 개선 - Daum",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "a2837b8f-8b26-4723-a0a5-bd4825bb808a": {
+      "category": "라이프스타일",
+      "source_name": "Google News KR Hospitality",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80el9vQS1NdndCd1ZCMUVGZ1lFZEdINkVsaHEtYzE5eEdkcXVPdmt0SEVFLTRoZTZtUmM4Vl9sVDNGZndZbTdJakV1X1ZPZmxFTjRaZXFfaEJQSnZjZFRFRdIBeEFVX3lxTE5vS1hVVVBleUIzRUhlSkdqMFh1QXdEa1R3Q2NJRVUyUXhUUEFYZWtXT1p0YVJLLWwySjRsZEZUQTRySjdSRnJzVnUxX09VenEtamdzM2gwOFVrRDFGUWFKUXEtT2lXbzBTTDlRYWd0R2prMVhidDZYeg?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "교원 스위트호텔 남원 \"크리스마스 디너 이벤트\" - 뉴시스",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "8594373b-5a4c-4fa0-bbc8-812dea9b1897": {
+      "category": "소비트렌드",
+      "source_name": "GN-ES [소비트렌드] consumo generacion Z",
+      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1OcWh4VE96ZFozTmJBYVVlcDF1SF9iNl9QSWFrWjhyQVY5MXpkUXpZbjFIeThBUGI4RDFYQnk4ajFuaTBSY2hKMy1TQjcxWlgzek9tZnNIQ2tMRGxBQW5DNEJuMkNVeVNyQjhpMmI2RGxQdVlfcVlwdXlfdw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "La generación Z y las tendencias de consumo - - | Página3 Huánuco|",
+      "languages": [
+        "es"
+      ],
+      "sceep_dimensions": []
+    }
+  }
+}
