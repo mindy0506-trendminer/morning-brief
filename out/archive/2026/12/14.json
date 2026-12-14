@@ -1,0 +1,228 @@
+{
+  "schema_version": "v2",
+  "exec_summary_ko": [
+    "GS25 신선강화형 매장 연매출 1조 원 돌파, 편의점 신선식품 경쟁 본격화",
+    "다이소 뷰티 채널 영향력 확대, 네이처리퍼블릭 바이플라워 3관왕으로 입증",
+    "중고 명품 리세일 플랫폼, 자사몰 연계·오프라인 거점 확보로 구도 재편"
+  ],
+  "sections": {
+    "식음료": [
+      {
+        "cluster_id": "f0526acc-0549-4360-b806-2d1022f1885f",
+        "title_ko": "GS25, 신선식품 1조 시대",
+        "summary_ko": "GS25의 신선강화형 매장이 연매출 1조 원을 넘어섰다. 신선식품 50% 할인 운영을 병행하며 편의점이 근거리 신선식품 채널로 자리를 굳히는 흐름이 뚜렷해지고 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "2f9c4b2e-154e-461c-b846-561d96966912",
+        "title_ko": "기린 하레카제, 내년 국내 상륙",
+        "summary_ko": "하이트진로가 일본 기린의 라거 맥주 하레카제를 2027년 1월 국내에 처음 선보인다. 프리미엄 수입 맥주 수요가 견조한 가운데 일본 주류 브랜드의 국내 유통이 다시 확대되는 신호로 읽힌다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "9aff2715-6ec0-4bd8-adad-9b608170c257",
+        "title_ko": "대구보건대, 산학 연계 신메뉴 발표",
+        "summary_ko": "대구보건대 호텔제과제빵학과가 산업체 멘토링을 거친 6개 팀의 신메뉴를 캡스톤 디자인 발표회에서 공개했다. 현장 수요를 반영한 교육 성과물이 외식·베이커리 업계로 연결되는 경로가 되고 있다.",
+        "is_paywalled": false
+      }
+    ],
+    "뷰티": [
+      {
+        "cluster_id": "53a400eb-3c1d-440e-ac8e-645716ea4e1f",
+        "title_ko": "다이소 뷰티 1위, 바이플라워 굳히기",
+        "summary_ko": "네이처리퍼블릭 바이플라워가 다이소 뷰티 어워즈 3개 부문을 석권했다. 초저가 채널에서 브랜드 인지도를 먼저 확보한 뒤 본채널 판매로 연결하는 전략이 실효성을 입증하고 있다.",
+        "is_paywalled": false
+      }
+    ],
+    "패션": [
+      {
+        "cluster_id": "aedb5b3b-7093-4e54-b2ee-7cbed5047c59",
+        "title_ko": "패션 자사몰, 리세일 접목 성과는",
+        "summary_ko": "패션 기업들이 자사몰에 리세일 플랫폼을 연계하는 실험을 이어가고 있다. 고객 재방문율과 브랜드 충성도 제고 효과가 기대되지만, 실질 매출 기여도는 아직 검증 단계다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "0cb70281-8173-47f5-8e5c-2a8ec5056125",
+        "title_ko": "그랑파리, 청담 에르메스 리셀 허브로",
+        "summary_ko": "명품 리세일 플랫폼 그랑파리가 청담으로 사옥을 옮기고 에르메스 중심의 리셀 거점으로 도약을 선언했다. 고가 브랜드 중고 거래가 오프라인 프리미엄 입지와 결합하는 방향으로 진화하고 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "11c4bd87-d530-49fe-84ad-f3d93e703377",
+        "title_ko": "구구스, 중고 명품 대량 접수 공세",
+        "summary_ko": "중고 명품 플랫폼 구구스가 다량 접수 이벤트로 물량 확보에 나섰다. 매입 경쟁이 가열되며 소비자의 리세일 진입 장벽이 낮아지는 추세다.",
+        "is_paywalled": false
+      }
+    ],
+    "라이프스타일": [
+      {
+        "cluster_id": "5e79c033-72a8-4c56-9f84-813c2a72653a",
+        "title_ko": "제주 메종글래드, 2200억에 손바뀜",
+        "summary_ko": "코람코운용이 제주 메종글래드호텔을 2200억 원에 인수했다. 제주 프리미엄 호텔 자산에 대한 기관 투자가 이어지며, 호텔 운영권보다 부동산 가치가 주목받는 구조가 굳어지고 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "82668b14-4916-4d97-99a7-cd3c52bf4b75",
+        "title_ko": "제주 호텔, 플로리다 오렌지 한정 메뉴",
+        "summary_ko": "플로리다 시트러스협회가 제주 씨에스호텔앤리조트와 손잡고 겨울 한정 오렌지 메뉴 4종을 선보였다. 해외 원산지 단체와 국내 호텔의 협업이 계절 한정 F&B 마케팅 수단으로 자리 잡는 모습이다.",
+        "is_paywalled": false
+      }
+    ],
+    "소비트렌드": [
+      {
+        "cluster_id": "8b91c817-8015-4d2b-98e0-abdd7d1085b9",
+        "title_ko": "Z세대 소비 경향, 중남미 시각",
+        "summary_ko": "중남미 매체가 Z세대의 소비 트렌드를 조명했다. 경험·가치 중심 소비와 디지털 채널 의존도가 지역을 불문한 공통 키워드로 부상하고 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "dd6f4d95-36b8-4079-b985-ed359376bc04",
+        "title_ko": "중국 Z세대 구매 동인 데이터 분석",
+        "summary_ko": "중국 21재경이 Z세대 소비 데이터를 분석한 결과, '후랑(後浪)' 세대가 가격보다 브랜드 정체성과 콘텐츠에 반응하는 경향이 뚜렷했다. 가성비 공식이 더 이상 이 세대에게 단일 정답이 아님을 시사한다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "4ef422d2-24dc-463c-8a36-47815b557cb5",
+        "title_ko": "중국 Z세대, 가격 민감도 역대 최저",
+        "summary_ko": "화얼제젠원 보도에 따르면 중국 Z세대의 가격 민감도가 역대 최저 수준을 기록했다. 소비 여력이 뒷받침되는 한 프리미엄·취향 소비 의향이 높아지는 구조로, 중국 내수 소비재 전략에 직접적 함의가 있다.",
+        "is_paywalled": false
+      }
+    ]
+  },
+  "insight_box_ko": "오늘 브리핑을 관통하는 흐름은 '채널 다각화와 가치 소비의 동시 진행'이다. GS25의 신선식품 1조 돌파는 편의점이 근거리 식료품 채널로 완전히 전환됐음을 보여주고, 다이소 뷰티 1위 수상은 초저가 유통이 브랜드 인지도 형성 경로로 기능하고 있음을 입증한다. 패션 리세일 시장에서는 플랫폼·오프라인 거점·자사몰 연계가 동시에 실험되며 중고 명품 거래가 제도화 단계로 접어들고 있다. 중국과 중남미 Z세대 데이터가 함께 가리키는 방향도 같다—가격 민감도보다 브랜드 정체성과 경험이 구매를 결정하는 시대로의 전환이 글로벌 공통 현상임을 확인시켜 준다.",
+  "cards_meta": {
+    "f0526acc-0549-4360-b806-2d1022f1885f": {
+      "category": "식음료",
+      "source_name": "GN-KO [식음료] 편의점 OR 대형마트",
+      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1lVGJfTXAyOHVKSVVTYS1IcFhrYXZEWDRSdHJQbEVFdkVoMk9iZkVuRW9hWHBMVE9kaERQX3ZkVGlfY2U4Zl9GZ0NBNHhJd3laU3JwTXJ6dFN4NnRXMW1oRGVB?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "GS25, 신선강화형 매장 연매출 1조원 돌파… - 경인뷰",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "2f9c4b2e-154e-461c-b846-561d96966912": {
+      "category": "식음료",
+      "source_name": "GN-KO [식음료] 편의점 OR 대형마트",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BLWFqa2h4M3BBejM0LVBqVWZPTkl6VTZKNmYzWnNWTjdDZmtuN2owQmRyVWhPUU4tS2s5SG1VZG9tQU1YTEkwbURUV1ltOHI5MG5HMWZDX21hWE9FT3g5OF9ZZ0U?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "하이트진로, 일본 기린 맥주 ‘하레카제’ 내년 1월 국내 출시 - 인더뉴스",
+      "languages": [
+        "ko",
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "9aff2715-6ec0-4bd8-adad-9b608170c257": {
+      "category": "식음료",
+      "source_name": "Google News KR Hospitality",
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2aFpPUUpPQUpma0dYNjJIemdJVTVxUE11RnVUUElBUDlqeGpScnhGWnRGN0R1MlowLTdZeDJnLTBFTGIyNk9HMXNXVTJBQVNmNkVxa3F3X0NIeUNYUXM5cWtLS2tnYk0?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "대구보건대 호텔제과제빵학과, 6개 팀 신메뉴 선보인 성과 발표회 개최 - 교수신문",
+      "languages": [
+        "ko",
+        "ko",
+        "ko",
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "53a400eb-3c1d-440e-ac8e-645716ea4e1f": {
+      "category": "뷰티",
+      "source_name": "Google News KR Beauty",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5aY2hPWkFkY2taemxrWEdoUzdfRzRqVTNWTVpZQjJaOWxvdTh0RUh5Uk13RXVXalpzWk0yU1R6ZzJnbUlZOHRxcWZMMUJMXzFVREd3Rzd4LWNYYXoxdnEyYWxyNjFrRW5yX3c?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "네이처리퍼블릭 ‘바이플라워’, 다이소 뷰티 어워즈 3관왕 - 의학신문",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "aedb5b3b-7093-4e54-b2ee-7cbed5047c59": {
+      "category": "패션",
+      "source_name": "GN-KO [패션] 리세일 OR 중고명품",
+      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RbDBxbUdXN3M0VGptZ1N6ZWd6WHdmMjVXZlFnRC1pNFh4cmpTLWR2dDVlTzlZU1RHYmVUZnYtWHNtTTZMbWZ1YnhxcEZYREh6?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "패션기업 자사몰 연계 '리세일 플랫폼' 얼마나 효과 있나? - 패션비즈",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "0cb70281-8173-47f5-8e5c-2a8ec5056125": {
+      "category": "패션",
+      "source_name": "GN-KO [패션] 리세일 OR 중고명품",
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwekExUWF4VnRtcmhLSHhOT1huR1VnQVVjUzQ0OUZNTlRjdlpvRGk1bmdRZS1mblFZblRkejZFdkFPZllQZVVxT1c1ZHhBMUlVS29jTXBmWGhrbmxpWHZXNWhMM1RQYmRYcGhZNkw5STVTSzRy?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "명품 리세일 ‘그랑파리’, 청담 사옥 이전… 에르메스 중심 리셀 허브로 도약 - 대한경제",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "11c4bd87-d530-49fe-84ad-f3d93e703377": {
+      "category": "패션",
+      "source_name": "GN-KO [패션] 리세일 OR 중고명품",
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16OG5HX0xGMnM4Z25sNThKa2ViMFRQYXM1VWwySnBoX2o2Rm9xSmtyYmlibFdrN3FaNnhTOF9QcnNJeF9VQTJPNE9uYk5ZOEpRZG16UUhR?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "중고 명품 플랫폼 ‘구구스’ 다량접수 이벤트 - 중앙일보",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "5e79c033-72a8-4c56-9f84-813c2a72653a": {
+      "category": "라이프스타일",
+      "source_name": "Google News KR Hospitality",
+      "source_url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPT1RBcjJmel9QSnItemoyNkZsbXN0Z20yMmY0YlAwa3hSQ0xwR182anF6R2Rfd1V0Q1JKVXNMcFJzSnN0S3ZtWGlqYVcyS1dzYmIzYVhVbXhVb253N3dkcVhOclhjb1JGUWV6Q3pGZ21HNFR3aVVzSUFBd2ZDS3ZLdmJFX256VzhQWHRCSTNWUC1lcHYtMVhDSXEtX3BUTnhmY2ppV2E1bzEwdmV6bXVyXzcxdzdYTlRCczdGQWJwY2E1OFdvWHVNcUpiTEVYdzNtSkRiVW5RajVtcV9rRjFIeVoyWmV4NENBQmhFWG1QdWhuOXlYeFJ5RHNkdG94WkZydFNPYkQtMURXb1hCU0E?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "코람코운용, 제주 메종글래드 호텔 2200억원에 인수 - 데일리안",
+      "languages": [
+        "ko",
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "82668b14-4916-4d97-99a7-cd3c52bf4b75": {
+      "category": "라이프스타일",
+      "source_name": "GN-KO [라이프스타일] 호캉스 OR 호텔",
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oZFZZdHdWUi1OcFZvYXU2T3VzR2VWTS1NQWJaV2lKNmVVbXlGVUdwUkNldkxyNVBQUHJTT3FENm0zMUx1UE1QdlhwSVQ0dUJWTDRsVWFyZ1hJMEY4bWtlVUVIUmNHRVNuZkRB0gFvQVVfeXFMT1ZyYnN5VlFGLVI5Y1UzVWRWbFZHeGk0eUxsWFh0U3NSZm9LLVZybVg5WlM3Z0NMcjRqQjQ5REgyM1VxMVlvRF9CSUFyQ1M4UHZHcUlna1VUd2VtVHJGZkEtdVJWRnRSSVMtSW4zNm93?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "플로리다 시트러스협회, 제주 씨에스호텔앤리조트와 겨울 한정 오렌지 메뉴 4종 출시 - 더퍼블릭",
+      "languages": [
+        "ko",
+        "ko",
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "8b91c817-8015-4d2b-98e0-abdd7d1085b9": {
+      "category": "소비트렌드",
+      "source_name": "GN-ES [소비트렌드] consumo generacion Z",
+      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1OcWh4VE96ZFozTmJBYVVlcDF1SF9iNl9QSWFrWjhyQVY5MXpkUXpZbjFIeThBUGI4RDFYQnk4ajFuaTBSY2hKMy1TQjcxWlgzek9tZnNIQ2tMRGxBQW5DNEJuMkNVeVNyQjhpMmI2RGxQdVlfcVlwdXlfdw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "La generación Z y las tendencias de consumo - - | Página3 Huánuco|",
+      "languages": [
+        "es"
+      ],
+      "sceep_dimensions": []
+    },
+    "dd6f4d95-36b8-4079-b985-ed359376bc04": {
+      "category": "소비트렌드",
+      "source_name": "GN-ZH [소비트렌드] Z世代 消费",
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeTRIdmROYWhKNzRhM205N2RlemtDZ01YczZHV3V3Tzk2NjJtcVByZ0QxWHhocUZ1b0xlY2dDQmxyTE5PUXRLX1VzYk1RNFJzdVQ5bGs5elVlLUQ4c1IwcjM3Mzg2ZEFJTTZHZVBwd2xxMWhUUVh3SFBCUWt4dmtzUkUyTVIycWNTSUt4RQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "“Z世代”消费数据洞察：这届“后浪”会为什么买单? - 21财经",
+      "languages": [
+        "zh"
+      ],
+      "sceep_dimensions": []
+    },
+    "4ef422d2-24dc-463c-8a36-47815b557cb5": {
+      "category": "소비트렌드",
+      "source_name": "GN-ZH [소비트렌드] Z世代 消费",
+      "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5uUXVfbllVWUNZSFdqR3hiZ1paemNrMHd6QVZuUXNCVUhRWllwbHJYQjFOYVBQamJQNmt3bVhxaWQwQWFVZUFON1h5YUxQM25LVWVN?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "敢花钱，价格敏感度“历史最低”——中国Z世代消费浪潮 - 华尔街见闻",
+      "languages": [
+        "zh"
+      ],
+      "sceep_dimensions": []
+    }
+  }
+}
