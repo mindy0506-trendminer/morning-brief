@@ -1,0 +1,223 @@
+{
+  "schema_version": "v2",
+  "exec_summary_ko": [
+    "K-뷰티, 식약처 규제외교로 인도네시아·베트남 장벽 완화 — 수출 30% 성장 가시화",
+    "대체육 열풍 사실상 소멸, 경기침체기 소비자는 가성비 단백질로 귀환",
+    "메리어트, 내년 중화권 10곳 신규 개장 — 고급 숙박 경쟁 무게추 중국으로 이동"
+  ],
+  "sections": {
+    "식음료": [
+      {
+        "cluster_id": "fe50f7f9-d980-4c81-b562-582216ad8599",
+        "title_ko": "대체육 성장 사실상 멈춤",
+        "summary_ko": "불황 국면에서 소비자가 가격 대비 가치를 최우선에 두면서 대체육 시장의 성장세가 꺾였다. 환경·건강 가치 소비는 경기 여건에 취약하며, 프리미엄 포지셔닝으로는 불황 방어가 어렵다는 점이 다시 확인됐다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "a2ba3723-29f0-4af3-b785-249dfcfaa940",
+        "title_ko": "수면 건기식, 처방약 대안으로 급부상",
+        "summary_ko": "부작용 우려로 수면제 처방을 꺼리는 환자들이 멜라토닌·마그네슘 등 건강기능식품을 대안으로 찾고 있다. 약국 채널에서 수면 솔루션 건기식의 상담 수요가 늘어나는 추세다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "cb67e154-a82c-4806-a146-4448ac8b9767",
+        "title_ko": "건기식, 실사용 데이터로 신뢰 쌓기",
+        "summary_ko": "건강기능식품 업계가 임상·소비자 실사용 데이터 연구를 확대하며 효능 신뢰도 제고에 나섰다. 소비자 눈높이가 높아지면서 단순 성분 마케팅보다 근거 중심 커뮤니케이션이 구매 전환에 더 효과적이라는 판단이 작용한 것으로 보인다.",
+        "is_paywalled": false
+      }
+    ],
+    "뷰티": [
+      {
+        "cluster_id": "8f3b9b95-5550-40b3-8f39-ddef06cc7cd8",
+        "title_ko": "K-뷰티, 규제외교로 수출 가속",
+        "summary_ko": "식약처가 인도네시아 할랄 인증 의무화를 2028년으로 2년 연기시키고 베트남 인허가 규제 6건을 개선하는 등 수출 장벽을 연이어 낮췄다. 한국 화장품 수출액은 2025년 세계 2위(114억 달러)에 이어 올해 30% 이상 추가 성장이 전망된다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "e821a52b-f7f3-4728-a8bc-b1aa106de642",
+        "title_ko": "토리든, 탈중국 역행해 티몰 확장",
+        "summary_ko": "K-뷰티 업계 전반이 중국 의존도를 낮추는 흐름 속에서 토리든은 중국 티몰 한국관 주요 스킨케어 품목 전방위에서 상위권을 확보하며 역행 전략을 택했다. 단일 히트 제품이 아닌 카테고리 다각화로 중국 로컬 브랜드와의 경쟁을 정면 돌파하는 모양새다.",
+        "is_paywalled": false
+      }
+    ],
+    "패션": [
+      {
+        "cluster_id": "9ca9527a-d1f0-4dee-873e-5a5d79df2874",
+        "title_ko": "명품 리세일 플랫폼 구구스, 물량 유입 확대",
+        "summary_ko": "중고 명품 플랫폼 구구스가 다량 접수 이벤트를 통해 소비자 보유 명품의 유통 활성화에 나섰다. 고가 명품 신품 소비가 위축된 환경에서 리세일 시장의 공급 확대 움직임이 본격화되는 신호로 읽힌다.",
+        "is_paywalled": false
+      }
+    ],
+    "라이프스타일": [
+      {
+        "cluster_id": "ba1c3f91-d3be-42c6-b66e-c5b7ff8bf6d4",
+        "title_ko": "메리어트, 중화권 10곳 동시 개장",
+        "summary_ko": "메리어트가 2027년 베이징·광저우 등 중화권 주요 거점에 10여 곳을 신규 개장할 계획이다. 글로벌 럭셔리 호텔 체인이 중국 여행 수요 회복에 베팅하면서 프리미엄 숙박 경쟁의 중심이 중화권으로 이동하고 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "a3551e71-7b23-4ee3-af08-03ee0fba7a5b",
+        "title_ko": "지역 호텔의 사회공헌 행보",
+        "summary_ko": "태백호텔이 연말 나눔 캠페인에 1천만 원 성금을 기탁했다. 지역 밀착형 호텔이 사회공헌 활동을 브랜드 호감도 제고 수단으로 활용하는 흐름이 연말 시즌에 집중되는 양상이다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "ccd2ccd0-734d-404b-814c-fa13f6cc61c3",
+        "title_ko": "주거·상업 인테리어 트렌드 공개",
+        "summary_ko": "집닥이 주거 및 상업 공간 인테리어 최신 트렌드 자료를 공개했다. 소비자의 공간 취향 세분화가 가속되면서 플랫폼 기반 데이터가 인테리어 시장 방향성을 가늠하는 참고 지표로 활용되고 있다.",
+        "is_paywalled": false
+      }
+    ],
+    "소비트렌드": [
+      {
+        "cluster_id": "6c5b9add-84a9-43af-b8fc-1d43fd9aee37",
+        "title_ko": "Z세대 소비 데이터 심층 분석",
+        "summary_ko": "중국 Z세대가 실제로 지갑을 여는 카테고리와 동기에 대한 데이터 분석이 주목받고 있다. 경험·자기표현 중심 소비 패턴이 두드러지며, 가격보다 '나다움'에 부합하는 브랜드에 프리미엄을 지불하는 경향이 확인된다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "a9972b6d-6412-467e-b689-f9a51a4be37b",
+        "title_ko": "Z세대 소비 업그레이드 조건",
+        "summary_ko": "중국 Z세대의 소비 고도화는 단순한 품질 향상보다 '진짜 즐거움'이라는 정서적 충족이 선행 조건임이 드러났다. 브랜드가 세대 특유의 감성 코드를 얼마나 정확히 짚느냐가 구매 전환의 핵심 변수로 부상하고 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "55b1d47e-cf44-4ed8-92aa-a38acce77974",
+        "title_ko": "Z세대 지갑을 움직이는 요인",
+        "summary_ko": "중국 Z세대의 소비 선호 트렌드 분석에 따르면 국조 브랜드(궈차오) 선호, 소셜 미디어 발견형 구매, 한정판 희소성 소비가 세 축을 형성한다. 이 세대를 공략하려는 소비재 브랜드에게 콘텐츠·협업·한정 출시 전략의 복합 설계가 필수 조건으로 굳어지고 있다.",
+        "is_paywalled": false
+      }
+    ]
+  },
+  "insight_box_ko": "오늘 브리핑을 관통하는 흐름은 '경계선의 이동'이다. K-뷰티는 규제외교로 국가 간 장벽을 허물면서 수출 기반을 다지고, 토리든은 업계의 탈중국 흐름을 역행하며 독자 노선을 택했다. 대체육 급랭과 수면 건기식 부상은 불황기 소비자가 가치 소비의 우선순위를 환경·이상보다 신체·실용 쪽으로 재설정하고 있음을 보여준다. 메리어트의 중화권 집중 투자와 중국 Z세대 소비 데이터는 같은 맥락에서 읽힌다. 중국 소비 시장이 다시 글로벌 소비재 기업의 최우선 전장으로 떠오르는 신호가 복수의 카테고리에서 동시에 감지된다.",
+  "cards_meta": {
+    "fe50f7f9-d980-4c81-b562-582216ad8599": {
+      "category": "식음료",
+      "source_name": "GN-KO [식음료] 대체육 OR 비건",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5LRHlFYUVDdEpydFI5UXZEWlRUc1UtU2MzcXdORVA2dGtTZzh0Xy1UeFQwdVVvTlk5dHZyVno2WHNjSkVTS2NVOUpkMUxxUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "“먹고 살아야 환경도 생각”…불황에 식은 대체육 열풍 - 전자신문",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "a2ba3723-29f0-4af3-b785-249dfcfaa940": {
+      "category": "식음료",
+      "source_name": "GN-KO [식음료] 건강기능식품 OR 건기식",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CXzE1aVh3aXpQU0lKSTYyS2dCN0g1LUVDQm1NcDk0eGRhc2xtSzg4TWprdFotdVRBbkVTc2NBZ0lKemVCOVdYRTV1alBzcGZmQXpiRG5QX3BNY3hOaHJZTkJUV01vb3RBR2xDZQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "[건강기능식품] 잠 못 드는 밤, 부작용 적은 대안 찾는 환자 - 약사공론",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "cb67e154-a82c-4806-a146-4448ac8b9767": {
+      "category": "식음료",
+      "source_name": "GN-KO [식음료] 건강기능식품 OR 건기식",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkUHZNQmZIT1Nkc2FkdGxNV3VSYjBocDRJWXZFNEEwU3VXcXhMLVI0VjdLbzliLUZmZmpSY0hZcFpqZUk5cU40dnlsQ1UwNndweXZVamtmRXNyNUlOenNCVTA3SS1XMXdjMFc3Tg?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "건기식 시장, 실사용 데이터 연구 확대 - 팜뉴스",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "8f3b9b95-5550-40b3-8f39-ddef06cc7cd8": {
+      "category": "뷰티",
+      "source_name": "뷰티경제",
+      "source_url": "https://www.thebk.co.kr/news/articleView.html?idxno=313431",
+      "original_headline": "인도네시아·베트남·중국, K-뷰티 진입 장벽 완화",
+      "languages": [
+        "ko",
+        "ko",
+        "ko",
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "e821a52b-f7f3-4728-a8bc-b1aa106de642": {
+      "category": "뷰티",
+      "source_name": "뷰티경제",
+      "source_url": "https://www.thebk.co.kr/news/articleView.html?idxno=313376",
+      "original_headline": "K뷰티 탈중국 흐름 속…토리든, 중국 공략 가속",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "9ca9527a-d1f0-4dee-873e-5a5d79df2874": {
+      "category": "패션",
+      "source_name": "GN-KO [패션] 리세일 OR 중고명품",
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16OG5HX0xGMnM4Z25sNThKa2ViMFRQYXM1VWwySnBoX2o2Rm9xSmtyYmlibFdrN3FaNnhTOF9QcnNJeF9VQTJPNE9uYk5ZOEpRZG16UUhR?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "중고 명품 플랫폼 ‘구구스’ 다량접수 이벤트 - 중앙일보",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "ba1c3f91-d3be-42c6-b66e-c5b7ff8bf6d4": {
+      "category": "라이프스타일",
+      "source_name": "Google News KR Hospitality",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFY21IWkdlM0lLOThMQUJ1bmNldDRlV2NuVGZmR1ZOLWxVOEV0MTkzVDFNUHhfLTBGQnVLaV9HS256cUh3bHBvUVo3d3JjSUlDZkc3QzdqZFFOYVBZUVVkdA?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "메리어트, 내년 중화권 호텔 10여곳 개장…베이징·광저우 등 공략 - 메트로신문",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "a3551e71-7b23-4ee3-af08-03ee0fba7a5b": {
+      "category": "라이프스타일",
+      "source_name": "GN-KO [라이프스타일] 호캉스 OR 호텔",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9yX3Uyc250Nm1VUEFBMV90ZDN1d0xKeExnRGFfcUZTaEtGNFNONGk4bDhkV29wREMyMXhVV1VMVTZ2Z29jOF9wX1AwX2dRSUlWOXR2c2tqVFp4T016a0tIb1IyeldjeW1leEhsd3l3?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "태백호텔, ‘희망2027 나눔캠페인’ 성금 1천만 원 기탁 - 영남신문",
+      "languages": [
+        "ko",
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "ccd2ccd0-734d-404b-814c-fa13f6cc61c3": {
+      "category": "라이프스타일",
+      "source_name": "GN-KO [라이프스타일] 인테리어 트렌드",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RYUVONzVrQ3hMSEJPSzduY1V6dXloSFo0TEN0NndGX1hjQzRWdEg3ckU0VTNiNWZnSVVUR2Y5T2xUcl9wYUMzOUdTbWdxM1lienFpXzhSUFFJTnE1SVpyRlBFOXo?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "집닥, 주거·상업 인테리어 트렌드 자료 공개 - 국토일보",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "6c5b9add-84a9-43af-b8fc-1d43fd9aee37": {
+      "category": "소비트렌드",
+      "source_name": "GN-ZH [소비트렌드] Z世代 消费",
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeTRIdmROYWhKNzRhM205N2RlemtDZ01YczZHV3V3Tzk2NjJtcVByZ0QxWHhocUZ1b0xlY2dDQmxyTE5PUXRLX1VzYk1RNFJzdVQ5bGs5elVlLUQ4c1IwcjM3Mzg2ZEFJTTZHZVBwd2xxMWhUUVh3SFBCUWt4dmtzUkUyTVIycWNTSUt4RQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "“Z世代”消费数据洞察：这届“后浪”会为什么买单? - 21财经",
+      "languages": [
+        "zh"
+      ],
+      "sceep_dimensions": []
+    },
+    "a9972b6d-6412-467e-b689-f9a51a4be37b": {
+      "category": "소비트렌드",
+      "source_name": "GN-ZH [소비트렌드] Z世代 消费",
+      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9tVEIwYWNFR1gzam5PZ0VIWFJMdUJuWms0dktRelJWUkZUUV92eWFMbDlaZzdmNlRGM0wtd2YzU2tGTGxRVnczdkhyME9SVTdPQ1pyS0Q2eElfN1AxOFpheC00OTlQdHBXTjFzT3hOb2ZaWWFDTU5NdXRQUS0?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "精准满足Z世代需求 “真快乐”助力消费升级 - 中国日报网",
+      "languages": [
+        "zh"
+      ],
+      "sceep_dimensions": []
+    },
+    "55b1d47e-cf44-4ed8-92aa-a38acce77974": {
+      "category": "소비트렌드",
+      "source_name": "GN-ZH [소비트렌드] Z世代 消费",
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOTRyS0VQMDlMdkcxd0VoaGE0YVQ4Tlk4Q2pqYUxndnNWTzhSTTRMc2M1ckozU0JJc2RNLU5Fa1NiNnN6bldOd1dKQjVQaDlZalRqS3hxeEw3YnFmUXUzVHlqbjlKSExGQ1IzTGRnN29uQnJ0TTByNGQ2aHFoZXk0Q1ZpRzVoN1VKdTdPcQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "谁动了Z世代的钱包？浅析Z世代青年消费偏好趋势 - 21财经",
+      "languages": [
+        "zh"
+      ],
+      "sceep_dimensions": []
+    }
+  }
+}
