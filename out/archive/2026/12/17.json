@@ -1,0 +1,145 @@
+{
+  "schema_version": "v2",
+  "exec_summary_ko": [
+    "뷰티: 리쥬란코스메틱, 올리브영·일본·홍콩 연말 어워즈 동시 석권하며 K더마 위상 확인",
+    "라이프스타일: 파리 시위 여파로 한·미·일 관광객 이탈, 연말 호텔 예약 감소세 뚜렷",
+    "식음료: NS홈쇼핑, 건기식 표시·광고 실무교육 도입으로 홈쇼핑 채널 규제 대응 본격화"
+  ],
+  "sections": {
+    "식음료": [
+      {
+        "cluster_id": "c67b5dc9-48fd-4e15-bd84-7a9468f3254d",
+        "title_ko": "NS홈쇼핑, 건기식 광고 교육 강화",
+        "summary_ko": "NS홈쇼핑이 방송 관계자 50명을 대상으로 건강기능식품 표시·광고 실무교육을 실시했다. 건기식 허위·과장 광고 규제가 강화되는 흐름 속에서, 홈쇼핑 채널이 자체적으로 전문성을 높여 리스크를 선제 관리하려는 움직임으로 읽힌다.",
+        "is_paywalled": false
+      }
+    ],
+    "뷰티": [
+      {
+        "cluster_id": "1ce87e5c-5992-4c14-a7d6-a7eb9f10aebf",
+        "title_ko": "리쥬란코스메틱, 국내외 어워즈 동시 석권",
+        "summary_ko": "파마리서치의 리쥬란코스메틱이 올리브영 어워즈, 일본 큐텐 메가 뷰티 어워즈, 홍콩 왓슨스 HWB 어워즈를 연달아 수상했다. 더마코스메틱 카테고리에서 국내는 물론 아시아 주요 유통 채널에서 동시에 인정받은 것으로, K더마 브랜드의 채널 확장력을 보여주는 사례다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "38a2e132-2fa8-498c-b54d-2c33aa582294",
+        "title_ko": "신라면세점, K뷰티 신흥 브랜드 단독 유치",
+        "summary_ko": "신라면세점이 리페라·코링코 두 K뷰티 브랜드를 단독 입점시키며 면세 채널 내 차별화를 꾀했다. 대형 브랜드 중심이던 면세 K뷰티 진열이 유망 중소 브랜드로 다양화되는 흐름이 뚜렷해지고 있다.",
+        "is_paywalled": false
+      }
+    ],
+    "패션": [
+      {
+        "cluster_id": "57bb8fdb-26ed-4cc6-951f-cdf745269145",
+        "title_ko": "패션 자사몰 연계 리세일, 실효성 논란",
+        "summary_ko": "패션 기업들이 자사몰과 연계한 리세일 플랫폼을 운영하고 있으나 실질 성과에 의문이 제기됐다. 순환 소비 명분과 실제 거래량 간의 괴리가 확인되는 단계로, 운영 모델 재검토가 필요한 시점이다.",
+        "is_paywalled": false
+      }
+    ],
+    "라이프스타일": [
+      {
+        "cluster_id": "ababde80-1c38-4308-9c1c-c115be53d800",
+        "title_ko": "파리 시위, 연말 관광 수요 직격",
+        "summary_ko": "프랑스 시위 여파로 파리 호텔 예약이 급감했으며, 한·미·일 관광객이 행선지를 변경하는 사례가 늘고 있다. 연말 성수기 유럽 여행 수요가 인접 도시 혹은 아시아권으로 분산될 가능성이 높아졌다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "bd043fbc-65ba-478c-9b5b-7948a7f5a295",
+        "title_ko": "레고랜드, 연말 패키지 최대 45% 할인",
+        "summary_ko": "레고랜드가 파크 이용권 45%, 호텔 패키지 최대 30% 할인 프로모션을 내걸었다. 경기 위축 국면에서 테마파크·호텔 복합 상품이 가격 메리트로 소비자를 끌어들이려는 전형적인 연말 수요 방어 전략이다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "008f310e-581c-413a-b19c-cf31344fd913",
+        "title_ko": "산단공 호텔 사업, 74억 손실 논란",
+        "summary_ko": "한국산업단지공단이 추진한 호텔 사업에서 74억 원 규모의 투자 손실이 발생해 방만 운영 논란이 불거졌다. 공공 기관의 비핵심 숙박 사업 진출에 대한 타당성 재검토 요구가 커질 전망이다.",
+        "is_paywalled": false
+      }
+    ]
+  },
+  "insight_box_ko": "오늘 브리핑을 관통하는 흐름은 '채널 신뢰성 경쟁'이다. NS홈쇼핑의 건기식 광고 교육, 신라면세점의 K뷰티 신흥 브랜드 단독 유치, 리쥬란코스메틱의 멀티 어워즈 수상은 각각 홈쇼핑·면세·더마코스메틱 채널에서 소비자와 유통사 양쪽의 신뢰를 선점하려는 움직임이다. 한편 파리 관광 수요 이탈과 레고랜드 대폭 할인은 소비자가 불확실한 환경에서 가성비와 안전한 선택지를 우선시한다는 신호로 함께 읽힌다. 브랜드와 유통 채널 모두 신뢰 기반 구축이 가장 빠른 차별화 수단이 되고 있다.",
+  "cards_meta": {
+    "c67b5dc9-48fd-4e15-bd84-7a9468f3254d": {
+      "category": "식음료",
+      "source_name": "GN-KO [식음료] 건강기능식품 OR 건기식",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SVG54SjJZaVd4UnN6b3lSSjVaWGxUWlNySDlNcnpLSndmNVV3cWxxWTdvY3JNM2Z4Zi0wZktqSGpUTDk2Yzk5M3drcEp4dy0welZMYjdVQ3VLS0ozV3ByRmQtTnRQa2dO?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "NS홈쇼핑, 건강기능식품 표시·광고 실무교육…방송 관계자 50명 참여 - 공감신문",
+      "languages": [
+        "ko",
+        "ko",
+        "ko",
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "1ce87e5c-5992-4c14-a7d6-a7eb9f10aebf": {
+      "category": "뷰티",
+      "source_name": "장업신문",
+      "source_url": "https://www.jangup.com/news/articleView.html?idxno=100824",
+      "original_headline": "파마리서치 리쥬란코스메틱, 국내외 연말 뷰티 어워즈서 잇단 수상",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "38a2e132-2fa8-498c-b54d-2c33aa582294": {
+      "category": "뷰티",
+      "source_name": "GN-KO [뷰티] K뷰티 OR K-beauty",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0wZWxLbGw4YWhfY01ZenJZUm1QUWc1Zl9Vazk3ZThvNC1QTzhjUVNmemtfZnZKWkhfNURQaXRDeU9PYlpIeGxpeE9yaVhHdDJjeHhQdjdxRWJFNGxLc3I3ZEpGOGxhSENFc3R2SVYtMEU?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "신라면세점, K-뷰티 브랜드 상품 확대… 리페라·코링코 단독 선보여 - 비즈트리뷴",
+      "languages": [
+        "ko",
+        "ko",
+        "ko",
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "57bb8fdb-26ed-4cc6-951f-cdf745269145": {
+      "category": "패션",
+      "source_name": "GN-KO [패션] 리세일 OR 중고명품",
+      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RbDBxbUdXN3M0VGptZ1N6ZWd6WHdmMjVXZlFnRC1pNFh4cmpTLWR2dDVlTzlZU1RHYmVUZnYtWHNtTTZMbWZ1YnhxcEZYREh6?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "패션기업 자사몰 연계 '리세일 플랫폼' 얼마나 효과 있나? - 패션비즈",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "ababde80-1c38-4308-9c1c-c115be53d800": {
+      "category": "라이프스타일",
+      "source_name": "Google News KR Hospitality",
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5QdUczZnpUYkg4YlFISk1oT3dJeWl4Ny1VUHlaUFBLOGlhbmsyc2ZZR3dzajU4TzMtT25UMTRnY05GbEtQQ0trc2lSQ2RGRUluRDRHUTRPUFphNFJiYm5BLURZTGFCWjg?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "시위 여파에 파리 호텔 예약 뚝…\"한미일 관광객 발길 돌려\" - 연합뉴스TV",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "bd043fbc-65ba-478c-9b5b-7948a7f5a295": {
+      "category": "라이프스타일",
+      "source_name": "Google News KR Hospitality",
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBKeVk3aGplcmtGU0xhYnVBV0IzRzd6bXRDMWV6Vk1Mc1dLWlVyLTNHRld5ci1BMUpXS1hSWUVQVzNTMEoxYVhFNmVMQ2JTZmhST2hGdFJEYmItQ19QU2s5VXU1QV9rUGVVVzJyZmN5OA?oc=5",
+      "original_headline": "레고랜드, 파크 이용권 45%·호텔 패키지 최대 30% 할인 - 레저신문",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "008f310e-581c-413a-b19c-cf31344fd913": {
+      "category": "라이프스타일",
+      "source_name": "Google News KR Hospitality",
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUS0VYU3pIQXBUZ280SFRialdJWXpXbHhPRmZyNmQxNmV0LVNXMFEwM2R0TnNFMnFVdFB1MVFCY3pMb25ia3JzZ0hZSmk4eWpKNzZkUkJYSHdJQjhNeExGRzhCQ1BRZ1U?oc=5",
+      "original_headline": "한국산업단지공단 호텔사업 투자 손실 74억원… 방만 운영 논란 - 영남경제",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    }
+  }
+}
