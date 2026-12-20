@@ -1,0 +1,210 @@
+{
+  "schema_version": "v2",
+  "exec_summary_ko": [
+    "올리브영 글로벌몰 MAU 900만 돌파·미국 리테일 혁신 수상으로 K뷰티 플랫폼 위상 재확인",
+    "크림, '크림유즈드' 출시로 명품 중고 C2C 시장 본격 진입",
+    "파르나스호텔 양양 개관으로 동해안 프리미엄 휴양 경쟁 가속"
+  ],
+  "sections": {
+    "식음료": [
+      {
+        "cluster_id": "2aa4f03c-6881-4508-81a5-dac4a07ea2fb",
+        "title_ko": "건기식 복용 주의사항 공식 안내",
+        "summary_ko": "정부가 건강기능식품 섭취 시 유의할 점을 카드 형식으로 공개했다. 소비자 접근성을 높인 공식 안내로, 건기식 시장 성장과 함께 올바른 복용 정보 수요가 늘고 있음을 반영한다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "64bb93a4-e39f-4271-bdf8-3c7942684609",
+        "title_ko": "건기식, 실사용 데이터 연구 본격화",
+        "summary_ko": "건기식 업계가 임상 중심 근거에서 벗어나 실제 소비자 복용 데이터 기반 연구로 무게를 옮기고 있다. 근거 중심 마케팅이 강화될수록 제품 차별화 경쟁도 심화될 전망이다.",
+        "is_paywalled": false
+      }
+    ],
+    "뷰티": [
+      {
+        "cluster_id": "a52adf27-f107-4aa6-b656-5419a85abd09",
+        "title_ko": "올리브영 글로벌몰, MAU 900만 돌파",
+        "summary_ko": "올리브영 글로벌몰의 월간 활성 이용자가 900만 명을 넘어섰고, 회원 수도 600만 명에 달한다. 올해 1~11월 주문액이 전년 동기 대비 증가세를 이어가며, K뷰티 역직구 플랫폼의 핵심 창구로 자리를 굳히고 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "3421f7ca-2997-4b42-aa6f-238fb624a65a",
+        "title_ko": "올리브영, 미국 '글로시 50' 혁신상",
+        "summary_ko": "미국 뷰티·패션 전문 매체 Glossy가 선정한 '글로시 50 2026' 리테일 혁신 부문에 올리브영 미국법인장이 이름을 올렸다. 미국 진출 첫해에 받은 외부 평가로, 올리브영 고유의 매장 전략과 고객 경험이 현지에서 경쟁력을 인정받은 것으로 풀이된다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "dbe7f6c9-e15d-415d-840b-b9af917fd720",
+        "title_ko": "K뷰티, 중남미 거점 확대",
+        "summary_ko": "중소벤처기업부가 페루 리마에서 'K-뷰티 글로우 위크 인 페루'를 개최하며 중남미 시장 공략을 가속했다. 중국·베트남·유럽·브라질에 이어 페루까지 확대한 이번 프로젝트는 K뷰티 글로벌 거점이 신흥 시장으로 다각화되고 있음을 보여준다.",
+        "is_paywalled": false
+      }
+    ],
+    "패션": [
+      {
+        "cluster_id": "3bd08498-9c1c-4e54-a9cb-760f312e373a",
+        "title_ko": "중국 로컬 브랜드, 명품 대체재로 부상",
+        "summary_ko": "중국 현지 소비재 브랜드들이 빠르게 성장하면서 서방 명품 브랜드가 압박을 받고 있다는 분석이 중화권 매체에서 잇따르고 있다. 애국 소비 심리와 가성비 선호가 맞물리며 럭셔리 시장 구도가 재편되는 흐름이다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "0b39c7cb-49ad-45d5-b85d-d5c147c52e1b",
+        "title_ko": "크림, 명품 중고 C2C 시장 진입",
+        "summary_ko": "'크림유즈드' 출시로 크림이 스니커즈·한정판 리세일을 넘어 중고 명품 거래 영역으로 확장했다. 개인 간 직거래(C2C) 방식을 채택해 기존 중개 플랫폼과 차별화를 꾀하며, 국내 명품 리세일 시장 경쟁이 한층 치열해질 전망이다.",
+        "is_paywalled": false
+      }
+    ],
+    "라이프스타일": [
+      {
+        "cluster_id": "4b630de9-cdb8-4bc0-87c8-d6cff41ade75",
+        "title_ko": "파리 시위 여파, 한·미·일 관광 급감",
+        "summary_ko": "파리 시위 영향으로 현지 호텔 예약이 급감하고 한국·미국·일본 관광객도 발길을 돌리고 있다. 단기 여행 수요가 대체 목적지로 분산될 가능성이 있어 국내 프리미엄 호텔 및 여행 업계에 반사 효과가 기대된다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "13a0ffbf-4ada-4507-b009-869dd18888a7",
+        "title_ko": "파르나스, 동해안 프리미엄 호텔 개관",
+        "summary_ko": "파르나스호텔이 양양 낙산해변에 39층 규모 럭셔리 호텔을 열며 동해안 휴양 시장에 본격 진출했다. 수도권 접근성과 자연 환경을 결합한 프리미엄 호캉스 수요를 겨냥한 이번 개관은 동해안 고급 숙박 경쟁을 한 단계 끌어올릴 것으로 보인다.",
+        "is_paywalled": false
+      }
+    ],
+    "소비트렌드": [
+      {
+        "cluster_id": "43a3c53c-5385-48f2-9987-f87d7856e8b5",
+        "title_ko": "Z세대 소비 패턴, 글로벌 주목",
+        "summary_ko": "Z세대의 소비 트렌드가 중남미권 매체에서 집중 조명받고 있다. 경험 중심 소비와 가치 기반 구매 성향이 전 세계적으로 유사한 흐름을 형성하며, 글로벌 소비재 브랜드들의 Z세대 전략 재정립이 가속되고 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "dc8455ba-1ee3-43b8-b626-d751843593ed",
+        "title_ko": "Z세대, 주류 소비 통념을 깨다",
+        "summary_ko": "Z세대의 실제 주류 소비 습관이 기성 세대의 통념과 다르다는 분석이 나왔다. 절주·비음주 비율이 높고 대신 프리미엄 무알코올 음료 수요가 늘어나는 추세로, 주류·음료 업계의 제품 포트폴리오 조정 압력이 커지고 있다.",
+        "is_paywalled": false
+      }
+    ]
+  },
+  "insight_box_ko": "이번 주 소비재 지형을 관통하는 흐름은 '국내 플랫폼·브랜드의 외연 확장'이다. 올리브영은 글로벌 MAU와 미국 현지 수상으로 플랫폼 신뢰도를 확인했고, 중소벤처기업부는 K뷰티 거점을 중남미까지 넓혔다. 크림은 명품 리세일로 카테고리를 확장하며 국내 패션 플랫폼의 성장 한계를 돌파하려는 시도를 보였다. 동시에 Z세대가 주류 소비를 줄이고 경험·가치 중심 지출로 이동하는 흐름은 식음료·뷰티·라이프스타일 전 카테고리에서 제품 기획과 마케팅 전략을 재정립하게 만드는 구조적 변수로 작용하고 있다.",
+  "cards_meta": {
+    "2aa4f03c-6881-4508-81a5-dac4a07ea2fb": {
+      "category": "식음료",
+      "source_name": "GN-KO [식음료] 건강기능식품 OR 건기식",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1JU3JyY2lhOUhPdjFXMTc1dVg4TVlrZk4tbWREb1p0Vk1LYU50OWRnZkRad1JVXzVEMGZZelc4MmItNWhINDFxblhiMi1SVGQ5M0EwTGlsZWRUZ0hMMGprTURFM3VyZ0VfWUlJYWt3?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "건강기능식품 섭취 시, 주의할 점! - 카드/한컷 | 멀티미디어 - 정책브리핑",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "64bb93a4-e39f-4271-bdf8-3c7942684609": {
+      "category": "식음료",
+      "source_name": "GN-KO [식음료] 건강기능식품 OR 건기식",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkUHZNQmZIT1Nkc2FkdGxNV3VSYjBocDRJWXZFNEEwU3VXcXhMLVI0VjdLbzliLUZmZmpSY0hZcFpqZUk5cU40dnlsQ1UwNndweXZVamtmRXNyNUlOenNCVTA3SS1XMXdjMFc3Tg?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "건기식 시장, 실사용 데이터 연구 확대 - 팜뉴스",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "a52adf27-f107-4aa6-b656-5419a85abd09": {
+      "category": "뷰티",
+      "source_name": "장업신문",
+      "source_url": "https://www.jangup.com/news/articleView.html?idxno=100810",
+      "original_headline": "CJ올리브영 글로벌몰, 월간 이용자 900만명 돌파",
+      "languages": [
+        "ko",
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "3421f7ca-2997-4b42-aa6f-238fb624a65a": {
+      "category": "뷰티",
+      "source_name": "GN-KO [뷰티] 올리브영",
+      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbHo5Rlo0OHhjQXJ4cVduWE9uRU1iZkJyNGZHZjlQR04xbmUyMldPaXNzZkN0SVVzRUpXVUR6eDFFNENSbjNWZ2F2ekFscVJNTGx3M0hxbU1kdkxPWVMtalhPN3lrQjdRX2R1MWtXNHZNTndTc3JUUUZGV3JodG9Wc21XbGFEVWQ3WnNhcHh1Zw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "[오늘의 유통가] CJ올리브영, 미국 진출 첫해 ‘글로시 50’ 선정 外 : 네이버 블로그 - Naver Blog",
+      "languages": [
+        "ko",
+        "ko",
+        "ko",
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "dbe7f6c9-e15d-415d-840b-b9af917fd720": {
+      "category": "뷰티",
+      "source_name": "장업신문",
+      "source_url": "https://www.jangup.com/news/articleView.html?idxno=100844",
+      "original_headline": "K-뷰티 중남미 진출 지원, 「글로우 위크 인 페루」 개최",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "3bd08498-9c1c-4e54-a9cb-760f312e373a": {
+      "category": "패션",
+      "source_name": "GN-ZH [패션] 时尚 品牌",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BTTVmMzJVajgxT0NMZTJOWmVYRTVSRGpZZnRBVVB5RmtZV0d6NG1sTVlWQl9wNzBCc2dCMlR0cmIwQ0tYYUF3NHdwQ0dHWUlWNlQxUG90Q1gxNWFhQ0ZMSW9vZHZJNnBy?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "中国本土消费品牌崛起 西方奢侈品大牌备感压力 - 早晨报",
+      "languages": [
+        "zh",
+        "zh"
+      ],
+      "sceep_dimensions": []
+    },
+    "0b39c7cb-49ad-45d5-b85d-d5c147c52e1b": {
+      "category": "패션",
+      "source_name": "GN-KO [패션] 럭셔리 OR 명품",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iX1BPd2s3eFk3RlduWEQxLVpEM0ZZN0RNekFsRDlxNnkxeF91Y2xLNjd3aFl1ZUNmVDNlbTZtMHZkcWVSRXU0TWxiTHlyVm5rQ0pSVEhONGo2X2Vpbm1pdDV2Zm44Znpta1JYUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "크림, 중고 명품 거래 시장 진출…‘크림유즈드’ 출시로 명품 C2C 확대 - 나눔경제뉴스",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "4b630de9-cdb8-4bc0-87c8-d6cff41ade75": {
+      "category": "라이프스타일",
+      "source_name": "Google News KR Hospitality",
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5QdUczZnpUYkg4YlFISk1oT3dJeWl4Ny1VUHlaUFBLOGlhbmsyc2ZZR3dzajU4TzMtT25UMTRnY05GbEtQQ0trc2lSQ2RGRUluRDRHUTRPUFphNFJiYm5BLURZTGFCWjg?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "시위 여파에 파리 호텔 예약 뚝…\"한미일 관광객 발길 돌려\" - 연합뉴스TV",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "13a0ffbf-4ada-4507-b009-869dd18888a7": {
+      "category": "라이프스타일",
+      "source_name": "GN-KO [라이프스타일] 호캉스 OR 호텔",
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUWI5WWI2MWhtd1pZdFI3bm5MdlZkR0ZUSk9Qbld0c0xTS3dCejJWODFRUkNueTV1dGFjdlBRY05LQTJVVkpKTDBHX2YzVUl4X2RVNWFzcmJuck5WZkFKc1lKeHUwMzFhU0Q2Um1KSURjWjZoaVMzTFQyY2llNTgzeS1n?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "파르나스호텔, 양양 낙산해변에 39층 호텔 개관…동해안 휴양시장 공략 - 아시아경제",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "43a3c53c-5385-48f2-9987-f87d7856e8b5": {
+      "category": "소비트렌드",
+      "source_name": "GN-ES [소비트렌드] consumo generacion Z",
+      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1OcWh4VE96ZFozTmJBYVVlcDF1SF9iNl9QSWFrWjhyQVY5MXpkUXpZbjFIeThBUGI4RDFYQnk4ajFuaTBSY2hKMy1TQjcxWlgzek9tZnNIQ2tMRGxBQW5DNEJuMkNVeVNyQjhpMmI2RGxQdVlfcVlwdXlfdw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "La generación Z y las tendencias de consumo - - | Página3 Huánuco|",
+      "languages": [
+        "es"
+      ],
+      "sceep_dimensions": []
+    },
+    "dc8455ba-1ee3-43b8-b626-d751843593ed": {
+      "category": "소비트렌드",
+      "source_name": "GN-ES [소비트렌드] consumo generacion Z",
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNnp2b0NPU3ZwcE1pUnJfQ1phTm5kaF95bVdiakNyRWhMTUM4cGtVaVhWTnpKcVBacFRKY0tCeGFGcVlOT2NaWHZucV9qdkwzWVRYRVA1OERCZjdVYmk3WlhpRG96V1dYLU0xYnA4Rmd2ZGwyTkNqczJyd0dZTTloeUVDM2FKaG5XVllMRG45M0VraGtrQ2R3VFhoT0ZBVEtfcWdhRXY3X2HSAbwBQVVfeXFMTzVJeU51bE9ZVUJmVDktY2VOZXZmT3ZYWm5Mekd5eHk0X2laRUFNWUdZOWY4UTRxczZYVWZ2RXNGWFpiMklQNFhsQ3hnTWllS1luZ2RsdDZEU1E5LW1USENVV3E1Ykh2YUtiUlNuVU1TcW8tWS0xbWRJXzdlT3NMWFNyUFNYRXRLWWdIMFpsRnFSMDVGdDN0ZkJPMVdoSlBZZC1xY3o3QVpFRVlGY3hjaEtPcXpYZkg5SjJnNEo?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "La verdad sobre los hábitos de consumo de alcohol de la generación Z - TN",
+      "languages": [
+        "es"
+      ],
+      "sceep_dimensions": []
+    }
+  }
+}
