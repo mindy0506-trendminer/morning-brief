@@ -1,0 +1,192 @@
+{
+  "schema_version": "v2",
+  "exec_summary_ko": [
+    "올리브영, 미국 진출 첫해 글로벌 리테일 혁신 브랜드로 공인되며 K뷰티 플랫폼 수출 모델 확립",
+    "크림, 중고 명품 C2C 플랫폼 출시로 국내 리세일 시장 판도 재편 예고",
+    "불황 속 대체육 소비 위축, 가치 소비보다 가격 합리성이 구매 기준 우선"
+  ],
+  "sections": {
+    "식음료": [
+      {
+        "cluster_id": "a086f1c0-a17b-4ce6-acfa-8973e9e0ab00",
+        "title_ko": "불황에 꺾인 대체육 열풍",
+        "summary_ko": "경기 침체가 길어지면서 대체육·비건 식품 소비가 눈에 띄게 줄고 있다. 환경·윤리 소비 의식이 있어도 가격 부담 앞에 실제 구매로 이어지지 않는 흐름이 뚜렷해졌다. 가치 소비 시장의 외형 성장이 경기 변수에 얼마나 취약한지를 보여주는 사례다.",
+        "is_paywalled": false
+      }
+    ],
+    "뷰티": [
+      {
+        "cluster_id": "dea52b74-c1a6-4317-b7b1-fcd00b1a303a",
+        "title_ko": "올리브영, 미국서 리테일 혁신상",
+        "summary_ko": "CJ올리브영이 미국 진출 첫해에 글로벌 뷰티·패션 전문 매체 Glossy의 '글로시 50' 리테일 혁신 부문에 선정됐다. 현지 맞춤형 매장 전략과 고객 경험 설계가 주요 평가 요인으로, K뷰티 플랫폼이 단순 역직구를 넘어 오프라인 리테일 모델로서도 인정받은 것이다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "f287c49a-cfb2-4232-8c53-cdf364d36323",
+        "title_ko": "글로벌몰 MAU 900만 돌파",
+        "summary_ko": "올리브영 글로벌몰의 월간 활성 이용자가 900만 명을 넘어섰고, 회원 수도 600만 명에 달한다. 올해 1~11월 주문액은 전년 동기 대비 뚜렷한 성장세를 보여, K뷰티 역직구 플랫폼이 안정적인 글로벌 수요 기반을 확보했다는 평가다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "d2ddfe14-c7e2-4730-a9d5-a920e4acd513",
+        "title_ko": "K뷰티, 특허가 브랜드 자산",
+        "summary_ko": "아모레퍼시픽 쿠션 파운데이션, 에스트라 세라마이드 캡슐 등 K뷰티 대표 제품의 성장 뒤에는 독자 기술 특허 전략이 있다. 단순 성분 경쟁을 넘어 원천 기술 선점이 브랜드 해자를 형성하는 구조로, 후발 경쟁자 진입 장벽이 갈수록 높아지고 있다.",
+        "is_paywalled": false
+      }
+    ],
+    "패션": [
+      {
+        "cluster_id": "69c16563-a62e-418a-8527-4590884149ba",
+        "title_ko": "중국 로컬 브랜드, 명품 시장 압박",
+        "summary_ko": "중국 자국 소비재 브랜드의 약진이 서구 명품 대형사들에 실질적인 경쟁 압력으로 작용하고 있다. 가격 대비 품질 경쟁력과 로컬 정체성을 앞세운 중국 브랜드의 부상은 명품 시장의 중국 의존 수익 구조를 근본부터 흔드는 신호다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "2966a327-a5fd-4d9e-9cf5-96510f04247b",
+        "title_ko": "크림, 중고 명품 C2C 본격화",
+        "summary_ko": "'크림유즈드' 출시로 크림이 한정판 스니커즈 중심 플랫폼에서 중고 명품 거래 시장으로 영역을 확장했다. 국내 명품 리세일 수요가 플랫폼 경쟁으로 이어지면서 머스트잇·구구스 등 기존 사업자와의 구도 재편이 불가피해졌다.",
+        "is_paywalled": false
+      }
+    ],
+    "라이프스타일": [
+      {
+        "cluster_id": "8d8b0a7e-5949-4b75-9629-cadbdac5abf3",
+        "title_ko": "지역 마을호텔, 정부 성과 인정",
+        "summary_ko": "경주 행복황촌 마을호텔이 특별교부세 1억 5천만 원을 추가 확보하며 지역 주도형 소규모 숙박 모델로서 가능성을 입증했다. 대형 호텔 체인이 아닌 지역 공동체 기반 호텔의 정책적 육성이 지방 관광 소비 생태계에 새 접점을 만들고 있다.",
+        "is_paywalled": false
+      }
+    ],
+    "소비트렌드": [
+      {
+        "cluster_id": "f085e568-6cf5-4eeb-b48e-0044a3eb3712",
+        "title_ko": "Z세대 소비 패턴의 글로벌 주목",
+        "summary_ko": "Z세대의 소비 행동 방식이 스페인어권 매체에서도 주요 트렌드 의제로 다뤄지고 있다. 경험 중심·가치 기반 소비 성향이 지역을 넘어 공통 화두로 부상하며, 글로벌 소비재 기업들의 세대별 전략 재설계 압력이 커지고 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "fc3d9f61-027d-4ba5-b35d-afe79540208a",
+        "title_ko": "Z세대, 주류 소비 통념 뒤집어",
+        "summary_ko": "Z세대의 실제 음주 습관이 기성세대의 예상과 다르다는 분석이 나오고 있다. 절주·비알코올 음료 선호가 뚜렷해지면서 주류 소비재 기업의 제품 포트폴리오 조정이 불가피한 흐름이다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "58957622-cb42-4a0c-a74a-97a87918a748",
+        "title_ko": "중국 Z세대 소비 물결의 재조명",
+        "summary_ko": "중국 Z세대의 소비 급성장을 분석한 보고서가 여전히 업계 참고 자료로 회자되고 있다. 개성 표현·브랜드 충성도 양극화·온라인 구매 선호 등의 특성은 현재 글로벌 Z세대 소비 논의의 원형으로 작동하고 있다.",
+        "is_paywalled": false
+      }
+    ]
+  },
+  "insight_box_ko": "이번 브리핑을 관통하는 흐름은 '플랫폼과 기술이 소비재 경쟁 구도를 재획정하고 있다'는 점이다. 올리브영은 역직구 플랫폼과 오프라인 리테일 모델을 동시에 글로벌 무대에서 검증받았고, 크림은 한정판 거래에서 중고 명품으로 카테고리를 넓히며 국내 리세일 시장의 판을 흔들고 있다. K뷰티의 특허 경쟁력, 중국 로컬 브랜드의 명품 시장 도전, Z세대의 주류 소비 이탈까지 더하면 공통된 메시지가 보인다. 기존 강자들이 쌓아온 브랜드 자산과 유통 주도권이 기술·플랫폼·세대 변화라는 세 축에 동시에 도전받고 있다는 것이다.",
+  "cards_meta": {
+    "a086f1c0-a17b-4ce6-acfa-8973e9e0ab00": {
+      "category": "식음료",
+      "source_name": "GN-KO [식음료] 대체육 OR 비건",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5LRHlFYUVDdEpydFI5UXZEWlRUc1UtU2MzcXdORVA2dGtTZzh0Xy1UeFQwdVVvTlk5dHZyVno2WHNjSkVTS2NVOUpkMUxxUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "“먹고 살아야 환경도 생각”…불황에 식은 대체육 열풍 - 전자신문",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "dea52b74-c1a6-4317-b7b1-fcd00b1a303a": {
+      "category": "뷰티",
+      "source_name": "장업신문",
+      "source_url": "https://www.jangup.com/news/articleView.html?idxno=100850",
+      "original_headline": "CJ올리브영, 美 진출 첫해 ‘글로시 50’ 리테일 혁신 부문 선정",
+      "languages": [
+        "ko",
+        "ko",
+        "ko",
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "f287c49a-cfb2-4232-8c53-cdf364d36323": {
+      "category": "뷰티",
+      "source_name": "장업신문",
+      "source_url": "https://www.jangup.com/news/articleView.html?idxno=100810",
+      "original_headline": "CJ올리브영 글로벌몰, 월간 이용자 900만명 돌파",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "d2ddfe14-c7e2-4730-a9d5-a920e4acd513": {
+      "category": "뷰티",
+      "source_name": "뷰티경제",
+      "source_url": "https://www.thebk.co.kr/news/articleView.html?idxno=313346",
+      "original_headline": "[특허로 읽는 K-뷰티④] 쿠션부터 세라마이드까지…특허가 브랜드를 만든다",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "69c16563-a62e-418a-8527-4590884149ba": {
+      "category": "패션",
+      "source_name": "GN-ZH [패션] 时尚 品牌",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BTTVmMzJVajgxT0NMZTJOWmVYRTVSRGpZZnRBVVB5RmtZV0d6NG1sTVlWQl9wNzBCc2dCMlR0cmIwQ0tYYUF3NHdwQ0dHWUlWNlQxUG90Q1gxNWFhQ0ZMSW9vZHZJNnBy?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "中国本土消费品牌崛起 西方奢侈品大牌备感压力 - 早晨报",
+      "languages": [
+        "zh",
+        "zh"
+      ],
+      "sceep_dimensions": []
+    },
+    "2966a327-a5fd-4d9e-9cf5-96510f04247b": {
+      "category": "패션",
+      "source_name": "GN-KO [패션] 럭셔리 OR 명품",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iX1BPd2s3eFk3RlduWEQxLVpEM0ZZN0RNekFsRDlxNnkxeF91Y2xLNjd3aFl1ZUNmVDNlbTZtMHZkcWVSRXU0TWxiTHlyVm5rQ0pSVEhONGo2X2Vpbm1pdDV2Zm44Znpta1JYUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "크림, 중고 명품 거래 시장 진출…‘크림유즈드’ 출시로 명품 C2C 확대 - 나눔경제뉴스",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "8d8b0a7e-5949-4b75-9629-cadbdac5abf3": {
+      "category": "라이프스타일",
+      "source_name": "GN-KO [라이프스타일] 호캉스 OR 호텔",
+      "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE82V0RadWkwSEhkOWFMWUFGbFRZVkFqN1pETENQd0tQT1Nta3I5MW1oMkM3R1pzV2VuRUg1ejZBa0R0M0dBN2pMQjY1SkJfaTEzRWRGdjhWVWM?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "경주시, 행복황촌 마을호텔 성과 인정…특별교부세 1억 5,000만 원 확보 - 신경북뉴스",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "f085e568-6cf5-4eeb-b48e-0044a3eb3712": {
+      "category": "소비트렌드",
+      "source_name": "GN-ES [소비트렌드] consumo generacion Z",
+      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1OcWh4VE96ZFozTmJBYVVlcDF1SF9iNl9QSWFrWjhyQVY5MXpkUXpZbjFIeThBUGI4RDFYQnk4ajFuaTBSY2hKMy1TQjcxWlgzek9tZnNIQ2tMRGxBQW5DNEJuMkNVeVNyQjhpMmI2RGxQdVlfcVlwdXlfdw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "La generación Z y las tendencias de consumo - - | Página3 Huánuco|",
+      "languages": [
+        "es"
+      ],
+      "sceep_dimensions": []
+    },
+    "fc3d9f61-027d-4ba5-b35d-afe79540208a": {
+      "category": "소비트렌드",
+      "source_name": "GN-ES [소비트렌드] consumo generacion Z",
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNnp2b0NPU3ZwcE1pUnJfQ1phTm5kaF95bVdiakNyRWhMTUM4cGtVaVhWTnpKcVBacFRKY0tCeGFGcVlOT2NaWHZucV9qdkwzWVRYRVA1OERCZjdVYmk3WlhpRG96V1dYLU0xYnA4Rmd2ZGwyTkNqczJyd0dZTTloeUVDM2FKaG5XVllMRG45M0VraGtrQ2R3VFhoT0ZBVEtfcWdhRXY3X2HSAbwBQVVfeXFMTzVJeU51bE9ZVUJmVDktY2VOZXZmT3ZYWm5Mekd5eHk0X2laRUFNWUdZOWY4UTRxczZYVWZ2RXNGWFpiMklQNFhsQ3hnTWllS1luZ2RsdDZEU1E5LW1USENVV3E1Ykh2YUtiUlNuVU1TcW8tWS0xbWRJXzdlT3NMWFNyUFNYRXRLWWdIMFpsRnFSMDVGdDN0ZkJPMVdoSlBZZC1xY3o3QVpFRVlGY3hjaEtPcXpYZkg5SjJnNEo?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "La verdad sobre los hábitos de consumo de alcohol de la generación Z - TN",
+      "languages": [
+        "es"
+      ],
+      "sceep_dimensions": []
+    },
+    "58957622-cb42-4a0c-a74a-97a87918a748": {
+      "category": "소비트렌드",
+      "source_name": "GN-ZH [소비트렌드] Z世代 消费",
+      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQmdpZVVOQ2I5bzBFSl9IM2FlTVVoR0k4UU9zQ3MzQ2R6QVRZaDdnNDR5ZHN4TFZNNGNqZXhkT081OUxfQ0NuRkZvMzdqX3VTYTNDb1Eyb0Nid1puYVpENExhRGlLcGtTOG9QSi1EbnQ3OXBVam5Zd3V2aU1nbEtOMVA1b05lZw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "国君消费 | Z世代消费专题：奔涌的后浪，势不可挡的Z世代消费浪潮 - 新浪财经",
+      "languages": [
+        "zh"
+      ],
+      "sceep_dimensions": []
+    }
+  }
+}
