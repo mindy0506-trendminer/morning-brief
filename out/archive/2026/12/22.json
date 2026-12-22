@@ -1,0 +1,241 @@
+{
+  "schema_version": "v2",
+  "exec_summary_ko": [
+    "K뷰티 수출 13개월 연속 증가, 2027년은 국가별 현지화 전략이 분수령",
+    "크림, 중고 명품 C2C 플랫폼 출시로 국내 리세일 시장 경쟁 본격화",
+    "불황 속 대체육 열풍 급랭, 가치소비보다 가격이 우선하는 소비 심리 확산"
+  ],
+  "sections": {
+    "MacroTrends": [
+      {
+        "cluster_id": "5841658f-234b-4961-aaee-11b5f8eb2dd0",
+        "title_ko": "지정학 변수, 소비재 시장에 그림자",
+        "summary_ko": "트럼프 행정부의 대북 외교 움직임이 다시 거론되는 가운데, 한반도 정세 변화가 국내 소비심리와 대외 수출 환경에 미칠 불확실성이 커지고 있다. 소비재 기업들은 지정학 리스크를 단기 변수가 아닌 중기 경영 계획 안에서 다뤄야 할 시점이다.",
+        "is_paywalled": false
+      }
+    ],
+    "식음료": [
+      {
+        "cluster_id": "b32cc926-7445-4790-97d1-fafbfb749eaa",
+        "title_ko": "대체육 열풍, 불황에 꺾이다",
+        "summary_ko": "경기 침체가 길어지면서 비건·대체육 소비가 빠르게 위축되고 있다. '가치소비'보다 '실질 가격'이 구매 결정을 좌우하는 국면으로 전환되면서, 프리미엄 포지셔닝을 고수하던 대체육 브랜드들의 전략 수정이 불가피해졌다.",
+        "is_paywalled": false
+      }
+    ],
+    "뷰티": [
+      {
+        "cluster_id": "e254fbd2-2ceb-4ed5-bea1-e0d80d427038",
+        "title_ko": "K뷰티 수출, 국가별 전략 분화 시급",
+        "summary_ko": "올해 11월 화장품 수출액이 전년 대비 52.8% 증가하며 13개월 연속 성장세를 이어갔다. 대한무역투자진흥공사는 2027년에는 단순 한류 수혜에 기대기보다 국가별 유통 구조와 소비 특성에 맞춘 차별화 전략이 필요하다고 진단했다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "91ea6cf9-b738-43f0-8cbe-e2731fa94700",
+        "title_ko": "미국 시장, 현지 인재가 다음 과제",
+        "summary_ko": "미국 내 K뷰티 인플루언서 마케팅의 기준이 조회수에서 실제 구매 전환율로 이동하고 있다. 현지 전문가들은 지속 성장을 위해 브랜드에 맞는 크리에이터 선별 역량과 현지 조직 내 의사결정 구조 개편이 뒤따라야 한다고 지적한다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "9f9b5a6e-4cfc-4852-952b-3243d50ccd73",
+        "title_ko": "주한미군 기지서 K뷰티 교육",
+        "summary_ko": "랜딩인터내셔널이 경기 평택 험프리스 기지에서 미군 장병 및 가족을 대상으로 K뷰티 스킨케어 마스터클래스를 진행했다. 미국 3대 군 교역처 입점에 이은 현장 체험 교육으로, 군 유통망을 통한 K뷰티 저변 확대 시도로 읽힌다.",
+        "is_paywalled": false
+      }
+    ],
+    "패션": [
+      {
+        "cluster_id": "8022b3a8-f370-40de-adbd-07f00ec87ab5",
+        "title_ko": "중국 로컬 브랜드, 명품 대체재로 급부상",
+        "summary_ko": "중국 본토 소비재 브랜드들이 자국 시장에서 빠르게 성장하며 서구 명품 브랜드를 압박하고 있다. 가격 대비 품질과 문화적 정체성을 앞세운 로컬 브랜드의 약진은 글로벌 럭셔리 기업들의 중국 전략 전면 재검토를 요구한다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "e2219465-118b-40d5-9c71-6ce867eb4bcd",
+        "title_ko": "크림, 명품 중고 거래 플랫폼 출범",
+        "summary_ko": "네이버 계열 크림이 개인 간 중고 명품 거래 서비스 '크림유즈드'를 출시하며 리세일 시장에 본격 진입했다. 감정·진위 검증 인프라를 갖춘 플랫폼이 C2C 명품 거래를 제도권으로 편입시키면서 국내 중고 명품 시장의 구도가 재편될 전망이다.",
+        "is_paywalled": false
+      }
+    ],
+    "라이프스타일": [
+      {
+        "cluster_id": "611f9c04-eeb4-4d23-93ff-2503e9c4d514",
+        "title_ko": "하남 미사, 5성급 호텔 첫 발판",
+        "summary_ko": "하남시의회가 미사 지구 5성급 호텔 건립을 위한 관련 조례를 통과시켰다. 수도권 동부권 프리미엄 숙박 수요 흡수를 겨냥한 행보로, 호캉스 수요가 집중되는 서울 도심 외곽 거점 경쟁이 가시화되고 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "a86dbd8f-596e-4b1e-a435-2446f013d86e",
+        "title_ko": "경주 마을호텔, 지역 관광 모델로",
+        "summary_ko": "경주시가 행복황촌 마을호텔 조성 사업에 특별교부세 1억 5천만 원을 확보했다. 대형 체인 호텔과 달리 지역 커뮤니티 기반의 소규모 숙박 모델로, 지방 관광 활성화의 새 방식으로 주목받는다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "46b95063-9b6a-4264-8860-da544080f38d",
+        "title_ko": "2026 인테리어 트렌드 정리",
+        "summary_ko": "2026년 실내 인테리어 디자인 트렌드를 조망한 콘텐츠가 주목받고 있다. 소비자들의 주거 공간 투자 관심이 지속되는 가운데, 연말 시점에 트렌드 회고 콘텐츠 소비가 집중되는 패턴이 반복되고 있다.",
+        "is_paywalled": false
+      }
+    ],
+    "소비트렌드": [
+      {
+        "cluster_id": "61644213-5694-455d-a095-4a9858a30548",
+        "title_ko": "Z세대 소비 행동 재조명",
+        "summary_ko": "중남미 매체에서 Z세대의 소비 트렌드를 분석한 기사가 다시 주목받고 있다. 경험 중심 소비와 가격 민감도의 공존이라는 Z세대 특유의 이중성이 글로벌 공통 과제로 부각되는 흐름이다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "801b75e7-cf25-4f0a-a5dd-2089cdc461e9",
+        "title_ko": "Z세대, 음주 소비 패턴 달라졌다",
+        "summary_ko": "Z세대의 알코올 소비 행태를 분석한 보도에 따르면, 이전 세대보다 음주 빈도와 양이 낮고 무알코올·저알코올 대안에 대한 선호가 뚜렷하다. 주류 업계는 이 세대를 겨냥한 제품 포트폴리오 재편을 가속하고 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "7943ecf3-569b-4810-98cd-2e26973b50c0",
+        "title_ko": "중국 Z세대 소비 물결 분석",
+        "summary_ko": "중국 증권사 보고서 기반의 Z세대 소비 전문 분석이 재유통되고 있다. 개성 표현, 디지털 네이티브 쇼핑, 국산 브랜드 선호라는 세 축이 중국 Z세대 소비를 견인하는 핵심 동인으로 꼽힌다.",
+        "is_paywalled": false
+      }
+    ]
+  },
+  "insight_box_ko": "이번 브리핑을 관통하는 흐름은 '성장의 질'을 둘러싼 재정의다. K뷰티는 외형 성장(13개월 연속 수출 증가)에서 현지 조직·인재 역량이라는 내실 경쟁으로 무게 중심을 옮기고 있다. 패션에서는 중국 로컬 브랜드의 약진과 국내 중고 명품 플랫폼의 등장이 겹치며, '새것보다 가치 있는 것'을 찾는 소비자 심리가 프리미엄 시장 구도를 흔들고 있다. 대체육 열풍의 냉각과 Z세대의 저음주 경향은 같은 맥락에서 읽힌다. 가치소비 담론이 불황 앞에서 실용으로 수렴되는 현상이 글로벌 공통으로 확인되고 있으며, 브랜드가 '이상'과 '현실 가격' 사이의 간극을 어떻게 메우느냐가 2027년 전략의 핵심 변수가 될 것이다.",
+  "cards_meta": {
+    "5841658f-234b-4961-aaee-11b5f8eb2dd0": {
+      "category": "MacroTrends",
+      "source_name": "GN-KO [식음료] 대체육 OR 비건",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sMnNzSzVpM0puNUVCWVlhS29lM0NyMUJOeEQ0clVWNlltSGtndXBIT3BqeWp2SFl2TWVDS1NNMFU0OUE3N3lxRVE5T1Q0VmhaQk1VQW15Ry04TWvSAWBBVV95cUxOTEYzMHZMTDk4b2xzbGRvaWZnVkZBckR3RHg0ZTdlY083aTl4dDh3SHBta0hQWlJtTURkamdzS19Sa0R3eDRCbG5SbE1iaVV5dklpQkxzMzdjSUU2Mmt0STA?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "비건 前대북대표 \"트럼프 평양행도 가능…韓 중요 역할 해야\" - 연합뉴스",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "b32cc926-7445-4790-97d1-fafbfb749eaa": {
+      "category": "식음료",
+      "source_name": "GN-KO [식음료] 대체육 OR 비건",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5LRHlFYUVDdEpydFI5UXZEWlRUc1UtU2MzcXdORVA2dGtTZzh0Xy1UeFQwdVVvTlk5dHZyVno2WHNjSkVTS2NVOUpkMUxxUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "“먹고 살아야 환경도 생각”…불황에 식은 대체육 열풍 - 전자신문",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "e254fbd2-2ceb-4ed5-bea1-e0d80d427038": {
+      "category": "뷰티",
+      "source_name": "뷰티경제",
+      "source_url": "https://www.thebk.co.kr/news/articleView.html?idxno=313492",
+      "original_headline": "2027년 K뷰티 수출, 국가별 유통·소비전략 차별화 필요",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "91ea6cf9-b738-43f0-8cbe-e2731fa94700": {
+      "category": "뷰티",
+      "source_name": "뷰티경제",
+      "source_url": "https://www.thebk.co.kr/news/articleView.html?idxno=313413",
+      "original_headline": "[단독·글로벌 제언] K뷰티, 미국 지속 성장의 다음 과제는 '현지 인재 확보'",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "9f9b5a6e-4cfc-4852-952b-3243d50ccd73": {
+      "category": "뷰티",
+      "source_name": "장업신문",
+      "source_url": "https://www.jangup.com/news/articleView.html?idxno=100870",
+      "original_headline": "랜딩인터내셔널, 주한미군 대상 ‘K뷰티 마스터클래스’ 성료",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "8022b3a8-f370-40de-adbd-07f00ec87ab5": {
+      "category": "패션",
+      "source_name": "GN-ZH [패션] 时尚 品牌",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BTTVmMzJVajgxT0NMZTJOWmVYRTVSRGpZZnRBVVB5RmtZV0d6NG1sTVlWQl9wNzBCc2dCMlR0cmIwQ0tYYUF3NHdwQ0dHWUlWNlQxUG90Q1gxNWFhQ0ZMSW9vZHZJNnBy?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "中国本土消费品牌崛起 西方奢侈品大牌备感压力 - 早晨报",
+      "languages": [
+        "zh",
+        "zh"
+      ],
+      "sceep_dimensions": []
+    },
+    "e2219465-118b-40d5-9c71-6ce867eb4bcd": {
+      "category": "패션",
+      "source_name": "GN-KO [패션] 럭셔리 OR 명품",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iX1BPd2s3eFk3RlduWEQxLVpEM0ZZN0RNekFsRDlxNnkxeF91Y2xLNjd3aFl1ZUNmVDNlbTZtMHZkcWVSRXU0TWxiTHlyVm5rQ0pSVEhONGo2X2Vpbm1pdDV2Zm44Znpta1JYUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "크림, 중고 명품 거래 시장 진출…‘크림유즈드’ 출시로 명품 C2C 확대 - 나눔경제뉴스",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "611f9c04-eeb4-4d23-93ff-2503e9c4d514": {
+      "category": "라이프스타일",
+      "source_name": "Google News KR Hospitality",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZNmZLYWM5dDZRMDJZNDRzeWhMa2ZYNFNzemllYWEyQ0M2dnpGWGFMeEwtWWhLbHlUVWdCZXZLS0k1cy1YSC12U1Bxc0ZDa0dBYWREWE1XSEozYmdSTU9ETVhUbEs5blN0cUxRRmdzMWQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "하남시의회 정경섭 의원, 미사 5성급 호텔 관련 조례 통과 - 산경일보",
+      "languages": [
+        "ko",
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "a86dbd8f-596e-4b1e-a435-2446f013d86e": {
+      "category": "라이프스타일",
+      "source_name": "GN-KO [라이프스타일] 호캉스 OR 호텔",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14akM2Ny1hUnBUUVluanBSYnZ6dVRBNE1TdjFmaVlIeGh6eHExel9xWnBjLWctQ3lEbHhjZDJHaUY0cy1xQ3BGRnRVS2pGXzFDVUpIUV9zaEVmcExOekk4aEY5d20tNktxV0ZTOXZoUkxuekJINHfSAXZBVV95cUxNeGpDNjctYVJwVFFZbmpwUmJ2enVUQTRNU3YxZmlZSHhoenhxMXpfcVpwYy1nLUN5RGx4Y2QyR2lGNHMtcUNwRkZ0VUtqRl8xQ1VKSFFfc2hFZnBMTnpJOGhGOXdtLTZLcVdGUzl2aFJMbnpCSDR3?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "경주시, 행복황촌 마을호텔 특별교부세 1억 5천만 원 확보 - LG헬로비전",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "46b95063-9b6a-4264-8860-da544080f38d": {
+      "category": "라이프스타일",
+      "source_name": "GN-KO [라이프스타일] 인테리어 트렌드",
+      "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9XeVhZN3BTanJkblBWcnJFVXo5LUMyQ1ZFWlRVcHNvb05SMWhvZTFzZDhlb2dlVm9tc1BNWDBOS3FJb0x0WVlGWmRqWDh6ZGs?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "실내 인테리어 디자인: 2026년 최신 트렌드 - 브런치",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "61644213-5694-455d-a095-4a9858a30548": {
+      "category": "소비트렌드",
+      "source_name": "GN-ES [소비트렌드] consumo generacion Z",
+      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1OcWh4VE96ZFozTmJBYVVlcDF1SF9iNl9QSWFrWjhyQVY5MXpkUXpZbjFIeThBUGI4RDFYQnk4ajFuaTBSY2hKMy1TQjcxWlgzek9tZnNIQ2tMRGxBQW5DNEJuMkNVeVNyQjhpMmI2RGxQdVlfcVlwdXlfdw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "La generación Z y las tendencias de consumo - - | Página3 Huánuco|",
+      "languages": [
+        "es"
+      ],
+      "sceep_dimensions": []
+    },
+    "801b75e7-cf25-4f0a-a5dd-2089cdc461e9": {
+      "category": "소비트렌드",
+      "source_name": "GN-ES [소비트렌드] consumo generacion Z",
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNnp2b0NPU3ZwcE1pUnJfQ1phTm5kaF95bVdiakNyRWhMTUM4cGtVaVhWTnpKcVBacFRKY0tCeGFGcVlOT2NaWHZucV9qdkwzWVRYRVA1OERCZjdVYmk3WlhpRG96V1dYLU0xYnA4Rmd2ZGwyTkNqczJyd0dZTTloeUVDM2FKaG5XVllMRG45M0VraGtrQ2R3VFhoT0ZBVEtfcWdhRXY3X2HSAbwBQVVfeXFMTzVJeU51bE9ZVUJmVDktY2VOZXZmT3ZYWm5Mekd5eHk0X2laRUFNWUdZOWY4UTRxczZYVWZ2RXNGWFpiMklQNFhsQ3hnTWllS1luZ2RsdDZEU1E5LW1USENVV3E1Ykh2YUtiUlNuVU1TcW8tWS0xbWRJXzdlT3NMWFNyUFNYRXRLWWdIMFpsRnFSMDVGdDN0ZkJPMVdoSlBZZC1xY3o3QVpFRVlGY3hjaEtPcXpYZkg5SjJnNEo?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "La verdad sobre los hábitos de consumo de alcohol de la generación Z - TN",
+      "languages": [
+        "es"
+      ],
+      "sceep_dimensions": []
+    },
+    "7943ecf3-569b-4810-98cd-2e26973b50c0": {
+      "category": "소비트렌드",
+      "source_name": "GN-ZH [소비트렌드] Z世代 消费",
+      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQmdpZVVOQ2I5bzBFSl9IM2FlTVVoR0k4UU9zQ3MzQ2R6QVRZaDdnNDR5ZHN4TFZNNGNqZXhkT081OUxfQ0NuRkZvMzdqX3VTYTNDb1Eyb0Nid1puYVpENExhRGlLcGtTOG9QSi1EbnQ3OXBVam5Zd3V2aU1nbEtOMVA1b05lZw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "国君消费 | Z世代消费专题：奔涌的后浪，势不可挡的Z世代消费浪潮 - 新浪财经",
+      "languages": [
+        "zh"
+      ],
+      "sceep_dimensions": []
+    }
+  }
+}
