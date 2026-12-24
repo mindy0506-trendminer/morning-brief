@@ -1,0 +1,209 @@
+{
+  "schema_version": "v2",
+  "exec_summary_ko": [
+    "K뷰티, 미국 물량·중국 단가·일본 기초로 3대 시장 전략 분화 본격화",
+    "올리브영 미국 3호점 개점, 서부 고소득 상권 집중 공략으로 오프라인 확장 가속",
+    "대체육 열풍 사실상 소멸, 불황기 가치소비 우선순위 재편"
+  ],
+  "sections": {
+    "MacroTrends": [
+      {
+        "cluster_id": "3149f0e6-91d7-413e-b0e8-73ece2af828f",
+        "title_ko": "미 대북정책 변화, 소비재 변수 부상",
+        "summary_ko": "트럼프 행정부의 대북 접근 방식에 변화 가능성이 거론되면서 한반도 지정학 리스크가 재평가되고 있다. 북미 협상 진전 시나리오는 한국 소비재 수출 기업의 대외 환경에 간접적 영향을 줄 수 있는 거시 변수로 주시할 필요가 있다.",
+        "is_paywalled": false
+      }
+    ],
+    "식음료": [
+      {
+        "cluster_id": "6a79dd19-f0a8-4c4a-b847-e8fcbe2a15dc",
+        "title_ko": "김치, 현지화 전략으로 해외 생존",
+        "summary_ko": "장 건강, 비건, 정통 발효 등 제조 철학은 달라도 해외 시장에서 살아남는 김치 브랜드의 공통 전략은 현지화다. K-푸드 확산세 속에서도 획일적 접근보다 소비자 맥락에 맞춘 제품 설계가 핵심 경쟁력으로 부상하고 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "2c339143-a28f-494b-a6d0-3d7c8ff7ee24",
+        "title_ko": "대체육 열풍, 불황에 급랭",
+        "summary_ko": "경기 침체가 길어지면서 대체육 소비가 뚜렷하게 위축되고 있다. '환경보다 생계'라는 현실 논리가 윤리적 소비 의지를 앞서며, 프리미엄 가격대에 의존하던 대체육 브랜드의 성장 전제가 흔들리고 있다.",
+        "is_paywalled": false
+      }
+    ],
+    "뷰티": [
+      {
+        "cluster_id": "25fbba25-3c1f-4125-9d7d-7403d6312f68",
+        "title_ko": "K뷰티 3대 시장, 성장 방식 갈린다",
+        "summary_ko": "미국은 수출 물량 확대, 중국은 단가 상승, 일본은 기초화장품 카테고리가 각각 K뷰티 성장을 견인하고 있다. 11월 화장품 수출이 역대 최고치를 경신하며 13개월 연속 증가세를 이어가는 가운데, 국가별로 전혀 다른 소비 구조가 굳어지고 있어 단일 전략으로는 대응이 어렵다는 진단이 나온다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "6cbc7c2c-3b1d-49eb-ba46-b616031357a4",
+        "title_ko": "올리브영, 미국 서부 3호점 개점",
+        "summary_ko": "CJ올리브영이 캘리포니아주 어바인 스펙트럼센터에 미국 세 번째 매장을 열었다. 아마존·브로드컴 등 테크 기업 밀집 지역의 고소득 상권을 선점하는 전략으로, 올해에만 3개 매장을 개점하며 미국 오프라인 채널 구축 속도를 높이고 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "5cdbe5cb-d87e-4ae6-847e-99cdfeeb8d4d",
+        "title_ko": "2027 K뷰티, 국가별 전략 분화 필요",
+        "summary_ko": "코트라의 '2027 국별 진출전략'은 한류 수요가 K뷰티 소비로 이어지는 경로가 국가마다 다르다고 진단한다. 유통 구조와 소비 특성을 반영한 국가별 맞춤 접근 없이는 외형 성장이 수익성으로 연결되기 어렵다는 경고가 담겼다.",
+        "is_paywalled": false
+      }
+    ],
+    "패션": [
+      {
+        "cluster_id": "20b7c8d6-3775-42af-b9a7-b598b4dff458",
+        "title_ko": "중국 패션 브랜드, 서구 시장 진입",
+        "summary_ko": "중국 패션 브랜드들이 유럽·미국 시장에서 가시적인 존재감을 키우고 있다. 외신은 이를 서구 패션의 '마지막 보루'가 흔들리는 신호로 평가하며, 가성비와 디자인 경쟁력을 갖춘 중국 브랜드의 글로벌 확산이 본격 단계에 접어들었다고 본다.",
+        "is_paywalled": false
+      }
+    ],
+    "라이프스타일": [
+      {
+        "cluster_id": "b023c733-7bc6-4a30-b9be-60428541f039",
+        "title_ko": "앰배서더 서울 3개 호텔 4성 등급 확보",
+        "summary_ko": "앰배서더 호텔 그룹 산하 서울 호텔 3곳이 동시에 4성 등급을 획득했다. 등급 인증을 통한 브랜드 신뢰도 제고는 외국인 관광객 유치와 단가 방어 양면에서 직접적인 경쟁력으로 작용한다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "1394aa5e-1e06-4f23-828c-a3786c858fe5",
+        "title_ko": "장충동, 관광호텔·오피스텔 복합 개발",
+        "summary_ko": "장충동 2가 일대에 관광호텔과 오피스텔을 결합한 복합 개발 계획이 확정됐다. 도심 주요 입지에서 숙박과 주거 기능을 묶는 개발 방식이 늘어나며, 서울 호텔 공급 지형에 변화가 예고된다.",
+        "is_paywalled": false
+      }
+    ],
+    "소비트렌드": [
+      {
+        "cluster_id": "e26b68e9-711e-4276-9655-d1c20d5e5503",
+        "title_ko": "Z세대 소비 트렌드 재조명",
+        "summary_ko": "중남미 미디어가 Z세대의 소비 행동 방식을 집중 분석하며 주목했다. 경험 중심 소비, 가치 기반 구매 결정 등 글로벌 Z세대의 공통 패턴이 신흥 시장에서도 뚜렷하게 나타나고 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "5d587e53-6ebb-41a3-a1dd-547e3d9886b0",
+        "title_ko": "Z세대, 음주 습관도 다르다",
+        "summary_ko": "Z세대의 알코올 소비 습관이 기성세대와 구조적으로 다르다는 분석이 나왔다. 절주·비음주 비율이 높고 소비할 때도 경험의 질을 중시하는 경향이 뚜렷해, 주류 업계의 마케팅 전제가 흔들리고 있다.",
+        "is_paywalled": false
+      }
+    ]
+  },
+  "insight_box_ko": "이번 브리핑을 관통하는 핵심 흐름은 '단일 전략의 종말'이다. K뷰티는 국가별로 성장 동력이 갈리고, 올리브영은 상권 특성을 선별해 오프라인을 확장하며, 중국 패션 브랜드는 서구 시장의 균열을 파고든다. 동시에 대체육과 Z세대 음주 패턴에서 보이듯 윤리·가치 소비의 전제도 경기 현실 앞에서 흔들린다. 소비재 기업에게 2027년은 세분화된 시장별 대응력이 외형 성장보다 더 중요한 변수가 되는 원년이 될 가능성이 높다.",
+  "cards_meta": {
+    "3149f0e6-91d7-413e-b0e8-73ece2af828f": {
+      "category": "MacroTrends",
+      "source_name": "GN-KO [식음료] 대체육 OR 비건",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sMnNzSzVpM0puNUVCWVlhS29lM0NyMUJOeEQ0clVWNlltSGtndXBIT3BqeWp2SFl2TWVDS1NNMFU0OUE3N3lxRVE5T1Q0VmhaQk1VQW15Ry04TWvSAWBBVV95cUxOTEYzMHZMTDk4b2xzbGRvaWZnVkZBckR3RHg0ZTdlY083aTl4dDh3SHBta0hQWlJtTURkamdzS19Sa0R3eDRCbG5SbE1iaVV5dklpQkxzMzdjSUU2Mmt0STA?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "비건 前대북대표 \"트럼프 평양행도 가능…韓 중요 역할 해야\" - 연합뉴스",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "6a79dd19-f0a8-4c4a-b847-e8fcbe2a15dc": {
+      "category": "식음료",
+      "source_name": "GN-KO [식음료] 대체육 OR 비건",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92VkpfSWJMekFTbTdjcV9LTTNDdFdxUGtlXzJoa2FzRjVnd0pkMERxeVpYM1BuT25lWmdkZTE2OEc3Slg5cWxrVmczYTBOdENLWkdjR1JTTU5WZw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "장 건강·비건·정통…제조 철학 다르지만 현지화로 ‘승부’ [K-푸드 김치 생존 보고서] - 농민신문",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "2c339143-a28f-494b-a6d0-3d7c8ff7ee24": {
+      "category": "식음료",
+      "source_name": "GN-KO [식음료] 대체육 OR 비건",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5LRHlFYUVDdEpydFI5UXZEWlRUc1UtU2MzcXdORVA2dGtTZzh0Xy1UeFQwdVVvTlk5dHZyVno2WHNjSkVTS2NVOUpkMUxxUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "“먹고 살아야 환경도 생각”…불황에 식은 대체육 열풍 - 전자신문",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "25fbba25-3c1f-4125-9d7d-7403d6312f68": {
+      "category": "뷰티",
+      "source_name": "뷰티경제",
+      "source_url": "https://www.thebk.co.kr/news/articleView.html?idxno=313466",
+      "original_headline": "[K-뷰티 3대 수출 시장 분석④ 종합] 미국 물량·중국 단가·일본 기초",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "6cbc7c2c-3b1d-49eb-ba46-b616031357a4": {
+      "category": "뷰티",
+      "source_name": "장업신문",
+      "source_url": "https://www.jangup.com/news/articleView.html?idxno=100857",
+      "original_headline": "CJ올리브영, 美 세 번째 매장 ‘올리브영 어바인 스펙트럼센터점’ 개점",
+      "languages": [
+        "ko",
+        "ko",
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "5cdbe5cb-d87e-4ae6-847e-99cdfeeb8d4d": {
+      "category": "뷰티",
+      "source_name": "뷰티경제",
+      "source_url": "https://www.thebk.co.kr/news/articleView.html?idxno=313492",
+      "original_headline": "2027년 K뷰티 수출, 국가별 유통·소비전략 차별화 필요",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "20b7c8d6-3775-42af-b9a7-b598b4dff458": {
+      "category": "패션",
+      "source_name": "GN-ZH [패션] 时尚 品牌",
+      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE13MTBIRTJoS0hzUnF5Q1Mxc1dmVkFQdzdRV08ybzhVX1h6b045UFZEbFBoNHJxUTdhWUY3NlltRmdQaW5MS2xNMWVTMjN4UHVHajZfcDAxWVhqVmxWWmw0S2ptQ0pJNU5wRVlSQWthX29VOGs?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "外媒：撼动欧美“最后堡垒” 中国时尚品牌走红海内外 - www.hkcna.hk",
+      "languages": [
+        "zh",
+        "zh"
+      ],
+      "sceep_dimensions": []
+    },
+    "b023c733-7bc6-4a30-b9be-60428541f039": {
+      "category": "라이프스타일",
+      "source_name": "Google News KR Hospitality",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VWnlSQ1ZWdmRiaHJWb05MWENFNnJZX0RGSWxwSlhLOVJpRC00WkFMOEFlU21hYW5kcGJuOHhQUEpfYVdvNVZvNlcweEt1bk54Zkc0d3ZnXzNfczRjMU54dnYzZDU?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "앰배서더 호텔 그룹, 국내 호텔 3곳 나란히 4성 등급 획득 - 매일일보",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "1394aa5e-1e06-4f23-828c-a3786c858fe5": {
+      "category": "라이프스타일",
+      "source_name": "Google News KR Hospitality",
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCOElqUHB0ZEI1R2VIaVdSdTl0aUNYcjRmdk9UaDRGN2c4bXVPWnowRExFOHNWS0lOazJVVWJIdFhEblA1MERZOWRoOVA4amh1bkd2VnhoeEM2U05KYjktdGpHMEVnN2lraU5Gb3VLa0R6WFpo?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "장충동2가 관광호텔·오피스텔 등 복합개발계획 결정 - 아시아뉴스통신",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "e26b68e9-711e-4276-9655-d1c20d5e5503": {
+      "category": "소비트렌드",
+      "source_name": "GN-ES [소비트렌드] consumo generacion Z",
+      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1OcWh4VE96ZFozTmJBYVVlcDF1SF9iNl9QSWFrWjhyQVY5MXpkUXpZbjFIeThBUGI4RDFYQnk4ajFuaTBSY2hKMy1TQjcxWlgzek9tZnNIQ2tMRGxBQW5DNEJuMkNVeVNyQjhpMmI2RGxQdVlfcVlwdXlfdw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "La generación Z y las tendencias de consumo - - | Página3 Huánuco|",
+      "languages": [
+        "es"
+      ],
+      "sceep_dimensions": []
+    },
+    "5d587e53-6ebb-41a3-a1dd-547e3d9886b0": {
+      "category": "소비트렌드",
+      "source_name": "GN-ES [소비트렌드] consumo generacion Z",
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNnp2b0NPU3ZwcE1pUnJfQ1phTm5kaF95bVdiakNyRWhMTUM4cGtVaVhWTnpKcVBacFRKY0tCeGFGcVlOT2NaWHZucV9qdkwzWVRYRVA1OERCZjdVYmk3WlhpRG96V1dYLU0xYnA4Rmd2ZGwyTkNqczJyd0dZTTloeUVDM2FKaG5XVllMRG45M0VraGtrQ2R3VFhoT0ZBVEtfcWdhRXY3X2HSAbwBQVVfeXFMTzVJeU51bE9ZVUJmVDktY2VOZXZmT3ZYWm5Mekd5eHk0X2laRUFNWUdZOWY4UTRxczZYVWZ2RXNGWFpiMklQNFhsQ3hnTWllS1luZ2RsdDZEU1E5LW1USENVV3E1Ykh2YUtiUlNuVU1TcW8tWS0xbWRJXzdlT3NMWFNyUFNYRXRLWWdIMFpsRnFSMDVGdDN0ZkJPMVdoSlBZZC1xY3o3QVpFRVlGY3hjaEtPcXpYZkg5SjJnNEo?oc=5",
+      "original_headline": "La verdad sobre los hábitos de consumo de alcohol de la generación Z - TN",
+      "languages": [
+        "es"
+      ],
+      "sceep_dimensions": []
+    }
+  }
+}
