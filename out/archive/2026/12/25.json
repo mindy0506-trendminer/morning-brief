@@ -1,0 +1,195 @@
+{
+  "schema_version": "v2",
+  "exec_summary_ko": [
+    "올리브영, 미국 서부 3호점 개점·해리포터 협업으로 글로벌 공략 가속",
+    "K뷰티 3대 시장, 미국은 물량·중국은 단가·일본은 기초로 성장 방식 분화",
+    "현대백화점, 신명품 포함 해외패션 50여 브랜드 최대 50% 시즌오프 전개"
+  ],
+  "sections": {
+    "식음료": [
+      {
+        "cluster_id": "c1341cc8-aa9d-4646-a81e-7b724bfc1932",
+        "title_ko": "건기식협회, 14억 규모 복지 후원",
+        "summary_ko": "건강기능식품협회가 초록우산과 손잡고 14억원 상당의 건강기능식품을 취약계층에 후원했다. 건기식 업계가 사회공헌 활동을 통해 브랜드 신뢰를 쌓는 흐름이 연말에도 이어지고 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "ce311842-0cc3-47eb-825d-0ae4d58c64c5",
+        "title_ko": "한식 프랜차이즈·건기식 연말 수상 경쟁",
+        "summary_ko": "바다양푼이동태탕이 한식 프랜차이즈 부문, BD사이언스 포스파티딜세린이 두뇌건강 건기식 부문에서 각각 '2026 올해의 우수브랜드 대상' 1위를 차지했다. 연말 수상 시즌을 활용한 브랜드 공신력 확보 경쟁이 식음료 전 카테고리로 확산되고 있다.",
+        "is_paywalled": false
+      }
+    ],
+    "뷰티": [
+      {
+        "cluster_id": "df36b4ba-9c77-4e7f-974b-92b1239c3185",
+        "title_ko": "올리브영 미국 3호점, 고소득 지역 공략",
+        "summary_ko": "CJ올리브영이 캘리포니아 어바인 스펙트럼센터에 미국 세 번째 매장을 열었다. 아마존·브로드컴 등 테크기업 밀집 지역의 고소득 소비층을 겨냥한 입지 선택으로, 올해만 세 곳을 연 K뷰티 플랫폼의 미국 서부 확장이 본격화되고 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "b8239db4-deae-42ec-8133-ff882b5b660e",
+        "title_ko": "올리브영×해리포터, 글로벌 IP 협업 선제",
+        "summary_ko": "CJ올리브영이 워너브러더스와 협력해 '해리포터' IP를 활용한 신년 협업을 12월 31일부터 한 달간 전개한다. 50여개 브랜드가 참여하는 대규모 기획으로, IP 협업을 통한 글로벌 고객 유입 전략이 2027년에도 이어질 예정이다.",
+        "is_paywalled": false
+      }
+    ],
+    "패션": [
+      {
+        "cluster_id": "afff7c1e-ab62-4cdd-bf86-ea0d8d9dd840",
+        "title_ko": "현대백화점, 연말 해외패션 대규모 할인",
+        "summary_ko": "현대백화점이 신명품을 포함한 해외패션 50여개 브랜드를 최대 50% 할인하는 시즌오프를 진행 중이다. 고물가 속에서도 프리미엄 패션 수요를 자극하는 반값 행사가 연말 소비 심리 공략의 핵심 카드로 굳어지고 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "01005c55-b366-422b-9530-8ba70097745c",
+        "title_ko": "중국 패션 브랜드, 유럽·미국 시장 침투",
+        "summary_ko": "중국 패션 브랜드들이 유럽·미국의 전통 강세 시장에서 존재감을 키우며 글로벌 패션 판도를 흔들고 있다는 외신 평가가 나왔다. K패션 입장에서는 동일 소비층을 두고 경쟁이 심화될 수 있는 신호로 주목할 필요가 있다.",
+        "is_paywalled": false
+      }
+    ],
+    "라이프스타일": [
+      {
+        "cluster_id": "8c1306fa-4c1f-4e23-a720-9ae471fff60c",
+        "title_ko": "무타공·살림자동화·육아템, 인테리어 3대 키워드",
+        "summary_ko": "오늘의집 검색 데이터에서 무타공 제품, 살림 자동화 도구, 육아용 인테리어 아이템이 핵심 키워드로 부상했다. 임차 가구 증가와 돌봄 수요 확대가 인테리어 소비 패턴을 실용·편의 중심으로 재편하고 있다.",
+        "is_paywalled": false
+      }
+    ],
+    "소비트렌드": [
+      {
+        "cluster_id": "5d9ff925-f4ba-4bfc-a079-f9a2525f5b50",
+        "title_ko": "K뷰티 3대 시장, 성장 방식 선명히 갈려",
+        "summary_ko": "미국은 수출 물량 확대, 중국은 단가 상승, 일본은 기초화장품이 각각 K뷰티 성장을 이끄는 구조로 굳어지고 있다. 시장별 전략을 달리 가져가야 한다는 시사점이 뚜렷하며, 단일 처방으로는 3개국 동시 공략이 어렵다는 현실이 수치로 확인된다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "41fcd8fb-3441-4966-bd30-de9a972b14f4",
+        "title_ko": "Z세대 소비, 글로벌 공통 화두로 부상",
+        "summary_ko": "중남미권 매체도 Z세대 소비 트렌드를 주요 의제로 다루기 시작했다. 가치 소비·경험 중심 구매라는 Z세대 특성이 지역을 가리지 않고 브랜드 전략의 기준점이 되고 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "37b50f25-a87d-4a25-9b2f-80d9f293e1d1",
+        "title_ko": "Z세대, 알코올 소비는 절제 쪽으로",
+        "summary_ko": "Z세대의 알코올 음료 소비 습관을 분석한 보도에 따르면, 이 세대는 이전 세대보다 음주 빈도와 양을 줄이는 경향이 뚜렷하다. 무알코올·저도수 음료 카테고리의 성장 배경을 이해하는 데 직접적으로 연결되는 흐름이다.",
+        "is_paywalled": false
+      }
+    ]
+  },
+  "insight_box_ko": "이번 브리핑을 관통하는 핵심은 '분화'다. K뷰티는 미국·중국·일본에서 각기 다른 방식으로 성장하고, Z세대는 알코올을 줄이면서도 뷰티·패션 소비는 IP 협업과 경험 중심으로 흡수한다. 올리브영은 미국 고소득 상권 공략과 글로벌 IP 협업을 동시에 가동하며 단일 플랫폼의 복합 전략을 실증하고 있다. 중국 패션 브랜드의 서구 시장 침투까지 더하면, 소비재 경쟁의 축이 국내보다 글로벌 각축장으로 빠르게 이동하고 있음이 확인된다.",
+  "cards_meta": {
+    "c1341cc8-aa9d-4646-a81e-7b724bfc1932": {
+      "category": "식음료",
+      "source_name": "Google News KR Food",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE45SllBc2ZkZUNueFpILVVuM09Pa2J5MkhKQzVvdDdoNkVmNGJLQm9QSmhXWHRpZW9NZ2dpeThwMGVGRk5DRXdtakZSdXl4WW8tNFNza2VnU3N3SEJiTDcta1BRZWc?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "건강기능식품협회·초록우산, 14억원 상당 건강기능식품 후원 - 메디포뉴스",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "ce311842-0cc3-47eb-825d-0ae4d58c64c5": {
+      "category": "식음료",
+      "source_name": "GN-KO [식음료] 외식업 OR 프랜차이즈",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ITHpHOVBiTzkzWHFnNTRHQUQzb3hRTUVDaFZ0TGlMdWw2MXlUVjVEV3NRT1VfaGVPUkZLOEh1Tml1ck5rSWhlckNlRzR2aGtabkUwTkJYcEoxY3BYODJBbExucVF5UDM0c1pkd2xpOEEtcWY0SUHSAWZBVV95cUxNT0w4ODVSVnN2T2ZsVng4WnQwdEdwR3N5dUdxSXpBQl9QME5fTmJqQ1pkOGZiMWdUTTBlZnBhWGFjUnYtYnVnTjlGWHhSN0ppOUNKM204WFYtd056SHhidkZxUHlTVFE?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "바다양푼이동태탕, ‘2026 올해의 우수브랜드 대상’ 한식 프랜차이즈 부문 1위 수상 - 동아일보",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "df36b4ba-9c77-4e7f-974b-92b1239c3185": {
+      "category": "뷰티",
+      "source_name": "장업신문",
+      "source_url": "https://www.jangup.com/news/articleView.html?idxno=100857",
+      "original_headline": "CJ올리브영, 美 세 번째 매장 ‘올리브영 어바인 스펙트럼센터점’ 개점",
+      "languages": [
+        "ko",
+        "ko",
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "b8239db4-deae-42ec-8133-ff882b5b660e": {
+      "category": "뷰티",
+      "source_name": "장업신문",
+      "source_url": "https://www.jangup.com/news/articleView.html?idxno=100875",
+      "original_headline": "CJ올리브영, ‘해리포터’와 새해 첫 컬래버 진행",
+      "languages": [
+        "ko",
+        "ko",
+        "ko",
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "afff7c1e-ab62-4cdd-bf86-ea0d8d9dd840": {
+      "category": "패션",
+      "source_name": "Google News KR Fashion",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wLTV6WVVQQm9SeUJtc3BuOTNJLV8xNGVoVm5XZmt4SGVySnpGUWx5Y1VWQjhEeHpCQUxyaXZZeHRlaHQxY3U1UkM0UTJlc0lMVHBnSjVZLWY0MzlnTEpJQldTaUJuOGZsUHc?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "현대백화점, 해외패션 50여개 브랜드 시즌오프...‘최대 50% 할인’ - 비즈월드",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "01005c55-b366-422b-9530-8ba70097745c": {
+      "category": "패션",
+      "source_name": "GN-ZH [패션] 时尚 品牌",
+      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE13MTBIRTJoS0hzUnF5Q1Mxc1dmVkFQdzdRV08ybzhVX1h6b045UFZEbFBoNHJxUTdhWUY3NlltRmdQaW5MS2xNMWVTMjN4UHVHajZfcDAxWVhqVmxWWmw0S2ptQ0pJNU5wRVlSQWthX29VOGs?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "外媒：撼动欧美“最后堡垒” 中国时尚品牌走红海内外 - www.hkcna.hk",
+      "languages": [
+        "zh",
+        "zh"
+      ],
+      "sceep_dimensions": []
+    },
+    "8c1306fa-4c1f-4e23-a720-9ae471fff60c": {
+      "category": "라이프스타일",
+      "source_name": "GN-KO [라이프스타일] 인테리어 트렌드",
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUdWdTX2JNcHBuZ2NwZmVsZUdXajZjaUprSGoxWTVxenN2RDZ5REZoMTdqU3hRV3RQV3pBcThJdUVYR05PMFNtOGNMX3FrcjZrYUFsM2xR?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "오늘의집 검색어로 본 인테리어 키워드...무타공·살림자동화·육아템 - 지디넷코리아",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "5d9ff925-f4ba-4bfc-a079-f9a2525f5b50": {
+      "category": "소비트렌드",
+      "source_name": "뷰티경제",
+      "source_url": "https://www.thebk.co.kr/news/articleView.html?idxno=313466",
+      "original_headline": "[K-뷰티 3대 수출 시장 분석④ 종합] 미국 물량·중국 단가·일본 기초",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "41fcd8fb-3441-4966-bd30-de9a972b14f4": {
+      "category": "소비트렌드",
+      "source_name": "GN-ES [소비트렌드] consumo generacion Z",
+      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1OcWh4VE96ZFozTmJBYVVlcDF1SF9iNl9QSWFrWjhyQVY5MXpkUXpZbjFIeThBUGI4RDFYQnk4ajFuaTBSY2hKMy1TQjcxWlgzek9tZnNIQ2tMRGxBQW5DNEJuMkNVeVNyQjhpMmI2RGxQdVlfcVlwdXlfdw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "La generación Z y las tendencias de consumo - - | Página3 Huánuco|",
+      "languages": [
+        "es"
+      ],
+      "sceep_dimensions": []
+    },
+    "37b50f25-a87d-4a25-9b2f-80d9f293e1d1": {
+      "category": "소비트렌드",
+      "source_name": "GN-ES [소비트렌드] consumo generacion Z",
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNnp2b0NPU3ZwcE1pUnJfQ1phTm5kaF95bVdiakNyRWhMTUM4cGtVaVhWTnpKcVBacFRKY0tCeGFGcVlOT2NaWHZucV9qdkwzWVRYRVA1OERCZjdVYmk3WlhpRG96V1dYLU0xYnA4Rmd2ZGwyTkNqczJyd0dZTTloeUVDM2FKaG5XVllMRG45M0VraGtrQ2R3VFhoT0ZBVEtfcWdhRXY3X2HSAbwBQVVfeXFMTzVJeU51bE9ZVUJmVDktY2VOZXZmT3ZYWm5Mekd5eHk0X2laRUFNWUdZOWY4UTRxczZYVWZ2RXNGWFpiMklQNFhsQ3hnTWllS1luZ2RsdDZEU1E5LW1USENVV3E1Ykh2YUtiUlNuVU1TcW8tWS0xbWRJXzdlT3NMWFNyUFNYRXRLWWdIMFpsRnFSMDVGdDN0ZkJPMVdoSlBZZC1xY3o3QVpFRVlGY3hjaEtPcXpYZkg5SjJnNEo?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "La verdad sobre los hábitos de consumo de alcohol de la generación Z - TN",
+      "languages": [
+        "es"
+      ],
+      "sceep_dimensions": []
+    }
+  }
+}
