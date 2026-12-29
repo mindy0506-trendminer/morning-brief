@@ -1,0 +1,191 @@
+{
+  "schema_version": "v2",
+  "exec_summary_ko": [
+    "뷰티: 올리브영 중심으로 해리포터 IP 콜라보가 연말 한정판 경쟁 구도로 굳어지는 양상",
+    "식음료: 경기 불황 속 대체육 소비 열풍이 꺾이며 가성비 중심 식품 소비로 무게추 이동",
+    "패션: 자사몰 연계 리세일 플랫폼 도입이 본격화되며 순환 소비 채널 구조 재편 가시화"
+  ],
+  "sections": {
+    "식음료": [
+      {
+        "cluster_id": "a03a7656-d9c5-4a1a-9e17-3ab1ba817c59",
+        "title_ko": "대체육 열풍, 불황에 급랭",
+        "summary_ko": "경기 침체 여파로 대체육 구매 의향이 뚜렷이 꺾이고 있다. 환경 가치보다 가격 민감도가 앞서는 소비 심리가 확인되면서, 국내 대체육 브랜드의 유통 전략 수정이 불가피해 보인다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "d369b183-7a31-4c3f-a4e8-6c63fd8d9de7",
+        "title_ko": "건기식·한식 프랜차이즈 브랜드 대상",
+        "summary_ko": "BD사이언스 포스파티딜세린이 두뇌건강 건기식 부문, 바다양푼이동태탕이 한식 프랜차이즈 부문에서 각각 올해의 우수브랜드 대상을 수상했다. 고령화·건강 관심 증가와 외식 프랜차이즈 양극화가 동시에 진행 중임을 보여주는 수상 결과다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "2bbe4b20-401f-4f26-8b7d-1d5f027c6d4e",
+        "title_ko": "건기식 섭취 주의사항 공식 안내",
+        "summary_ko": "정부가 건강기능식품 섭취 시 유의사항을 카드뉴스 형태로 공식 배포했다. 건기식 시장 성장과 함께 소비자 안전 관리 필요성이 커지고 있음을 반영한다.",
+        "is_paywalled": false
+      }
+    ],
+    "뷰티": [
+      {
+        "cluster_id": "021f77fe-4af2-444f-8d47-914071e2b1c2",
+        "title_ko": "클리오, 해리포터 메이크업 에디션 공개",
+        "summary_ko": "클리오가 올리브영·워너브러더스와 손잡고 해리포터 IP를 활용한 메이크업 27종 한정 에디션을 선보인다. 호그와트 세계관을 제품 디자인 전반에 녹여 IP 콜라보의 완성도를 높인 것이 특징이다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "282f452a-bf70-4812-8ac4-fa9023198d31",
+        "title_ko": "LG생활건강도 해리포터 한정판 가세",
+        "summary_ko": "LG생활건강 비욘드와 유시몰이 각각 핸드케어·구강케어 제품에 해리포터 기숙사 테마를 입혀 올리브영에서 출시한다. HBO 신작 드라마 공개 시점과 맞물려 기획된 만큼, 연말 선물 수요와 IP 팬덤을 동시에 겨냥한 전략이다. 클리오까지 같은 채널에서 경쟁하는 구도로, 올리브영이 IP 콜라보 한정판의 핵심 유통 거점으로 자리잡고 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "e6037894-9e5c-4b41-bc59-8cf95c8a44cd",
+        "title_ko": "코스맥스, ESG 최고 등급 2년 연속",
+        "summary_ko": "코스맥스가 에코바디스 평가에서 2년 연속 플래티넘 등급을 획득했다. 태양광 전력 직접 조달, 전과정평가(LCA) 체계 구축 등 구체적 실행 지표가 뒷받침되며, 국내 화장품 ODM 업계의 ESG 기준선을 끌어올리는 효과가 예상된다.",
+        "is_paywalled": false
+      }
+    ],
+    "패션": [
+      {
+        "cluster_id": "7ec8926b-bf6e-45b5-8af9-6448e1d59d07",
+        "title_ko": "패션사 자사몰 리세일 플랫폼 성과",
+        "summary_ko": "패션기업들이 자사몰에 리세일 플랫폼을 직접 연계하는 시도가 확산되고 있다. 중고 거래를 외부 플랫폼에 넘기지 않고 자체 채널로 흡수함으로써 고객 데이터와 충성도를 함께 확보하려는 전략으로 읽힌다.",
+        "is_paywalled": false
+      }
+    ],
+    "라이프스타일": [
+      {
+        "cluster_id": "28f5dc3e-98b6-4af2-bc59-f597672aadf1",
+        "title_ko": "DL, 연말 브랜드 공간 체험 확대",
+        "summary_ko": "DL이 디타워를 넘어 글래드 호텔과 아크로 라운지까지 연말 브랜드 홍보 공간을 확장했다. 호텔과 프리미엄 주거 라운지를 브랜드 접점으로 활용하는 방식은 고관여 소비층을 직접 겨냥한 체험 마케팅의 연장선이다.",
+        "is_paywalled": false
+      }
+    ],
+    "소비트렌드": [
+      {
+        "cluster_id": "11b8d764-b279-497e-9ed4-551274a42abd",
+        "title_ko": "Z세대 소비 행동 분석 (중남미)",
+        "summary_ko": "중남미 매체가 Z세대의 소비 트렌드를 조명했다. 가격 민감도와 가치 소비가 함께 작동하는 이 세대의 패턴은 한국 소비재 시장에도 유사하게 적용되는 흐름이다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "39117fdf-b0e5-48d5-9389-464d6f16c6a5",
+        "title_ko": "Z세대 음주 습관의 실제",
+        "summary_ko": "Z세대가 이전 세대 대비 음주량을 줄이고 있다는 아르헨티나 매체 보도가 나왔다. 절주·무알코올 음료 시장 성장과 궤를 같이하는 글로벌 흐름으로, 국내 주류 및 음료 기업의 포트폴리오 전환 판단에 참고할 만하다.",
+        "is_paywalled": false
+      }
+    ]
+  },
+  "insight_box_ko": "이번 브리핑을 관통하는 키워드는 '채널 집중'과 '가치 선별'이다. 뷰티 섹션에서는 클리오·LG생활건강이 동시에 올리브영을 IP 한정판 출시의 거점으로 택했고, 패션 섹션에서는 리세일을 외부로 내보내지 않고 자사 채널로 흡수하는 움직임이 뚜렷하다. 소비자 측면에서는 대체육 열풍 급랭과 Z세대 절주 트렌드가 겹치며, 가격과 실용성을 우선하는 '가치 재조정' 소비가 카테고리를 가리지 않고 진행되고 있다. 브랜드 경쟁이 채널 선점으로 수렴되는 동시에 소비자 지갑은 더 선택적으로 열리고 있다는 점이, 2026년 연말 소비 지형의 핵심 긴장이다.",
+  "cards_meta": {
+    "a03a7656-d9c5-4a1a-9e17-3ab1ba817c59": {
+      "category": "식음료",
+      "source_name": "GN-KO [식음료] 대체육 OR 비건",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5LRHlFYUVDdEpydFI5UXZEWlRUc1UtU2MzcXdORVA2dGtTZzh0Xy1UeFQwdVVvTlk5dHZyVno2WHNjSkVTS2NVOUpkMUxxUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "“먹고 살아야 환경도 생각”…불황에 식은 대체육 열풍 - 전자신문",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "d369b183-7a31-4c3f-a4e8-6c63fd8d9de7": {
+      "category": "식음료",
+      "source_name": "GN-KO [식음료] 외식업 OR 프랜차이즈",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ITHpHOVBiTzkzWHFnNTRHQUQzb3hRTUVDaFZ0TGlMdWw2MXlUVjVEV3NRT1VfaGVPUkZLOEh1Tml1ck5rSWhlckNlRzR2aGtabkUwTkJYcEoxY3BYODJBbExucVF5UDM0c1pkd2xpOEEtcWY0SUHSAWZBVV95cUxNT0w4ODVSVnN2T2ZsVng4WnQwdEdwR3N5dUdxSXpBQl9QME5fTmJqQ1pkOGZiMWdUTTBlZnBhWGFjUnYtYnVnTjlGWHhSN0ppOUNKM204WFYtd056SHhidkZxUHlTVFE?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "바다양푼이동태탕, ‘2026 올해의 우수브랜드 대상’ 한식 프랜차이즈 부문 1위 수상 - 동아일보",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "2bbe4b20-401f-4f26-8b7d-1d5f027c6d4e": {
+      "category": "식음료",
+      "source_name": "GN-KO [식음료] 건강기능식품 OR 건기식",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1JU3JyY2lhOUhPdjFXMTc1dVg4TVlrZk4tbWREb1p0Vk1LYU50OWRnZkRad1JVXzVEMGZZelc4MmItNWhINDFxblhiMi1SVGQ5M0EwTGlsZWRUZ0hMMGprTURFM3VyZ0VfWUlJYWt3?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "건강기능식품 섭취 시, 주의할 점! - 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "021f77fe-4af2-444f-8d47-914071e2b1c2": {
+      "category": "뷰티",
+      "source_name": "GN-KO [뷰티] 올리브영",
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5SRHViVVRRRGM3RTAtUHFmb1FUWWRULWhpcVdYMWo5b1J2LUpGczFqRDN1UEJrRWZGRFJ3dWZvVDdwTzBBUnVvd1JCYlBlNHBkU1Fra041NEhaTXc4OFdiOUJPdUJVZUZUcnU4?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "클리오, 올리브영 해리포터 콜라보 에디션 출시 - 주간신문씨엠엔",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "282f452a-bf70-4812-8ac4-fa9023198d31": {
+      "category": "뷰티",
+      "source_name": "GN-KO [뷰티] 올리브영",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFByejB4S25UbVp1YnJHdURUdlJTSFk5YjFWem5iOUpvdktXOG9kOFpPWTJ2dU83dUlQLVpVbl81VDlVdU1FMXZZU1QtWS1hMWFNZW13UVFnSzRLQ1VtN2MxdmtYVTlqRkNzOVE3Si1B?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "LG생활건강 비욘드·유시몰, 해리포터 한정판 출시…31일 올리브영 판매 - 국제뉴스",
+      "languages": [
+        "ko",
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "e6037894-9e5c-4b41-bc59-8cf95c8a44cd": {
+      "category": "뷰티",
+      "source_name": "장업신문",
+      "source_url": "https://www.jangup.com/news/articleView.html?idxno=100925",
+      "original_headline": "코스맥스, 에코바디스 2년 연속 ‘플래티넘’ 등급 획득",
+      "languages": [
+        "ko",
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "7ec8926b-bf6e-45b5-8af9-6448e1d59d07": {
+      "category": "패션",
+      "source_name": "GN-KO [패션] 리세일 OR 중고명품",
+      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RbDBxbUdXN3M0VGptZ1N6ZWd6WHdmMjVXZlFnRC1pNFh4cmpTLWR2dDVlTzlZU1RHYmVUZnYtWHNtTTZMbWZ1YnhxcEZYREh6?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "패션기업 자사몰 연계 '리세일 플랫폼' 얼마나 효과 있나? - 패션비즈",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "28f5dc3e-98b6-4af2-bc59-f597672aadf1": {
+      "category": "라이프스타일",
+      "source_name": "Google News KR Hospitality",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PalNuQVVZWnFnZXJDSm5DblFXZ2VEVFNxWERlOHVmRWo3MVBMM2dleVQ0eThkU1NJR1A2dG5tRGxNaC1JZFh2em5TekVjelY5ZXU4aW94ZUpGc3NJV0xHX0pFR3JtbFJBVGNGTWFVTFE?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "DL, 연말 브랜드 홍보 공간 확대…디타워 넘어 호텔·아크로 라운지까지 - 오피니언뉴스",
+      "languages": [
+        "ko",
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "11b8d764-b279-497e-9ed4-551274a42abd": {
+      "category": "소비트렌드",
+      "source_name": "GN-ES [소비트렌드] consumo generacion Z",
+      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1OcWh4VE96ZFozTmJBYVVlcDF1SF9iNl9QSWFrWjhyQVY5MXpkUXpZbjFIeThBUGI4RDFYQnk4ajFuaTBSY2hKMy1TQjcxWlgzek9tZnNIQ2tMRGxBQW5DNEJuMkNVeVNyQjhpMmI2RGxQdVlfcVlwdXlfdw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "La generación Z y las tendencias de consumo - - | Página3 Huánuco|",
+      "languages": [
+        "es"
+      ],
+      "sceep_dimensions": []
+    },
+    "39117fdf-b0e5-48d5-9389-464d6f16c6a5": {
+      "category": "소비트렌드",
+      "source_name": "GN-ES [소비트렌드] consumo generacion Z",
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNnp2b0NPU3ZwcE1pUnJfQ1phTm5kaF95bVdiakNyRWhMTUM4cGtVaVhWTnpKcVBacFRKY0tCeGFGcVlOT2NaWHZucV9qdkwzWVRYRVA1OERCZjdVYmk3WlhpRG96V1dYLU0xYnA4Rmd2ZGwyTkNqczJyd0dZTTloeUVDM2FKaG5XVllMRG45M0VraGtrQ2R3VFhoT0ZBVEtfcWdhRXY3X2HSAbwBQVVfeXFMTzVJeU51bE9ZVUJmVDktY2VOZXZmT3ZYWm5Mekd5eHk0X2laRUFNWUdZOWY4UTRxczZYVWZ2RXNGWFpiMklQNFhsQ3hnTWllS1luZ2RsdDZEU1E5LW1USENVV3E1Ykh2YUtiUlNuVU1TcW8tWS0xbWRJXzdlT3NMWFNyUFNYRXRLWWdIMFpsRnFSMDVGdDN0ZkJPMVdoSlBZZC1xY3o3QVpFRVlGY3hjaEtPcXpYZkg5SjJnNEo?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "La verdad sobre los hábitos de consumo de alcohol de la generación Z - TN",
+      "languages": [
+        "es"
+      ],
+      "sceep_dimensions": []
+    }
+  }
+}
