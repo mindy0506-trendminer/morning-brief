@@ -1,0 +1,195 @@
+{
+  "schema_version": "v2",
+  "exec_summary_ko": [
+    "유통가, 정미년 새해 맞아 최대 70% 할인전 돌입·한우 반값 등 대형 프로모션 본격화",
+    "올리브영, 해리포터 IP 캠페인에 LG생활건강·아모레퍼시픽·어뮤즈 등 다수 브랜드 집결",
+    "11월 온라인 식품 주문 13% 급증, 한파가 배달 소비 구조 변화 가속"
+  ],
+  "sections": {
+    "식음료": [
+      {
+        "cluster_id": "3bffa35d-014e-4e7a-9b24-a255f2d8d8ed",
+        "title_ko": "정미년 새해 유통 할인전 본격화",
+        "summary_ko": "백화점은 최대 70% 할인, 대형마트는 한우 반값 행사를 내걸며 새해 첫 주 소비 선점 경쟁에 돌입했다. 연말연시 소비 심리 회복을 겨냥한 대규모 프로모션이 오프라인 채널 전반으로 확산되는 모습이다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "0798248e-7184-48ea-912d-e5b250363b72",
+        "title_ko": "한파가 온라인 식품 주문 끌어올렸다",
+        "summary_ko": "11월 온라인 식품 거래액이 전년 동기 대비 13% 증가했다. 추위가 외출을 억제하면서 배달·새벽배송 채널로 수요가 집중되는 계절 패턴이 뚜렷해지고 있으며, 이 흐름은 오프라인 식품 매장 집객 압박으로 이어질 수 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "46e71288-2b0b-4c2c-a93c-9cc0041a6922",
+        "title_ko": "교원 빨간펜, 건기식 사업 첫발",
+        "summary_ko": "교육 기업 교원의 빨간펜이 건강기능식품 '에브리 채움'을 출시하며 영양관리 사업으로 외연을 넓혔다. 비교육 분야 소비재 진출 사례로, 구독 고객 기반을 헬스케어 상품 판매로 연결하려는 시도로 읽힌다.",
+        "is_paywalled": false
+      }
+    ],
+    "뷰티": [
+      {
+        "cluster_id": "9eb3f1d6-88ba-4520-a6fc-b419df634c42",
+        "title_ko": "LG생활건강, 해리포터 한정판 올리브영 출시",
+        "summary_ko": "LG생활건강의 비욘드(핸드케어)와 유시몰(구강케어)이 12월 31일 올리브영 온·오프라인에서 해리포터 콜라보 에디션을 출시한다. 호그와트 4개 기숙사 테마를 적용해 일상 케어 제품에 세계관 소비를 접목한 사례다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "3e7240b8-12cd-40b9-935b-46c577e5fe84",
+        "title_ko": "어뮤즈·히든도 해리포터 캠페인 합류",
+        "summary_ko": "어뮤즈가 향수 카테고리에서 한정판 5종을, 히든이 바디케어 에디션을 올리브영×해리포터 캠페인에 선보인다. 올리브영이 워너브러더스와 손잡고 여러 국내 브랜드를 단일 IP 캠페인으로 묶는 플랫폼 역할을 강화하고 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "a664fcc1-6f84-42f2-9579-dc54ae9cc825",
+        "title_ko": "일리윤, 피부 장벽에 마법 세계관 입혔다",
+        "summary_ko": "아모레퍼시픽의 일리윤이 '패트로누스(수호 마법)'를 피부 장벽 케어 콘셉트와 연결한 해리포터 에디션 3종을 출시했다. 브랜드 고유 기능성 메시지를 IP 세계관으로 번역한 방식이 주목할 만하다.",
+        "is_paywalled": false
+      }
+    ],
+    "패션": [
+      {
+        "cluster_id": "cdc90a92-a310-49ad-9db9-7a2734a9af8f",
+        "title_ko": "패션 브랜드 자사몰 리세일 플랫폼 실효성 점검",
+        "summary_ko": "자사몰과 연계한 리세일 플랫폼을 운영하는 패션 기업들의 실제 성과가 업계에서 재검토되고 있다. 순환 패션이 마케팅 명분과 실질 매출 기여 사이에서 얼마나 균형을 잡고 있는지가 핵심 질문으로 떠오른다.",
+        "is_paywalled": false
+      }
+    ],
+    "라이프스타일": [
+      {
+        "cluster_id": "f73b3052-ee7f-4490-a1a9-86ba4e8db206",
+        "title_ko": "중국 아도르 그룹, 고급 라이프스타일 브랜드 출범",
+        "summary_ko": "중국 호텔 그룹 아도르(亚朵)가 프리미엄 라이프스타일 브랜드 'Nūra 麓然'을 공개했다. 중국 내수를 넘어 글로벌 시장을 겨냥한 포지셔닝으로, 숙박 기반 브랜드가 라이프스타일 소비재 영역으로 확장하는 흐름을 보여준다.",
+        "is_paywalled": false
+      }
+    ],
+    "소비트렌드": [
+      {
+        "cluster_id": "b024ffe1-e48e-4264-9dd2-b8aed30aef0d",
+        "title_ko": "Z세대 소비 트렌드 다각도 분석",
+        "summary_ko": "Z세대의 소비 패턴이 스페인어권 미디어에서 주목받고 있다. 가치 기반 소비와 경험 중심 지출이 핵심 키워드로, 글로벌 Z세대 소비 담론이 여러 시장에서 동시에 형성되고 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "b0ac107c-5ae9-4bc4-b7de-5a5a03f81873",
+        "title_ko": "Z세대, 음주 습관도 다르다",
+        "summary_ko": "Z세대의 음주 소비 행태가 기성세대와 뚜렷이 갈린다는 분석이 나왔다. 절주·무알코올 선택 증가가 주류 카테고리 전반의 제품 구성 재편을 압박하는 신호로 해석할 수 있다.",
+        "is_paywalled": false
+      }
+    ]
+  },
+  "insight_box_ko": "오늘 브리핑을 관통하는 흐름은 두 갈래다. 첫째, 올리브영이 단순 판매 채널을 넘어 복수 브랜드를 하나의 IP 캠페인으로 묶는 '플랫폼 편집력'을 강화하고 있다. LG생활건강·아모레퍼시픽·어뮤즈가 같은 해리포터 우산 아래 나란히 출시한 것은 올리브영의 채널 협상력이 브랜드 협업 기획력으로 진화했음을 보여준다. 둘째, 한파·연말이라는 계절 변수가 오프라인 할인전과 온라인 배달 주문 증가를 동시에 자극하며 채널 간 경쟁을 압축 가열시키고 있다. 소비 여력이 불확실한 시기일수록 가격 행사와 IP 한정판이 양극단에서 각각 다른 소비 심리를 겨냥하는 구조가 선명해지고 있다.",
+  "cards_meta": {
+    "3bffa35d-014e-4e7a-9b24-a255f2d8d8ed": {
+      "category": "식음료",
+      "source_name": "Google News KR Food",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1UZXMxTllmVVduVUtRdHZNX1I2WWtNREdYQXJfVlBBcE92bnpoY0lDZml4SjMyNjJsc3JsUUpxRlQ5UXE4a0F1SEdIRWwwYUo3WkRIc1M4LXZNU1dvVHdWcGlsenY?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "유통업계, 정미년 새해 할인전…백화점 최대 70%·마트 한우 반값 - 서울경제TV",
+      "languages": [
+        "ko",
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "0798248e-7184-48ea-912d-e5b250363b72": {
+      "category": "식음료",
+      "source_name": "Google News KR Food",
+      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBwVEJJc0c0UFpBNHczLWNWZTFYMmhvb1Mwd3A3WmVaZk12RVVfUkw1VEdLdmV3VHM0SEZJRVZUNmQyS05qMHBjdkRBZ0Y4Um5OY0E?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "추운 날씨, 배달 주문 늘었다…11월 온라인식품 13%↑ - 매일경제 마켓",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "46e71288-2b0b-4c2c-a93c-9cc0041a6922": {
+      "category": "식음료",
+      "source_name": "Google News KR Food",
+      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE90RlM2WmJnQWdFS0Ytay0yRVFKZVBPR2Rta0lGM2gxV3pubE1hb1JQT3JGSmh0REJHWkZPNGZlSDFicGNhMjNFRlpvTnlaSllFOVBFR25sUG5aSVNwbkRsaFJmMjU4TkxWeGlyLUxnb1Btd3ZEWG44VE52VWk?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "교원 빨간펜, 건강기능식품 ‘에브리 채움’ 출시 - 비욘드포스트",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "9eb3f1d6-88ba-4520-a6fc-b419df634c42": {
+      "category": "뷰티",
+      "source_name": "GN-KO [뷰티] 올리브영",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YNWc5YjFFdHlfRjhOWlhIOVY2UlVTZEZTSHdYX1dRTEx6MFVHUFhJQ1hCWEJOZWVjNEYzUEZxMTNQTEZ0a3NIVHR1VlFjckp3V0RuZkJZNHpuZ2VhcnlWS1hnRFI?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "비욘드·유시몰 '해리포터 에디션' 올리브영 출시 - 보건신문",
+      "languages": [
+        "ko",
+        "ko",
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "3e7240b8-12cd-40b9-935b-46c577e5fe84": {
+      "category": "뷰티",
+      "source_name": "GN-KO [뷰티] 올리브영",
+      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE00T3FwTm5ldWFxZEx6YzVhTjBpa21iTDZnMV9uRDdqeVpuNFU2YzRHdlMwR2NqUU96TUZycThkX3BSYzBCVW5BWGMycTdGcnpGMUtiSDhzajRrZTFRdG9RWV9B?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "히든, 올리브영 해리포터 콜라보 캠페인 참여…한정판 바디케어 에디션 선봬 - 아시아경제",
+      "languages": [
+        "ko",
+        "ko",
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "a664fcc1-6f84-42f2-9579-dc54ae9cc825": {
+      "category": "뷰티",
+      "source_name": "장업신문",
+      "source_url": "https://www.jangup.com/news/articleView.html?idxno=100938",
+      "original_headline": "일리윤, 새해 맞아 ‘해리포터 콜라보 에디션’ 한정 출시",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "cdc90a92-a310-49ad-9db9-7a2734a9af8f": {
+      "category": "패션",
+      "source_name": "GN-KO [패션] 리세일 OR 중고명품",
+      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RbDBxbUdXN3M0VGptZ1N6ZWd6WHdmMjVXZlFnRC1pNFh4cmpTLWR2dDVlTzlZU1RHYmVUZnYtWHNtTTZMbWZ1YnhxcEZYREh6?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "패션기업 자사몰 연계 '리세일 플랫폼' 얼마나 효과 있나? - 패션비즈",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "f73b3052-ee7f-4490-a1a9-86ba4e8db206": {
+      "category": "라이프스타일",
+      "source_name": "GN-ZH [라이프스타일] 生活方式 品牌",
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAwOVdpcWtpOTdnYkVXMHZPdUlmZ2EydHVGRElqNWhiR281OU9WdUVGRThJQU1ycHZiMG5HNV9oQkZqeXFPZ2hrREgxdXFPN1g4ejRYRXVzaXkxMDNtOV93UW9DaS1oQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "从中国出发，向世界而行，亚朵集团发布全新高端生活方式品牌Nūra 麓然 - 中国新闻周刊",
+      "languages": [
+        "zh",
+        "zh"
+      ],
+      "sceep_dimensions": []
+    },
+    "b024ffe1-e48e-4264-9dd2-b8aed30aef0d": {
+      "category": "소비트렌드",
+      "source_name": "GN-ES [소비트렌드] consumo generacion Z",
+      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1OcWh4VE96ZFozTmJBYVVlcDF1SF9iNl9QSWFrWjhyQVY5MXpkUXpZbjFIeThBUGI4RDFYQnk4ajFuaTBSY2hKMy1TQjcxWlgzek9tZnNIQ2tMRGxBQW5DNEJuMkNVeVNyQjhpMmI2RGxQdVlfcVlwdXlfdw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "La generación Z y las tendencias de consumo - - | Página3 Huánuco|",
+      "languages": [
+        "es"
+      ],
+      "sceep_dimensions": []
+    },
+    "b0ac107c-5ae9-4bc4-b7de-5a5a03f81873": {
+      "category": "소비트렌드",
+      "source_name": "GN-ES [소비트렌드] consumo generacion Z",
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNnp2b0NPU3ZwcE1pUnJfQ1phTm5kaF95bVdiakNyRWhMTUM4cGtVaVhWTnpKcVBacFRKY0tCeGFGcVlOT2NaWHZucV9qdkwzWVRYRVA1OERCZjdVYmk3WlhpRG96V1dYLU0xYnA4Rmd2ZGwyTkNqczJyd0dZTTloeUVDM2FKaG5XVllMRG45M0VraGtrQ2R3VFhoT0ZBVEtfcWdhRXY3X2HSAbwBQVVfeXFMTzVJeU51bE9ZVUJmVDktY2VOZXZmT3ZYWm5Mekd5eHk0X2laRUFNWUdZOWY4UTRxczZYVWZ2RXNGWFpiMklQNFhsQ3hnTWllS1luZ2RsdDZEU1E5LW1USENVV3E1Ykh2YUtiUlNuVU1TcW8tWS0xbWRJXzdlT3NMWFNyUFNYRXRLWWdIMFpsRnFSMDVGdDN0ZkJPMVdoSlBZZC1xY3o3QVpFRVlGY3hjaEtPcXpYZkg5SjJnNEo?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "La verdad sobre los hábitos de consumo de alcohol de la generación Z - TN",
+      "languages": [
+        "es"
+      ],
+      "sceep_dimensions": []
+    }
+  }
+}
