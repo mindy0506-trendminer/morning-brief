@@ -1,0 +1,172 @@
+{
+  "schema_version": "v2",
+  "exec_summary_ko": [
+    "K-뷰티, 남아공을 교두보로 삼아 아프리카 시장 공략 본격화",
+    "올리브영·해리포터 IP 협업, 뷰티 채널의 콜라보 마케팅 공식으로 자리잡아",
+    "불황 속 대체육 열풍 냉각, 가치소비보다 실용이 우선하는 소비심리 확인"
+  ],
+  "sections": {
+    "MacroTrends": [
+      {
+        "cluster_id": "780b56af-ae4c-42ee-914c-dac146939cd8",
+        "title_ko": "트럼프 대북 접촉 가능성, 외교 변수 부상",
+        "summary_ko": "전직 대북 대표가 트럼프의 평양 방문 가능성을 언급하며 한반도 외교 지형 변화를 시사했다. 한미 관계 및 대북 리스크는 소비재 기업의 공급망·수출 전략에도 간접 영향을 미칠 수 있어 주시가 필요하다.",
+        "is_paywalled": false
+      }
+    ],
+    "식음료": [
+      {
+        "cluster_id": "4680acec-17eb-4b58-925e-9c8c4f939e9f",
+        "title_ko": "CJ웰케어·서흥, 건기식 글로벌 공동개발",
+        "summary_ko": "CJ웰케어와 서흥헬스케어가 글로벌 건강기능식품 공동개발 협력에 나섰다. 원료·제형 역량을 결합해 해외 시장 진입 속도를 높이려는 전략으로, 국내 건기식 업계의 수출 협력 모델이 구체화되는 흐름이다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "c638d397-825c-4e30-98da-6fe039e0e55d",
+        "title_ko": "대체육 열풍, 불황에 꺾이다",
+        "summary_ko": "경기 침체가 지속되면서 소비자들이 대체육·비건 식품보다 가격 대비 실용적인 선택을 우선하고 있다. 환경·윤리 소비의 지지층이 얇아지는 국면에서 대체육 브랜드의 가격 및 맛 경쟁력 재정비가 불가피하다.",
+        "is_paywalled": false
+      }
+    ],
+    "뷰티": [
+      {
+        "cluster_id": "629c4ea2-5c00-4847-92c4-161e765f2463",
+        "title_ko": "K-뷰티, 남아공으로 아프리카 공략",
+        "summary_ko": "한국무역협회 분석에 따르면 남아공은 화장품 수입 수요 확대와 남부 아프리카 유통망을 동시에 활용할 수 있는 거점이다. 아프리카대륙자유무역지대 출범과 맞물려 K-뷰티의 신흥 시장 다각화가 구체적인 전략 단계에 접어들고 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "102bb539-1d9b-4b50-b6ef-549292e95951",
+        "title_ko": "올리브영×해리포터, 콜라보 공식 완성",
+        "summary_ko": "올리브영이 워너브러더스와 손잡고 어뮤즈·LG생활건강 비욘드·유시몰·다슈 등 복수 브랜드를 묶은 해리포터 한정판 캠페인을 전개했다. 대형 IP를 채널 단위로 활용해 다수 브랜드를 동시에 부각하는 방식이 올리브영의 차별화 포맷으로 굳어지고 있다.",
+        "is_paywalled": false
+      }
+    ],
+    "패션": [
+      {
+        "cluster_id": "4202165d-dcc2-44a2-abdd-3238fa2aab00",
+        "title_ko": "패션 자사몰 연계 리세일 효과 검증",
+        "summary_ko": "패션 기업들이 자사몰에 리세일 플랫폼을 접목하는 시도를 늘리고 있다. 고객 재방문율과 브랜드 자산 보호를 동시에 노리는 전략이지만, 실질적 매출 기여도에 대한 검증은 아직 초기 단계다.",
+        "is_paywalled": false
+      }
+    ],
+    "소비트렌드": [
+      {
+        "cluster_id": "4ea1a812-aa77-4a5a-878e-c2679474d44c",
+        "title_ko": "Z세대 소비행동, 남미서도 주목",
+        "summary_ko": "중남미 매체에서도 Z세대의 소비 트렌드를 집중 조명하고 있다. 가격 민감도와 가치 지향이 공존하는 Z세대 특유의 소비 패턴이 지역을 초월한 글로벌 공통 과제로 부상하는 중이다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "e5c362df-21a5-4483-87c2-17ecf01aa047",
+        "title_ko": "Z세대, 알코올 소비 줄인다",
+        "summary_ko": "Z세대의 음주 습관이 기성 세대와 뚜렷이 갈린다는 분석이 나오고 있다. 절주·비음주 경향이 강해지면서 주류 업계의 저도주·무알코올 라인 강화가 불가피한 방향으로 굳어지고 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "3b91ae9e-cef8-4fb7-8a69-1cc84ac390c8",
+        "title_ko": "중국 Z세대, 무엇에 지갑 여나",
+        "summary_ko": "중국 21재경의 데이터 분석은 Z세대가 경험·자기표현 중심의 소비에 높은 지출 의향을 보인다는 점을 확인한다. 국내 소비재 기업이 중국 시장 공략 전략을 재설계할 때 참고할 만한 구매 동인 데이터다.",
+        "is_paywalled": false
+      }
+    ]
+  },
+  "insight_box_ko": "이번 브리핑에서 주목할 공통 흐름은 '불확실성 속 선택과 집중'이다. 대체육 수요 냉각과 Z세대의 절주 경향은 소비자가 명분보다 실리를 택하기 시작했음을 보여준다. 반면 K-뷰티의 아프리카 진출과 올리브영의 IP 콜라보 확장은 기업이 성장 동력을 익숙한 시장 밖에서 찾고 있다는 신호다. 내수 소비 심리가 수축하는 국면일수록 신흥 지역 개척과 채널 차별화에 속도를 높이는 양극화 전략이 두드러진다.",
+  "cards_meta": {
+    "780b56af-ae4c-42ee-914c-dac146939cd8": {
+      "category": "MacroTrends",
+      "source_name": "GN-KO [식음료] 대체육 OR 비건",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sMnNzSzVpM0puNUVCWVlhS29lM0NyMUJOeEQ0clVWNlltSGtndXBIT3BqeWp2SFl2TWVDS1NNMFU0OUE3N3lxRVE5T1Q0VmhaQk1VQW15Ry04TWvSAWBBVV95cUxOTEYzMHZMTDk4b2xzbGRvaWZnVkZBckR3RHg0ZTdlY083aTl4dDh3SHBta0hQWlJtTURkamdzS19Sa0R3eDRCbG5SbE1iaVV5dklpQkxzMzdjSUU2Mmt0STA?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "비건 前대북대표 \"트럼프 평양행도 가능…韓 중요 역할 해야\" - 연합뉴스",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "4680acec-17eb-4b58-925e-9c8c4f939e9f": {
+      "category": "식음료",
+      "source_name": "GN-KO [식음료] 건강기능식품 OR 건기식",
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjRThYUHUydVFUcTdlT2ZKazhfbHpJN1o3eTZnS3h5LUNPdVJfT1dEVUh3dGI0WmlRMGk2d2tvUmFUeWcza0F4d2JBOUNXSmJOeFlaR0JR?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "CJ웰케어·서흥헬스케어, 글로벌 건기식 공동개발 협력 - 데일리팜",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "c638d397-825c-4e30-98da-6fe039e0e55d": {
+      "category": "식음료",
+      "source_name": "GN-KO [식음료] 대체육 OR 비건",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5LRHlFYUVDdEpydFI5UXZEWlRUc1UtU2MzcXdORVA2dGtTZzh0Xy1UeFQwdVVvTlk5dHZyVno2WHNjSkVTS2NVOUpkMUxxUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "“먹고 살아야 환경도 생각”…불황에 식은 대체육 열풍 - 전자신문",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "629c4ea2-5c00-4847-92c4-161e765f2463": {
+      "category": "뷰티",
+      "source_name": "뷰티경제",
+      "source_url": "https://www.thebk.co.kr/news/articleView.html?idxno=313619",
+      "original_headline": "K-뷰티, 아프리카 시장 공략 거점으로 남아공 주목해야",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "102bb539-1d9b-4b50-b6ef-549292e95951": {
+      "category": "뷰티",
+      "source_name": "GN-KO [뷰티] 올리브영",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE11ckk2aHVzNnU5YTBsYTk3bmNFY2M0RVJaY05qQmxJOHN6eVY3cVVYWmxTSmw0VVZVY0hpQVJXa3VLQ1o4ZzhHZVI0TklvWlBObVdNMHJnNzhqaWFRTmZpSFRmODZUUXVHV2o4LWpn0gFyQVVfeXFMTTlyZmVuM0pWUUFXS3YtT3p1X05xa2ZUemJzYUtoTURKWThMV1B5QlFaZjNmODNlTXo1TU92dWo1MHdocU1wWjJYcWJ0cGEzSm43RnZrbUFoME5WRG9DZF9QeFNKa3ZyN08tQ0FsWXhLX3RR?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "메노킨, 올리브영 해리포터 콜라보 캠페인 참여… '해리포터 콜라보 에디션' 선보여 - 시선뉴스",
+      "languages": [
+        "ko",
+        "ko",
+        "ko",
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "4202165d-dcc2-44a2-abdd-3238fa2aab00": {
+      "category": "패션",
+      "source_name": "GN-KO [패션] 리세일 OR 중고명품",
+      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RbDBxbUdXN3M0VGptZ1N6ZWd6WHdmMjVXZlFnRC1pNFh4cmpTLWR2dDVlTzlZU1RHYmVUZnYtWHNtTTZMbWZ1YnhxcEZYREh6?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "패션기업 자사몰 연계 '리세일 플랫폼' 얼마나 효과 있나? - 패션비즈",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "4ea1a812-aa77-4a5a-878e-c2679474d44c": {
+      "category": "소비트렌드",
+      "source_name": "GN-ES [소비트렌드] consumo generacion Z",
+      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1OcWh4VE96ZFozTmJBYVVlcDF1SF9iNl9QSWFrWjhyQVY5MXpkUXpZbjFIeThBUGI4RDFYQnk4ajFuaTBSY2hKMy1TQjcxWlgzek9tZnNIQ2tMRGxBQW5DNEJuMkNVeVNyQjhpMmI2RGxQdVlfcVlwdXlfdw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "La generación Z y las tendencias de consumo - - | Página3 Huánuco|",
+      "languages": [
+        "es"
+      ],
+      "sceep_dimensions": []
+    },
+    "e5c362df-21a5-4483-87c2-17ecf01aa047": {
+      "category": "소비트렌드",
+      "source_name": "GN-ES [소비트렌드] consumo generacion Z",
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNnp2b0NPU3ZwcE1pUnJfQ1phTm5kaF95bVdiakNyRWhMTUM4cGtVaVhWTnpKcVBacFRKY0tCeGFGcVlOT2NaWHZucV9qdkwzWVRYRVA1OERCZjdVYmk3WlhpRG96V1dYLU0xYnA4Rmd2ZGwyTkNqczJyd0dZTTloeUVDM2FKaG5XVllMRG45M0VraGtrQ2R3VFhoT0ZBVEtfcWdhRXY3X2HSAbwBQVVfeXFMTzVJeU51bE9ZVUJmVDktY2VOZXZmT3ZYWm5Mekd5eHk0X2laRUFNWUdZOWY4UTRxczZYVWZ2RXNGWFpiMklQNFhsQ3hnTWllS1luZ2RsdDZEU1E5LW1USENVV3E1Ykh2YUtiUlNuVU1TcW8tWS0xbWRJXzdlT3NMWFNyUFNYRXRLWWdIMFpsRnFSMDVGdDN0ZkJPMVdoSlBZZC1xY3o3QVpFRVlGY3hjaEtPcXpYZkg5SjJnNEo?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "La verdad sobre los hábitos de consumo de alcohol de la generación Z - TN",
+      "languages": [
+        "es"
+      ],
+      "sceep_dimensions": []
+    },
+    "3b91ae9e-cef8-4fb7-8a69-1cc84ac390c8": {
+      "category": "소비트렌드",
+      "source_name": "GN-ZH [소비트렌드] Z世代 消费",
+      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbnJJTHlJY05JZjQ0dVJJdnFqRjhuVE9FanhpRG5kUERnZGNNdGVnVTQxNWdLTUh1aFowaVgwUkk5VWVYeUNWay1QXzFCVlFkdHFJRVFBSldVZ0E5U1RzT25sbm1OY1pYZ2g0YUhiZF8yUGl1OV9ycTdCS1NtYzNiRTZNeXoyUzdvdnl3RlZhWQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "“Z世代”消费数据洞察：这届“后浪”会为什么买单? - 21财经",
+      "languages": [
+        "zh"
+      ],
+      "sceep_dimensions": []
+    }
+  }
+}
