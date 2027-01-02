@@ -1,0 +1,144 @@
+{
+  "schema_version": "v2",
+  "exec_summary_ko": [
+    "K-뷰티 수출 15억 달러 돌파, 양적 확장에서 소비자 신뢰 구축으로 전략 전환",
+    "무신사, 일본·중국 동시 공략으로 K-패션 해외 유통 거점 확대 본격화",
+    "대체육 수요 위축, 불황기 소비자의 환경 가치 지불 의사 한계 노출"
+  ],
+  "sections": {
+    "식음료": [
+      {
+        "cluster_id": "c8e0c27d-c91f-40fb-9d74-538f4bf60c1e",
+        "title_ko": "불황에 꺾인 대체육 성장세",
+        "summary_ko": "경기 침체가 길어지면서 대체육 시장의 성장 동력이 급격히 약해지고 있다. 환경·건강 가치를 내세운 프리미엄 제품일수록 소비자 이탈이 두드러지며, 가격 경쟁력 없이는 윤리적 소비도 선택받기 어렵다는 현실이 재확인되고 있다.",
+        "is_paywalled": false
+      }
+    ],
+    "뷰티": [
+      {
+        "cluster_id": "7cdbae6d-0e69-4076-9e1c-786551806e07",
+        "title_ko": "K-뷰티, 15억 달러 돌파 후 과제",
+        "summary_ko": "2026년 한국 화장품 수출이 연간 15억 달러를 넘어서며 새 이정표를 세웠다. 업계는 기록 갱신보다 장기 소비자 신뢰 구축을 차기 과제로 꼽고 있으며, 단순 물량 확대 전략에서 브랜드 자산 강화로 무게 중심이 이동하는 흐름이 뚜렷하다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "d43d7dd9-9b67-4077-ad33-07d7de4ca17d",
+        "title_ko": "수산 부산물, 기능성 원료로 재탄생",
+        "summary_ko": "폐기 비용을 들이던 수산 부산물이 건강기능식품과 화장품 원료로 재활용되며 산업 간 경계를 허물고 있다. 원료 조달 비용 절감과 친환경 이미지를 동시에 확보할 수 있어, 성분 차별화를 모색하는 뷰티·식품 기업의 관심이 높아지고 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "d2f5d254-d0a2-4423-8280-74973bdb95cd",
+        "title_ko": "DK센텔리안, 마데카21 7종 확장",
+        "summary_ko": "DK센텔리안(구 동국제약)이 마데카21 라인 신제품 7종을 한꺼번에 출시했다. 제약사 기반의 성분 신뢰도를 앞세워 더마 코스메틱 시장 점유율 확대를 노리는 행보로, 약국·병원 채널 중심의 유통 확장이 뒤따를 것으로 보인다.",
+        "is_paywalled": false
+      }
+    ],
+    "패션": [
+      {
+        "cluster_id": "4bf8d3e8-ca08-4875-9950-422ebdba01b3",
+        "title_ko": "무신사 일본 팝업, 23만 명 집객",
+        "summary_ko": "무신사가 2026년 일본에서 운영한 팝업 행사에 23만 명이 방문하며 K-패션의 현지 구매력을 입증했다. 160여 개 브랜드가 이 채널을 통해 해외 판로를 넓혔으며, 플랫폼 주도의 동반 진출 모델이 자리를 잡아가고 있다.",
+        "is_paywalled": false
+      },
+      {
+        "cluster_id": "55d863ae-dec7-4d99-b125-1f111a9daa96",
+        "title_ko": "무신사, 티몰 거래액 173% 급증",
+        "summary_ko": "무신사가 중국 티몰에서 '글로벌 패션 라이징 스타상'을 수상하며 거래액 173% 성장을 공식화했다. 일본과 중국을 동시에 공략하는 투트랙 전략이 구체적인 성과로 이어지면서, K-패션 플랫폼의 동아시아 거점화 속도가 빨라지고 있다.",
+        "is_paywalled": false
+      }
+    ],
+    "라이프스타일": [
+      {
+        "cluster_id": "0f15fefe-6608-4794-bec6-32988a2a5e97",
+        "title_ko": "서울 가구·인테리어 박람회 성황",
+        "summary_ko": "제2회 서울 가구·인테리어 박람회와 2027 구정 명절 선물 박람회가 동시 개최되며 연초 소비 수요를 겨냥했다. 공간 리뉴얼 수요가 명절 선물 소비와 맞물리는 구조가 형성되면서, 인테리어 업계의 설 전후 프로모션 경쟁이 가속될 전망이다.",
+        "is_paywalled": false
+      }
+    ]
+  },
+  "insight_box_ko": "이번 브리핑의 핵심 흐름은 '확장 이후의 질적 전환'이다. K-뷰티는 수출 15억 달러 달성 직후 신뢰 구축으로 목표를 옮겼고, 무신사는 팝업·플랫폼 양면에서 동아시아 거점을 동시에 굳히고 있다. 반면 대체육 부진은 불황기에 가격 저항 없는 가치 소비가 얼마나 취약한지 보여준다. 성장 지표보다 소비자와의 지속적 관계를 어떻게 설계하느냐가 2027년 소비재 브랜드의 공통 과제로 부상하고 있다.",
+  "cards_meta": {
+    "c8e0c27d-c91f-40fb-9d74-538f4bf60c1e": {
+      "category": "식음료",
+      "source_name": "GN-KO [식음료] 대체육 OR 비건",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5LRHlFYUVDdEpydFI5UXZEWlRUc1UtU2MzcXdORVA2dGtTZzh0Xy1UeFQwdVVvTlk5dHZyVno2WHNjSkVTS2NVOUpkMUxxUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "“먹고 살아야 환경도 생각”…불황에 식은 대체육 열풍 - 전자신문",
+      "languages": [
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "7cdbae6d-0e69-4076-9e1c-786551806e07": {
+      "category": "뷰티",
+      "source_name": "뷰티경제",
+      "source_url": "https://www.thebk.co.kr/news/articleView.html?idxno=313665",
+      "original_headline": "K-Beauty Exports Surpass $15 Billion: What Does It Mean for South Korea’s Export Economy?",
+      "languages": [
+        "ko",
+        "ko",
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "d43d7dd9-9b67-4077-ad33-07d7de4ca17d": {
+      "category": "뷰티",
+      "source_name": "Google News KR Food",
+      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMThyX3J4cWhOOWQ0YmFZc2Z2UGR0MUlZOHRyal9Jc1MxOGl2WWE1UjFJSEhxdUpVNDZLSXUzSGZ5eWtkRC0wN05nUGljQ2tNNzI5dW45UmRWR3ZzM2RRakRSaENzYUNjaWRScnh6YzBzUU1iQWd0Y1JLbHdPdXJXUXVRdlhLUm5FV0x4QWVsNA?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "돈 들여 버리던 수산 부산물…건강기능식품·화장품 원료로 - 사이언스타임즈",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "d2f5d254-d0a2-4423-8280-74973bdb95cd": {
+      "category": "뷰티",
+      "source_name": "Google News KR Beauty",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0dWpCNHBYNlhiSUlRZXlieHJNc2k2NjMxRGNRcFJDS3gzWmZQdGFaSWdXLWNvbG1iRmlrYzZhc2FUakI0YVIzSkVOTmdPd2JUQlZNbUF2bExuWXgzWm1scUZURHU?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "DK센텔리안(구 동국제약), 마데카21 화장품 신제품 7종 출시 - 메디포뉴스",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "4bf8d3e8-ca08-4875-9950-422ebdba01b3": {
+      "category": "패션",
+      "source_name": "Google News KR Fashion",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5EOFA0WGZ6VTU1STk0LVRKZUtzUV9GanZXRjJXWmFYVXdvNEJXTFRTamk0WlBwUEVmcUJ4SVBDMEpyRUEydEw4UFFzQk5kanNuQTZOS3pDM0RfUTNIV0VDSC0xVnE1R1JC?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "무신사, 2026년 일본 팝업에 23만명 방문…K패션 브랜드 160여 곳 해외 판로 확대 - 한국섬유신문",
+      "languages": [
+        "ko",
+        "ko",
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "55d863ae-dec7-4d99-b125-1f111a9daa96": {
+      "category": "패션",
+      "source_name": "GN-KO [패션] K패션",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OcU1XTFE0bi1Bbm9SVFYwSGNDU2lNYWZ3eFBESElobDVxX1ktaEllUGlvcUcwc3VjNGRablNjZmpubi13a3c1RjN2UlNudHVKV29ub3BSdWRYWDhkTFZhRg?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "무신사, 中 티몰서 ‘글로벌 패션 라이징 스타상’ 수상…“티몰 거래액 173% 성장하며 K-패션 중국 진출에 탄력” - 무신사",
+      "languages": [
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    },
+    "0f15fefe-6608-4794-bec6-32988a2a5e97": {
+      "category": "라이프스타일",
+      "source_name": "GN-KO [라이프스타일] 인테리어 트렌드",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAyNEFfVEpWbW50SzFMMzlaclcyVl8wQXBkWVZVelRnQ2x1Ui1vOXpQaHk1YWYyaDZHVmtLYU5ReXZ4QlY0OHZiamFtdXMwT1pBT0JCQXFXU01wOVZiNFZtbUNGRy1NYnpfMjZ2dzN1V0Y3dw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "original_headline": "새해 공간의 품격과 명절의 정을 한자리에… ‘제2회 서울 가구·인테리어 박람회’ 및 ‘2027 구정 명절 선물 박람회’ 성황리 개최 - 세이프데이뉴스",
+      "languages": [
+        "ko",
+        "ko",
+        "ko"
+      ],
+      "sceep_dimensions": []
+    }
+  }
+}
